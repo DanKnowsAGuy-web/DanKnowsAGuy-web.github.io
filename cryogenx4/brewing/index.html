@@ -1,0 +1,774 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>CRYOGENX4 for Breweries: recover up to 40% of HVAC and refrigeration spend with the full program, starting with one chiller</title>
+<meta name="description" content="A full program that recovers up to 40% of a brewery's HVAC and refrigeration spend. It starts with one CRYOGENX4 treatment on your glycol chiller, measured before you add anything else.">
+<link rel="icon" href="/cryogenx4/assets/favicon.svg">
+<link rel="stylesheet" href="/cryogenx4/assets/v3.css">
+<style>
+
+:root{--ease:cubic-bezier(.22,1,.36,1)}
+header.bar{position:sticky;top:0;z-index:var(--z-sticky);background:var(--navy);border-bottom:1px solid rgba(255,255,255,.08)}
+header.bar .wrap{display:flex;justify-content:space-between;align-items:center;min-height:72px;gap:16px}
+header.bar .logo{font-size:21px}
+header.bar .btn{min-height:46px;font-size:18px;padding:0 18px}
+section.s{padding:96px 0}
+section.s h2{font-size:clamp(30px,3.8vw,46px);margin:0 0 18px;max-width:20em}
+.dark{background:var(--navy);color:var(--on-navy)}
+.dark h2,.dark h3{color:#fff}
+.fignote{font-size:15px;color:var(--muted);margin:12px 0 0}
+.dark .fignote{color:#93A7BB}
+/* hero */
+.hero{position:relative;background:var(--navy);color:var(--on-navy);padding:64px 0 0;overflow:hidden}
+.hero .field{position:absolute;inset:0;width:100%;height:100%;opacity:.5;pointer-events:none}
+.hero .field path{fill:none;stroke-width:2}
+.hero .field .d1{animation:drift 26s linear infinite}
+.hero .field .d2{animation:drift 34s linear infinite reverse}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-300px)}}
+.hero .grid{position:relative;display:grid;grid-template-columns:1.12fr .88fr;gap:48px;align-items:center}
+.hero .for{font-size:19px;color:var(--glacier);margin:0 0 14px}
+.hero h1{color:#fff;font-size:clamp(38px,5.2vw,62px);margin:0 0 20px}
+.hero h1 sup{font-size:.4em;color:var(--glacier);vertical-align:super}
+.hero .lead{font-size:21px;margin:0 0 30px;max-width:34em}
+.act{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.act a.sms{color:#fff;font-weight:700}
+.hero figure{margin:0;border-radius:14px;overflow:hidden;aspect-ratio:5/4;position:relative}
+.hero figure img{width:100%;height:100%;object-fit:cover;display:block;animation:kb 18s var(--ease) both}
+@keyframes kb{from{transform:scale(1.08)}to{transform:scale(1)}}
+.hero figcaption{position:absolute;left:12px;bottom:10px;font-size:13px;color:#fff;background:rgba(10,26,47,.6);padding:3px 8px;border-radius:4px}
+.flow{display:block;width:100%;height:46px;margin-top:56px;position:relative}
+.flow path{stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 2.2s .4s var(--ease) forwards}
+.flow path+path{animation-delay:1.3s}
+@keyframes draw{to{stroke-dashoffset:0}}
+/* fact */
+.fact{background:var(--navy-2);color:#fff}
+.fact .wrap{display:grid;grid-template-columns:auto 1fr;gap:12px 40px;align-items:center;padding-top:64px;padding-bottom:64px}
+.fact .n{font-size:clamp(64px,10vw,124px)}
+.fact p{margin:0;font-size:clamp(21px,2.4vw,27px);line-height:1.4;max-width:24em}
+.fact small{grid-column:1/-1;font-size:15px;color:var(--on-navy)}
+/* night */
+.night{position:relative;color:var(--on-navy);background:#050D18;overflow:hidden}
+.night>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.42}
+.night .wrap{position:relative}
+.night .top{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end}
+.night .hrs{font-size:clamp(70px,11vw,140px);color:var(--glacier)}
+.night .hrs+span{display:block;color:#fff;font-weight:700;text-align:right}
+.night p{max-width:36em}
+.chart24{margin-top:40px;background:rgba(5,13,24,.72);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:22px 22px 14px}
+.chart24 svg{width:100%;height:auto;display:block}
+.chart24 .ln{fill:none;stroke-width:3.5;stroke-linecap:round;stroke-dasharray:1200;stroke-dashoffset:1200;transition:stroke-dashoffset 2.4s var(--ease)}
+.chart24.on .ln{stroke-dashoffset:0}
+.chart24 .ln2{transition-delay:.5s}
+.legend{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:16px;margin-top:8px}
+.legend i{display:inline-block;width:22px;height:4px;border-radius:2px;vertical-align:middle;margin-right:8px}
+/* why */
+.why .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.why p{margin:0 0 16px;max-width:36em}
+.calc{background:#fff;border:1px solid var(--rule);border-radius:14px;padding:30px}
+.calc .q{font-weight:700;color:var(--ink);margin:0 0 6px}
+.calc output{display:block;font-family:Archivo;font-weight:800;font-stretch:112%;color:var(--ink);font-size:clamp(34px,4vw,48px);line-height:1.1;margin:6px 0 4px}
+.calc output b{color:var(--cobalt);font-weight:800}
+.calc input[type=range]{width:100%;accent-color:var(--cobalt);height:32px;margin:6px 0 2px}
+.calc .row{display:flex;justify-content:space-between;font-size:15px;color:var(--muted)}
+.calc .eq{margin:18px 0 0;padding-top:16px;border-top:1px solid var(--rule)}
+.calc .eq .big{font-family:Archivo;font-weight:800;font-stretch:112%;font-size:clamp(30px,3.4vw,42px);color:var(--cobalt);line-height:1.1}
+.calc .src{font-size:15px;color:var(--muted);margin:12px 0 0}
+/* machine */
+.how{background:#fff}
+.machine{margin-top:28px;border:1px solid var(--rule);border-radius:16px;overflow:hidden;background:var(--navy)}
+.machine .stage{position:relative}
+.machine svg{display:block;width:100%;height:auto}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border-top:1px solid var(--rule)}
+.steps button{font:inherit;text-align:left;background:#fff;border:0;border-right:1px solid var(--rule);padding:16px 18px 18px;cursor:pointer;color:var(--body);position:relative}
+.steps button:last-child{border-right:0}
+.steps button b{display:block;color:var(--ink);font-size:18px;margin-bottom:2px}
+.steps button span{font-size:16px;line-height:1.4;display:block}
+.steps button:before{content:"";position:absolute;left:0;top:-1px;height:4px;width:0;background:var(--glacier);transition:width .3s var(--ease)}
+.steps button[aria-pressed=true]{background:var(--ice)}
+.steps button[aria-pressed=true]:before{width:100%}
+/* machine states */
+#rig .pipe{fill:none;stroke-width:7;stroke-linecap:round}
+#rig .pipe-base{stroke:#25456B}
+#rig .pipe-flow{stroke:var(--glacier);stroke-dasharray:10 18;animation:flow var(--spd,1.2s) linear infinite}
+@keyframes flow{to{stroke-dashoffset:-28}}
+#rig .film{fill:none;stroke:#C98A2B;stroke-width:13;stroke-linecap:round;opacity:0;transition:opacity .8s var(--ease)}
+#rig .heat circle{fill:var(--ember);opacity:0}
+#rig .heat circle{animation:rise 2.4s linear infinite}
+#rig .heat circle:nth-child(2){animation-delay:.6s}#rig .heat circle:nth-child(3){animation-delay:1.2s}#rig .heat circle:nth-child(4){animation-delay:1.8s}
+@keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:var(--ho,.9)}100%{transform:translateY(-70px);opacity:0}}
+#rig .fan{transform-box:fill-box;transform-origin:center;animation:spin var(--fan,.9s) linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+#rig .gauge-fill{transition:width 1s var(--ease)}
+#rig .pulse{opacity:0}
+#rig .tech{opacity:0;transition:opacity .5s}
+#rig .lbl{font:600 15px Archivo,sans-serif;fill:#C9D8E6}
+#rig .lbl2{font:700 22px Archivo,sans-serif;fill:#fff}
+#rig[data-step="2"] .film{opacity:.85}
+#rig[data-step="2"]{--spd:3.2s;--ho:.35;--fan:.45s}
+#rig[data-step="3"] .film{opacity:.4}
+#rig[data-step="3"]{--spd:2.2s;--ho:.5;--fan:.6s}
+#rig[data-step="3"] .tech{opacity:1}
+#rig[data-step="3"] .pulse{animation:pulse 2.6s var(--ease) infinite}
+@keyframes pulse{0%{opacity:0;stroke-dashoffset:900}10%{opacity:1}90%{opacity:1}100%{opacity:0;stroke-dashoffset:0}}
+#rig[data-step="4"]{--spd:1.1s;--ho:1;--fan:.95s}
+.spec{margin-top:40px;display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:start}
+.spec dl{margin:0;display:grid;grid-template-columns:190px 1fr;border:1px solid var(--rule);border-radius:14px;overflow:hidden}
+.spec dt,.spec dd{margin:0;padding:18px 22px;border-top:1px solid var(--rule)}
+.spec dt:first-of-type,.spec dd:first-of-type{border-top:0}
+.spec dt{font-family:Archivo;font-weight:700;color:var(--ink);background:var(--frost);font-size:18px}
+.spec figure{margin:0}
+.spec figure img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:14px;display:block}
+.spec figcaption{font-size:16px;color:var(--muted);margin-top:10px}
+/* three ways */
+.pays{display:grid;grid-template-columns:repeat(3,1fr);margin-top:34px;border-top:2px solid var(--ink)}
+.pays>div{padding:26px 26px 6px 0}
+.pays>div+div{padding-left:26px;border-left:1px solid var(--rule)}
+.pays h3{font-size:22px;margin:16px 0 6px}
+.pays p{margin:0;font-size:18px}
+.pays .v{font-family:Archivo;font-weight:800;font-stretch:112%;color:var(--cobalt);font-size:26px;margin-top:10px;display:block}
+.pays svg{width:150px;height:84px;display:block}
+.needle{transform-origin:60px 70px;transform:rotate(55deg);transition:transform 1.6s var(--ease) .2s}
+.pays.on .needle{transform:rotate(-20deg)}
+.calls rect{transform-box:fill-box;transform-origin:bottom;transition:transform 1.2s var(--ease)}
+.pays.on .calls rect.cut{transform:scaleY(.45)}
+.life .ext{transform-box:fill-box;transform-origin:left;transform:scaleX(0);transition:transform 1.4s var(--ease) .3s}
+.pays.on .life .ext{transform:scaleX(1)}
+.ledger ul{list-style:none;margin:40px 0 0;padding:0;max-width:900px}
+.ledger li{display:flex;align-items:baseline;gap:14px;padding:16px 0;border-bottom:1px solid var(--rule);font-size:20px}
+.ledger .dots{flex:1;border-bottom:2px dotted #b7c6d4;transform:translateY(-6px)}
+.ledger .val{font-family:Archivo;font-weight:800;font-stretch:110%;color:var(--ink);white-space:nowrap}
+/* fleet */
+.fleet .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.fleet p{max-width:34em}
+.bars{background:#fff;border:1px solid var(--rule);border-radius:14px;padding:24px}
+.bars svg{width:100%;height:auto;display:block}
+.bars .b{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);transition:transform .9s var(--ease)}
+.bars.on .b{transform:scaleY(1)}
+.bars .lbl{font:600 14px Archivo,sans-serif;fill:var(--muted)}
+.bars .lblk{font:700 15px Archivo,sans-serif;fill:var(--ink)}
+/* stack */
+.stack .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.stack p{margin:0 0 14px;max-width:32em}
+.stack .one{color:#fff;font-weight:700;margin-top:20px}
+.layers{display:flex;flex-direction:column;gap:6px}
+.layers div{display:flex;justify-content:space-between;gap:16px;padding:15px 20px;border-radius:8px;background:var(--navy-2);border:1px solid rgba(255,255,255,.1);color:#fff;font-weight:700;font-size:19px;transition:transform .6s var(--ease),opacity .6s}
+.layers div span{font-weight:400;color:var(--on-navy);font-size:17px;text-align:right}
+.layers div.base{background:var(--glacier);border-color:var(--glacier);color:var(--navy);padding:22px 20px;font-family:Archivo;font-weight:800;font-stretch:115%;font-size:22px}
+.layers div.base span{color:var(--navy);font-family:"Public Sans";font-weight:400}
+.js .layers:not(.on) div:not(.base){opacity:.15;transform:translateY(-14px)}
+/* proof */
+.proof{background:var(--ice)}
+.proof .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.proof ol{list-style:none;counter-reset:s;margin:20px 0 0;padding:0}
+.proof li{counter-increment:s;display:grid;grid-template-columns:48px 1fr;gap:18px;padding:18px 0;border-top:1px solid #c5dbe8}
+.proof li:before{content:counter(s);width:44px;height:44px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:Archivo;font-weight:800;font-size:19px}
+.proof li b{display:block;color:var(--ink);font-size:21px;margin-top:6px}
+.proof li p{margin:4px 0 0}
+.ba{background:#fff;border:1px solid #c5dbe8;border-radius:14px;padding:22px}
+.ba svg{width:100%;height:auto;display:block}
+.ba .ln{fill:none;stroke-width:3;stroke-linejoin:round;stroke-dasharray:900;stroke-dashoffset:900;transition:stroke-dashoffset 1.8s var(--ease)}
+.ba .ln.after{transition-delay:1.2s}
+.ba.on .ln{stroke-dashoffset:0}
+.ba .gap{opacity:0;transition:opacity .6s 2.6s}
+.ba.on .gap{opacity:1}
+.ba text{font:600 14px Archivo,sans-serif;fill:var(--muted)}
+/* say yes */
+.yes details{border-top:1px solid var(--rule);max-width:860px}
+.yes details:last-of-type{border-bottom:1px solid var(--rule)}
+.yes summary{list-style:none;cursor:pointer;padding:20px 0;font-family:Archivo;font-weight:700;font-size:21px;color:var(--ink);display:flex;justify-content:space-between;gap:16px}
+.yes summary::-webkit-details-marker{display:none}
+.yes summary:after{content:"+";font-size:28px;line-height:1;color:var(--glacier-d)}
+.yes details[open] summary:after{content:"\2212"}
+.yes details p{margin:0 0 22px;max-width:44em}
+/* start */
+.start{background:var(--navy);color:var(--on-navy);padding:96px 0}
+.start .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.start h2{color:#fff;font-size:clamp(32px,4.2vw,48px);margin:0 0 16px}
+.start p{margin:0;font-size:21px}
+.dave{margin-top:28px;padding-top:22px;border-top:1px solid rgba(255,255,255,.14)}
+.dave b{display:block;color:#fff;font-size:21px}
+.dave a{color:var(--glacier);font-size:20px;text-decoration:none}
+form.intake{background:#fff;border-radius:14px;padding:32px;color:var(--body)}
+form.intake h3{font-size:24px}
+form.intake .hint{margin:6px 0 8px;font-size:17px;color:var(--muted)}
+form.intake label{display:block;font-weight:700;color:var(--ink);font-size:17px;margin:16px 0 6px}
+form.intake input,form.intake select{width:100%;min-height:52px;font:inherit;font-size:19px;padding:10px 14px;border:1.5px solid #a9bccd;border-radius:8px;background:#fff;color:var(--ink)}
+form.intake input:focus,form.intake select:focus{border-color:var(--cobalt);outline:2px solid var(--glacier);outline-offset:0}
+form.intake .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+form.intake .btn{width:100%;margin-top:24px}
+footer{background:#06111F;color:#A9B9C9;font-size:16px;padding:38px 0 46px}
+footer p{max-width:84ch;margin:0 0 12px}
+footer .logo{font-size:19px;margin-bottom:16px}
+@media (max-width:880px){
+ .hero .grid,.why .grid,.stack .grid,.proof .grid,.start .grid,.fleet .grid,.spec{grid-template-columns:1fr;gap:32px}
+ .hero{padding-top:44px}
+ .fact .wrap,.night .top{grid-template-columns:1fr}
+ .night .hrs+span{text-align:left}
+ .spec dl{grid-template-columns:1fr}
+ .spec dd{border-top:0;padding-top:0}
+ .spec dt{background:none;padding-bottom:6px}
+ .steps{grid-template-columns:1fr 1fr}
+ .steps button:nth-child(2){border-right:0}
+ .steps button:nth-child(-n+2){border-bottom:1px solid var(--rule)}
+ .pays{grid-template-columns:1fr}
+ .pays>div+div{padding-left:0;border-left:0;border-top:1px solid var(--rule)}
+ .ledger li{flex-wrap:wrap;gap:4px}
+ .ledger .dots{display:none}
+ .ledger .val{width:100%}
+ header.bar .btn span{display:none}
+ header.bar .logo{font-size:18px}
+ form.intake .row{grid-template-columns:1fr}
+ .layers div{flex-direction:column;gap:2px}
+ .layers div span{text-align:left}
+}
+@media (prefers-reduced-motion:reduce){
+ .chart24 .ln,.ba .ln,.flow path{stroke-dashoffset:0!important}
+ .bars .b,.life .ext{transform:none!important}
+ .js .layers:not(.on) div:not(.base){opacity:1;transform:none}
+ .ba .gap{opacity:1}
+}
+
+/* ---------- round 5 additions ---------- */
+.hero .ctas2{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
+.hero .ghost{color:#fff;font-weight:700;border:1.5px solid rgba(255,255,255,.35);border-radius:8px;min-height:56px;display:inline-flex;align-items:center;padding:0 22px;text-decoration:none}
+.hero .ghost:hover{border-color:var(--glacier)}
+.hero .sub2{font-size:18px;color:#9FB7CC;margin:14px 0 0}
+/* problem */
+.problem .beats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:34px;border-top:1px solid rgba(255,255,255,.16)}
+.problem .beats>div{padding:24px 26px 0 0}
+.problem .beats>div+div{padding-left:26px;border-left:1px solid rgba(255,255,255,.16)}
+.problem .beats i{display:block;font-style:normal;font-weight:700;color:var(--ember);font-size:16px;margin-bottom:8px}
+.problem .beats b{display:block;color:#fff;font-family:Archivo;font-weight:800;font-stretch:108%;font-size:23px;line-height:1.2;margin-bottom:8px}
+.problem .beats p{margin:0;font-size:18px}
+/* cutaway */
+.cutaway{background:#fff}
+.cutwrap{margin-top:30px;border:1px solid var(--rule);border-radius:18px;overflow:hidden;background:#071526}
+#cut{display:block;width:100%;height:auto}
+#cut text{font-family:Archivo,sans-serif}
+#cut .t1{font-weight:600;font-size:15px;fill:#9FB7CC}
+#cut .t2{font-weight:800;font-size:24px;fill:#fff}
+#cut .t3{font-weight:700;font-size:14px;fill:#79E0FF}
+#cut .wall{fill:none;stroke:#B8734A;stroke-width:16;stroke-linecap:round;stroke-linejoin:round}
+#cut .film{fill:none;stroke:#C9922F;stroke-width:10;stroke-linecap:round;stroke-linejoin:round}
+#cut .chan{fill:none;stroke:#0B1D33;stroke-linecap:round;stroke-linejoin:round;stroke-width:var(--ch,10px);transition:stroke-width 1.2s var(--ease)}
+#cut .ref{fill:none;stroke:#79E0FF;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:3 13;animation:flow2 var(--spd,1.1s) linear infinite}
+@keyframes flow2{to{stroke-dashoffset:-32}}
+#cut .comp{transform-box:fill-box;transform-origin:center;animation:jit var(--jit,.24s) steps(2) infinite}
+@keyframes jit{0%{transform:translate(0,0)}50%{transform:translate(0,-1.5px)}100%{transform:translate(0,0)}}
+#cut .fan{transform-box:fill-box;transform-origin:center;animation:spin var(--fan,.9s) linear infinite}
+#cut .shimmer path{fill:none;stroke:#F26A21;stroke-width:3;stroke-linecap:round;stroke-dasharray:14 12;opacity:var(--heat,1);animation:up 1.6s linear infinite;transition:opacity 1s}
+#cut .shimmer path:nth-child(2){animation-delay:.4s}#cut .shimmer path:nth-child(3){animation-delay:.8s}
+@keyframes up{to{stroke-dashoffset:52}}
+#cut .meterwheel{transform-box:fill-box;transform-origin:center;animation:spin var(--mtr,3s) linear infinite}
+#cut .gfill{transition:width 1.1s var(--ease)}
+#cut .tech{opacity:0;transition:opacity .6s}
+#cut .pulse{fill:none;stroke:#fff;stroke-width:4;stroke-linecap:round;stroke-dasharray:50 1400;opacity:0}
+#cut .glint{animation:glint 5s ease-in-out infinite}
+@keyframes glint{0%,70%,100%{opacity:0}80%{opacity:.5}}
+/* inset tube */
+#cut .ifilm{fill:none;stroke:#C9922F;stroke-width:var(--if,0px);transition:stroke-width 1.2s var(--ease)}
+#cut .iheat line{stroke:#F26A21;stroke-width:5;stroke-linecap:round;opacity:var(--heat,1);transition:opacity 1s}
+#cut .iheat{transform-box:fill-box;transform-origin:center;animation:breathe 1.8s ease-in-out infinite}
+@keyframes breathe{0%,100%{transform:scale(.94)}50%{transform:scale(1.06)}}
+#cut .idots circle{fill:#0A1A2F;animation:swirl 3s linear infinite;transform-origin:1080px 300px}
+@keyframes swirl{to{transform:rotate(360deg)}}
+/* states */
+#cut[data-step="1"]{--ch:10px;--if:0px;--spd:1.1s;--jit:.3s;--fan:.9s;--heat:1;--mtr:3.2s}
+#cut[data-step="2"]{--ch:3px;--if:9px;--spd:3.4s;--jit:.12s;--fan:.4s;--heat:.3;--mtr:1.2s}
+#cut[data-step="3"]{--ch:6px;--if:5px;--spd:2.2s;--jit:.18s;--fan:.6s;--heat:.6;--mtr:1.9s}
+#cut[data-step="3"] .tech{opacity:1}
+#cut[data-step="3"] .pulse{animation:pulse2 2.8s var(--ease) infinite}
+@keyframes pulse2{0%{opacity:0;stroke-dashoffset:1450}8%{opacity:1}92%{opacity:1}100%{opacity:0;stroke-dashoffset:0}}
+#cut[data-step="4"]{--ch:10px;--if:0px;--spd:1.05s;--jit:.3s;--fan:.95s;--heat:1;--mtr:3.3s}
+#cut[data-step="2"] .film,#cut[data-step="3"] .film{stroke:#D9A23A}
+.cutsteps{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border-top:1px solid var(--rule)}
+.cutsteps button{font:inherit;text-align:left;background:#fff;border:0;border-right:1px solid var(--rule);padding:16px 18px 18px;cursor:pointer;color:var(--body);position:relative}
+.cutsteps button:last-child{border-right:0}
+.cutsteps button b{display:block;color:var(--ink);font-size:18px;margin-bottom:2px}
+.cutsteps button span{font-size:16px;line-height:1.4;display:block}
+.cutsteps button:before{content:"";position:absolute;left:0;top:-1px;height:4px;width:0;background:var(--glacier)}
+.cutsteps button[aria-pressed=true]{background:var(--ice)}
+.cutsteps button[aria-pressed=true]:before{width:100%;transition:width 4.2s linear}
+.cutsteps.manual button[aria-pressed=true]:before{transition:none}
+/* guide */
+.guide .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.guide p{max-width:34em}
+.creds{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--rule);border-radius:14px;overflow:hidden;background:#fff}
+.creds div{padding:22px 22px 20px;border-top:1px solid var(--rule)}
+.creds div:nth-child(-n+2){border-top:0}
+.creds div:nth-child(odd){border-right:1px solid var(--rule)}
+.creds b{display:block;font-family:Archivo;font-weight:800;font-stretch:112%;color:var(--cobalt);font-size:clamp(28px,3vw,38px);line-height:1.05}
+.creds span{display:block;font-size:17px;margin-top:6px;color:var(--body)}
+.creds b span{display:inline;font-size:inherit;margin:0;color:inherit}
+/* offer / value equation */
+.offer{background:var(--navy);color:var(--on-navy)}
+.offer h2{color:#fff}
+.offer .name{display:inline-block;background:var(--glacier);color:var(--navy);font-weight:700;border-radius:6px;padding:6px 12px;font-size:17px;margin-bottom:16px}
+.vq{margin-top:34px;display:grid;grid-template-columns:1fr auto 1fr;gap:18px;align-items:stretch}
+.vq .side{display:grid;grid-template-rows:1fr 1fr;gap:12px}
+.vq .card{background:#132A48;border:1px solid #2A4567;border-radius:14px;padding:20px 22px;position:relative;overflow:hidden}
+.vq .card i{display:block;font-style:normal;font-size:15px;font-weight:700;color:var(--glacier);margin-bottom:6px}
+.vq .card b{display:block;color:#fff;font-family:Archivo;font-weight:800;font-stretch:108%;font-size:23px;line-height:1.2}
+.vq .card span{display:block;font-size:17px;margin-top:6px}
+.vq .card .meter{position:absolute;left:0;bottom:0;height:4px;width:100%;background:#1F3B5E}
+.vq .card .meter em{display:block;height:100%;width:0;background:var(--glacier);transition:width 1.4s var(--ease)}
+.vq .card.dn .meter em{background:var(--ember)}
+.vq.on .card .meter em{width:var(--w)}
+.vq .div{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#5D7896;font-family:Archivo;font-weight:800}
+.vq .div .bar{width:4px;flex:1;background:#2A4567;border-radius:2px}
+.vq .div span{font-size:15px;color:#93A7BB;writing-mode:vertical-rl;transform:rotate(180deg);font-family:"Public Sans";font-weight:700;letter-spacing:.02em}
+.vq .lbl{font-size:15px;color:#93A7BB;font-weight:700;margin:0 0 2px}
+.offer .cost{margin-top:22px;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between;border-top:1px solid #2A4567;padding-top:22px}
+.offer .cost p{margin:0;font-size:20px;color:#fff}
+.offer .cost p b{color:var(--glacier)}
+/* math */
+.math .grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:start}
+.mcalc{background:#fff;border:1px solid var(--rule);border-radius:16px;padding:28px}
+.mcalc label{display:block;font-weight:700;color:var(--ink);margin:0 0 4px}
+.mcalc output.big{display:block;font-family:Archivo;font-weight:800;font-stretch:112%;font-size:clamp(32px,3.6vw,44px);color:var(--ink);line-height:1.1}
+.mcalc input[type=range]{width:100%;accent-color:var(--cobalt);height:32px}
+.mcalc .row{display:flex;justify-content:space-between;font-size:15px;color:var(--muted)}
+.mcalc .seg{display:flex;gap:8px;margin:6px 0 18px}
+.mcalc .seg button{font:inherit;font-size:17px;font-weight:700;border:1.5px solid #a9bccd;background:#fff;color:var(--ink);border-radius:8px;padding:10px 16px;cursor:pointer}
+.mcalc .seg button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.chain{display:grid;grid-template-columns:1fr;gap:10px;margin-top:4px}
+.chain div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 18px;border-radius:10px;background:var(--frost);font-size:18px}
+.chain div b{font-family:Archivo;font-weight:800;font-stretch:110%;font-size:26px;color:var(--ink);white-space:nowrap}
+.chain div.hit{background:var(--glacier);color:var(--navy)}
+.chain div.hit b{color:var(--navy);font-size:32px}
+.chain div.sales{background:var(--navy);color:var(--on-navy)}
+.chain div.sales b{color:var(--glacier)}
+.mcalc .src{font-size:15px;color:var(--muted);margin:14px 0 0}
+/* stakes */
+.stakes .cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px}
+.stakes .col{border-radius:16px;padding:28px}
+.stakes .col.no{background:var(--frost);border:1px solid var(--rule)}
+.stakes .col.yes{background:var(--ice)}
+.stakes .col h3{font-size:24px;margin-bottom:14px}
+.stakes .col.no h3{color:#B4470E}
+.stakes .col ul{list-style:none;margin:0;padding:0}
+.stakes .col li{display:flex;gap:14px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--rule);font-size:19px}
+.stakes .col li:first-child{border-top:0}
+.stakes .col li svg{flex:none;width:56px;height:40px}
+.stakes .col li b{color:var(--ink)}
+
+/* hero tighten + motion */
+.hero{padding-top:48px}
+.hero h1{font-size:clamp(34px,4.4vw,54px);margin-bottom:16px}
+.hero .lead{font-size:20px;margin-bottom:24px}
+.hero .sub2{margin-top:12px}
+.hero .flow{margin-top:36px}
+.hero figure.hfig{aspect-ratio:4/3.4}
+.htxt>*{animation:rise .9s var(--ease) both}
+.htxt>*:nth-child(2){animation-delay:.08s}.htxt>*:nth-child(3){animation-delay:.16s}.htxt>*:nth-child(4){animation-delay:.24s}.htxt>*:nth-child(5){animation-delay:.32s}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.live{position:absolute;left:16px;right:16px;bottom:16px;background:rgba(7,21,38,.86);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:14px 16px;color:#fff}
+.live .lt{margin:0 0 8px;font-size:15px;font-weight:700;color:#C9D8E6}
+.lbar{display:flex;height:16px;border-radius:8px;overflow:hidden;background:#132A48}
+.lbar .need{flex:0 0 65%;background:#19B5E8}
+.lbar .over{flex:0 0 35%;background:repeating-linear-gradient(45deg,#F26A21 0 6px,#D9561A 6px 12px);animation:shrink 7s var(--ease) infinite}
+@keyframes shrink{0%,18%{flex-basis:35%}55%,82%{flex-basis:2%}100%{flex-basis:35%}}
+.lkey{display:flex;justify-content:space-between;font-size:14px;margin-top:8px;color:#9FB7CC}
+.lkey .k2{position:relative;min-width:90px;text-align:right}
+.lkey .k2 i{font-style:normal;font-weight:700;position:absolute;right:0;top:0}
+.lkey .o{color:#FF9A5C;animation:swapA 7s infinite}.lkey .r{color:#79E0FF;animation:swapB 7s infinite}
+@keyframes swapA{0%,30%{opacity:1}40%,90%{opacity:0}100%{opacity:1}}
+@keyframes swapB{0%,30%{opacity:0}40%,90%{opacity:1}100%{opacity:0}}
+.hwave{position:absolute;left:0;top:14px;width:100%;height:46px;opacity:.85}
+.hwave path{animation:hw 6s linear infinite}
+.hwave path+path{animation-duration:9s}
+@keyframes hw{to{transform:translateX(300px)}}
+@media (prefers-reduced-motion:reduce){.htxt>*,.lbar .over,.lkey i,.hwave path{animation:none!important}.lkey .r{opacity:0}}
+.mcalc .fld{margin:0 0 18px}
+.mcalc .fld .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.mcalc .fld label{margin:0}
+.mcalc .fld output{font-family:Archivo;font-weight:800;font-stretch:110%;font-size:24px;color:var(--ink);white-space:nowrap}
+.mcalc .fld .why{font-size:15px;color:var(--muted);margin:2px 0 0}
+.chain div.fleet2{background:var(--ice)}
+@media (max-width:880px){
+ .problem .beats,.vq,.guide .grid,.math .grid,.stakes .cols{grid-template-columns:1fr}
+ .problem .beats>div+div{padding-left:0;border-left:0;border-top:1px solid rgba(255,255,255,.16)}
+ .problem .beats>div{padding-bottom:20px}
+ .vq .div{flex-direction:row}.vq .div .bar{height:4px;width:auto;flex:1}.vq .div span{writing-mode:horizontal-tb;transform:none}
+ .cutsteps{grid-template-columns:1fr 1fr}
+ .cutsteps button:nth-child(2){border-right:0}
+ .cutsteps button:nth-child(-n+2){border-bottom:1px solid var(--rule)}
+ .creds{grid-template-columns:1fr}.creds div:nth-child(odd){border-right:0}.creds div:nth-child(2){border-top:1px solid var(--rule)}
+}
+.pays2.on .needle{transform:rotate(-20deg)}.pays2.on .calls rect.cut{transform:scaleY(.45)}.pays2.on .life .ext{transform:scaleX(1)}
+@media (prefers-reduced-motion:reduce){.vq .card .meter em{width:var(--w)}}
+.hero figure svg.art{width:100%;height:100%;display:block}
+.night{background:#050D18}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<clipPath id="sqc"><path d="M98.00 50.00 L97.99 61.18 L97.97 64.75 L97.94 67.34 L97.89 69.45 L97.84 71.26 L97.76 72.85 L97.68 74.29 L97.58 75.61 L97.47 76.82 L97.34 77.95 L97.20 79.01 L97.05 80.01 L96.88 80.95 L96.70 81.84 L96.50 82.69 L96.29 83.49 L96.07 84.26 L95.83 85.00 L95.58 85.70 L95.32 86.38 L95.03 87.02 L94.74 87.64 L94.43 88.24 L94.10 88.81 L93.76 89.36 L93.40 89.88 L93.02 90.39 L92.63 90.87 L92.21 91.34 L91.79 91.79 L91.34 92.21 L90.87 92.63 L90.39 93.02 L89.88 93.40 L89.36 93.76 L88.81 94.10 L88.24 94.43 L87.64 94.74 L87.02 95.03 L86.38 95.32 L85.70 95.58 L85.00 95.83 L84.26 96.07 L83.49 96.29 L82.69 96.50 L81.84 96.70 L80.95 96.88 L80.01 97.05 L79.01 97.20 L77.95 97.34 L76.82 97.47 L75.61 97.58 L74.29 97.68 L72.85 97.76 L71.26 97.84 L69.45 97.89 L67.34 97.94 L64.75 97.97 L61.18 97.99 L50.00 98.00 L38.82 97.99 L35.25 97.97 L32.66 97.94 L30.55 97.89 L28.74 97.84 L27.15 97.76 L25.71 97.68 L24.39 97.58 L23.18 97.47 L22.05 97.34 L20.99 97.20 L19.99 97.05 L19.05 96.88 L18.16 96.70 L17.31 96.50 L16.51 96.29 L15.74 96.07 L15.00 95.83 L14.30 95.58 L13.62 95.32 L12.98 95.03 L12.36 94.74 L11.76 94.43 L11.19 94.10 L10.64 93.76 L10.12 93.40 L9.61 93.02 L9.13 92.63 L8.66 92.21 L8.21 91.79 L7.79 91.34 L7.37 90.87 L6.98 90.39 L6.60 89.88 L6.24 89.36 L5.90 88.81 L5.57 88.24 L5.26 87.64 L4.97 87.02 L4.68 86.38 L4.42 85.70 L4.17 85.00 L3.93 84.26 L3.71 83.49 L3.50 82.69 L3.30 81.84 L3.12 80.95 L2.95 80.01 L2.80 79.01 L2.66 77.95 L2.53 76.82 L2.42 75.61 L2.32 74.29 L2.24 72.85 L2.16 71.26 L2.11 69.45 L2.06 67.34 L2.03 64.75 L2.01 61.18 L2.00 50.00 L2.01 38.82 L2.03 35.25 L2.06 32.66 L2.11 30.55 L2.16 28.74 L2.24 27.15 L2.32 25.71 L2.42 24.39 L2.53 23.18 L2.66 22.05 L2.80 20.99 L2.95 19.99 L3.12 19.05 L3.30 18.16 L3.50 17.31 L3.71 16.51 L3.93 15.74 L4.17 15.00 L4.42 14.30 L4.68 13.62 L4.97 12.98 L5.26 12.36 L5.57 11.76 L5.90 11.19 L6.24 10.64 L6.60 10.12 L6.98 9.61 L7.37 9.13 L7.79 8.66 L8.21 8.21 L8.66 7.79 L9.13 7.37 L9.61 6.98 L10.12 6.60 L10.64 6.24 L11.19 5.90 L11.76 5.57 L12.36 5.26 L12.98 4.97 L13.62 4.68 L14.30 4.42 L15.00 4.17 L15.74 3.93 L16.51 3.71 L17.31 3.50 L18.16 3.30 L19.05 3.12 L19.99 2.95 L20.99 2.80 L22.05 2.66 L23.18 2.53 L24.39 2.42 L25.71 2.32 L27.15 2.24 L28.74 2.16 L30.55 2.11 L32.66 2.06 L35.25 2.03 L38.82 2.01 L50.00 2.00 L61.18 2.01 L64.75 2.03 L67.34 2.06 L69.45 2.11 L71.26 2.16 L72.85 2.24 L74.29 2.32 L75.61 2.42 L76.82 2.53 L77.95 2.66 L79.01 2.80 L80.01 2.95 L80.95 3.12 L81.84 3.30 L82.69 3.50 L83.49 3.71 L84.26 3.93 L85.00 4.17 L85.70 4.42 L86.38 4.68 L87.02 4.97 L87.64 5.26 L88.24 5.57 L88.81 5.90 L89.36 6.24 L89.88 6.60 L90.39 6.98 L90.87 7.37 L91.34 7.79 L91.79 8.21 L92.21 8.66 L92.63 9.13 L93.02 9.61 L93.40 10.12 L93.76 10.64 L94.10 11.19 L94.43 11.76 L94.74 12.36 L95.03 12.98 L95.32 13.62 L95.58 14.30 L95.83 15.00 L96.07 15.74 L96.29 16.51 L96.50 17.31 L96.70 18.16 L96.88 19.05 L97.05 19.99 L97.20 20.99 L97.34 22.05 L97.47 23.18 L97.58 24.39 L97.68 25.71 L97.76 27.15 L97.84 28.74 L97.89 30.55 L97.94 32.66 L97.97 35.25 L97.99 38.82Z"/></clipPath>
+<symbol id="w1" viewBox="0 0 100 100"><path d="M98.00 50.00 L97.99 61.18 L97.97 64.75 L97.94 67.34 L97.89 69.45 L97.84 71.26 L97.76 72.85 L97.68 74.29 L97.58 75.61 L97.47 76.82 L97.34 77.95 L97.20 79.01 L97.05 80.01 L96.88 80.95 L96.70 81.84 L96.50 82.69 L96.29 83.49 L96.07 84.26 L95.83 85.00 L95.58 85.70 L95.32 86.38 L95.03 87.02 L94.74 87.64 L94.43 88.24 L94.10 88.81 L93.76 89.36 L93.40 89.88 L93.02 90.39 L92.63 90.87 L92.21 91.34 L91.79 91.79 L91.34 92.21 L90.87 92.63 L90.39 93.02 L89.88 93.40 L89.36 93.76 L88.81 94.10 L88.24 94.43 L87.64 94.74 L87.02 95.03 L86.38 95.32 L85.70 95.58 L85.00 95.83 L84.26 96.07 L83.49 96.29 L82.69 96.50 L81.84 96.70 L80.95 96.88 L80.01 97.05 L79.01 97.20 L77.95 97.34 L76.82 97.47 L75.61 97.58 L74.29 97.68 L72.85 97.76 L71.26 97.84 L69.45 97.89 L67.34 97.94 L64.75 97.97 L61.18 97.99 L50.00 98.00 L38.82 97.99 L35.25 97.97 L32.66 97.94 L30.55 97.89 L28.74 97.84 L27.15 97.76 L25.71 97.68 L24.39 97.58 L23.18 97.47 L22.05 97.34 L20.99 97.20 L19.99 97.05 L19.05 96.88 L18.16 96.70 L17.31 96.50 L16.51 96.29 L15.74 96.07 L15.00 95.83 L14.30 95.58 L13.62 95.32 L12.98 95.03 L12.36 94.74 L11.76 94.43 L11.19 94.10 L10.64 93.76 L10.12 93.40 L9.61 93.02 L9.13 92.63 L8.66 92.21 L8.21 91.79 L7.79 91.34 L7.37 90.87 L6.98 90.39 L6.60 89.88 L6.24 89.36 L5.90 88.81 L5.57 88.24 L5.26 87.64 L4.97 87.02 L4.68 86.38 L4.42 85.70 L4.17 85.00 L3.93 84.26 L3.71 83.49 L3.50 82.69 L3.30 81.84 L3.12 80.95 L2.95 80.01 L2.80 79.01 L2.66 77.95 L2.53 76.82 L2.42 75.61 L2.32 74.29 L2.24 72.85 L2.16 71.26 L2.11 69.45 L2.06 67.34 L2.03 64.75 L2.01 61.18 L2.00 50.00 L2.01 38.82 L2.03 35.25 L2.06 32.66 L2.11 30.55 L2.16 28.74 L2.24 27.15 L2.32 25.71 L2.42 24.39 L2.53 23.18 L2.66 22.05 L2.80 20.99 L2.95 19.99 L3.12 19.05 L3.30 18.16 L3.50 17.31 L3.71 16.51 L3.93 15.74 L4.17 15.00 L4.42 14.30 L4.68 13.62 L4.97 12.98 L5.26 12.36 L5.57 11.76 L5.90 11.19 L6.24 10.64 L6.60 10.12 L6.98 9.61 L7.37 9.13 L7.79 8.66 L8.21 8.21 L8.66 7.79 L9.13 7.37 L9.61 6.98 L10.12 6.60 L10.64 6.24 L11.19 5.90 L11.76 5.57 L12.36 5.26 L12.98 4.97 L13.62 4.68 L14.30 4.42 L15.00 4.17 L15.74 3.93 L16.51 3.71 L17.31 3.50 L18.16 3.30 L19.05 3.12 L19.99 2.95 L20.99 2.80 L22.05 2.66 L23.18 2.53 L24.39 2.42 L25.71 2.32 L27.15 2.24 L28.74 2.16 L30.55 2.11 L32.66 2.06 L35.25 2.03 L38.82 2.01 L50.00 2.00 L61.18 2.01 L64.75 2.03 L67.34 2.06 L69.45 2.11 L71.26 2.16 L72.85 2.24 L74.29 2.32 L75.61 2.42 L76.82 2.53 L77.95 2.66 L79.01 2.80 L80.01 2.95 L80.95 3.12 L81.84 3.30 L82.69 3.50 L83.49 3.71 L84.26 3.93 L85.00 4.17 L85.70 4.42 L86.38 4.68 L87.02 4.97 L87.64 5.26 L88.24 5.57 L88.81 5.90 L89.36 6.24 L89.88 6.60 L90.39 6.98 L90.87 7.37 L91.34 7.79 L91.79 8.21 L92.21 8.66 L92.63 9.13 L93.02 9.61 L93.40 10.12 L93.76 10.64 L94.10 11.19 L94.43 11.76 L94.74 12.36 L95.03 12.98 L95.32 13.62 L95.58 14.30 L95.83 15.00 L96.07 15.74 L96.29 16.51 L96.50 17.31 L96.70 18.16 L96.88 19.05 L97.05 19.99 L97.20 20.99 L97.34 22.05 L97.47 23.18 L97.58 24.39 L97.68 25.71 L97.76 27.15 L97.84 28.74 L97.89 30.55 L97.94 32.66 L97.97 35.25 L97.99 38.82Z" fill="var(--tile,#0A1A2F)"/><clipPath id="w1l33"><rect width="42" height="100"/></clipPath><clipPath id="w1r33"><rect x="42" width="58" height="100"/></clipPath><path d="M18.00 33.00 L18.80 32.27 L19.60 31.55 L20.40 30.85 L21.20 30.19 L22.00 29.56 L22.80 28.97 L23.60 28.45 L24.40 27.98 L25.20 27.59 L26.00 27.27 L26.80 27.03 L27.60 26.88 L28.40 26.80 L29.20 26.82 L30.00 26.92 L30.80 27.10 L31.60 27.37 L32.40 27.71 L33.20 28.13 L34.00 28.62 L34.80 29.16 L35.60 29.76 L36.40 30.40 L37.20 31.08 L38.00 31.79 L38.80 32.51 L39.60 33.24 L40.40 33.97 L41.20 34.68 L42.00 35.37 L42.80 36.03 L43.60 36.64 L44.40 37.21 L45.20 37.71 L46.00 38.16 L46.80 38.52 L47.60 38.82 L48.40 39.03 L49.20 39.16 L50.00 39.20 L50.80 39.16 L51.60 39.03 L52.40 38.82 L53.20 38.52 L54.00 38.16 L54.80 37.71 L55.60 37.21 L56.40 36.64 L57.20 36.03 L58.00 35.37 L58.80 34.68 L59.60 33.97 L60.40 33.24 L61.20 32.51 L62.00 31.79 L62.80 31.08 L63.60 30.40 L64.40 29.76 L65.20 29.16 L66.00 28.62 L66.80 28.13 L67.60 27.71 L68.40 27.37 L69.20 27.10 L70.00 26.92 L70.80 26.82 L71.60 26.80 L72.40 26.88 L73.20 27.03 L74.00 27.27 L74.80 27.59 L75.60 27.98 L76.40 28.45 L77.20 28.97 L78.00 29.56 L78.80 30.19 L79.60 30.85 L80.40 31.55 L81.20 32.27 L82.00 33.00" fill="none" stroke="var(--hot,#F26A21)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#w1l33)"/><path d="M18.00 33.00 L18.80 32.27 L19.60 31.55 L20.40 30.85 L21.20 30.19 L22.00 29.56 L22.80 28.97 L23.60 28.45 L24.40 27.98 L25.20 27.59 L26.00 27.27 L26.80 27.03 L27.60 26.88 L28.40 26.80 L29.20 26.82 L30.00 26.92 L30.80 27.10 L31.60 27.37 L32.40 27.71 L33.20 28.13 L34.00 28.62 L34.80 29.16 L35.60 29.76 L36.40 30.40 L37.20 31.08 L38.00 31.79 L38.80 32.51 L39.60 33.24 L40.40 33.97 L41.20 34.68 L42.00 35.37 L42.80 36.03 L43.60 36.64 L44.40 37.21 L45.20 37.71 L46.00 38.16 L46.80 38.52 L47.60 38.82 L48.40 39.03 L49.20 39.16 L50.00 39.20 L50.80 39.16 L51.60 39.03 L52.40 38.82 L53.20 38.52 L54.00 38.16 L54.80 37.71 L55.60 37.21 L56.40 36.64 L57.20 36.03 L58.00 35.37 L58.80 34.68 L59.60 33.97 L60.40 33.24 L61.20 32.51 L62.00 31.79 L62.80 31.08 L63.60 30.40 L64.40 29.76 L65.20 29.16 L66.00 28.62 L66.80 28.13 L67.60 27.71 L68.40 27.37 L69.20 27.10 L70.00 26.92 L70.80 26.82 L71.60 26.80 L72.40 26.88 L73.20 27.03 L74.00 27.27 L74.80 27.59 L75.60 27.98 L76.40 28.45 L77.20 28.97 L78.00 29.56 L78.80 30.19 L79.60 30.85 L80.40 31.55 L81.20 32.27 L82.00 33.00" fill="none" stroke="var(--cold,#19B5E8)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#w1r33)"/><clipPath id="w1l50"><rect width="50" height="100"/></clipPath><clipPath id="w1r50"><rect x="50" width="50" height="100"/></clipPath><path d="M18.00 50.00 L18.80 49.27 L19.60 48.55 L20.40 47.85 L21.20 47.19 L22.00 46.56 L22.80 45.97 L23.60 45.45 L24.40 44.98 L25.20 44.59 L26.00 44.27 L26.80 44.03 L27.60 43.88 L28.40 43.80 L29.20 43.82 L30.00 43.92 L30.80 44.10 L31.60 44.37 L32.40 44.71 L33.20 45.13 L34.00 45.62 L34.80 46.16 L35.60 46.76 L36.40 47.40 L37.20 48.08 L38.00 48.79 L38.80 49.51 L39.60 50.24 L40.40 50.97 L41.20 51.68 L42.00 52.37 L42.80 53.03 L43.60 53.64 L44.40 54.21 L45.20 54.71 L46.00 55.16 L46.80 55.52 L47.60 55.82 L48.40 56.03 L49.20 56.16 L50.00 56.20 L50.80 56.16 L51.60 56.03 L52.40 55.82 L53.20 55.52 L54.00 55.16 L54.80 54.71 L55.60 54.21 L56.40 53.64 L57.20 53.03 L58.00 52.37 L58.80 51.68 L59.60 50.97 L60.40 50.24 L61.20 49.51 L62.00 48.79 L62.80 48.08 L63.60 47.40 L64.40 46.76 L65.20 46.16 L66.00 45.62 L66.80 45.13 L67.60 44.71 L68.40 44.37 L69.20 44.10 L70.00 43.92 L70.80 43.82 L71.60 43.80 L72.40 43.88 L73.20 44.03 L74.00 44.27 L74.80 44.59 L75.60 44.98 L76.40 45.45 L77.20 45.97 L78.00 46.56 L78.80 47.19 L79.60 47.85 L80.40 48.55 L81.20 49.27 L82.00 50.00" fill="none" stroke="var(--hot,#F26A21)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#w1l50)"/><path d="M18.00 50.00 L18.80 49.27 L19.60 48.55 L20.40 47.85 L21.20 47.19 L22.00 46.56 L22.80 45.97 L23.60 45.45 L24.40 44.98 L25.20 44.59 L26.00 44.27 L26.80 44.03 L27.60 43.88 L28.40 43.80 L29.20 43.82 L30.00 43.92 L30.80 44.10 L31.60 44.37 L32.40 44.71 L33.20 45.13 L34.00 45.62 L34.80 46.16 L35.60 46.76 L36.40 47.40 L37.20 48.08 L38.00 48.79 L38.80 49.51 L39.60 50.24 L40.40 50.97 L41.20 51.68 L42.00 52.37 L42.80 53.03 L43.60 53.64 L44.40 54.21 L45.20 54.71 L46.00 55.16 L46.80 55.52 L47.60 55.82 L48.40 56.03 L49.20 56.16 L50.00 56.20 L50.80 56.16 L51.60 56.03 L52.40 55.82 L53.20 55.52 L54.00 55.16 L54.80 54.71 L55.60 54.21 L56.40 53.64 L57.20 53.03 L58.00 52.37 L58.80 51.68 L59.60 50.97 L60.40 50.24 L61.20 49.51 L62.00 48.79 L62.80 48.08 L63.60 47.40 L64.40 46.76 L65.20 46.16 L66.00 45.62 L66.80 45.13 L67.60 44.71 L68.40 44.37 L69.20 44.10 L70.00 43.92 L70.80 43.82 L71.60 43.80 L72.40 43.88 L73.20 44.03 L74.00 44.27 L74.80 44.59 L75.60 44.98 L76.40 45.45 L77.20 45.97 L78.00 46.56 L78.80 47.19 L79.60 47.85 L80.40 48.55 L81.20 49.27 L82.00 50.00" fill="none" stroke="var(--cold,#19B5E8)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#w1r50)"/><clipPath id="w1l67"><rect width="58" height="100"/></clipPath><clipPath id="w1r67"><rect x="58" width="42" height="100"/></clipPath><path d="M18.00 67.00 L18.80 66.27 L19.60 65.55 L20.40 64.85 L21.20 64.19 L22.00 63.56 L22.80 62.97 L23.60 62.45 L24.40 61.98 L25.20 61.59 L26.00 61.27 L26.80 61.03 L27.60 60.88 L28.40 60.80 L29.20 60.82 L30.00 60.92 L30.80 61.10 L31.60 61.37 L32.40 61.71 L33.20 62.13 L34.00 62.62 L34.80 63.16 L35.60 63.76 L36.40 64.40 L37.20 65.08 L38.00 65.79 L38.80 66.51 L39.60 67.24 L40.40 67.97 L41.20 68.68 L42.00 69.37 L42.80 70.03 L43.60 70.64 L44.40 71.21 L45.20 71.71 L46.00 72.16 L46.80 72.52 L47.60 72.82 L48.40 73.03 L49.20 73.16 L50.00 73.20 L50.80 73.16 L51.60 73.03 L52.40 72.82 L53.20 72.52 L54.00 72.16 L54.80 71.71 L55.60 71.21 L56.40 70.64 L57.20 70.03 L58.00 69.37 L58.80 68.68 L59.60 67.97 L60.40 67.24 L61.20 66.51 L62.00 65.79 L62.80 65.08 L63.60 64.40 L64.40 63.76 L65.20 63.16 L66.00 62.62 L66.80 62.13 L67.60 61.71 L68.40 61.37 L69.20 61.10 L70.00 60.92 L70.80 60.82 L71.60 60.80 L72.40 60.88 L73.20 61.03 L74.00 61.27 L74.80 61.59 L75.60 61.98 L76.40 62.45 L77.20 62.97 L78.00 63.56 L78.80 64.19 L79.60 64.85 L80.40 65.55 L81.20 66.27 L82.00 67.00" fill="none" stroke="var(--hot,#F26A21)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#w1l67)"/><path d="M18.00 67.00 L18.80 66.27 L19.60 65.55 L20.40 64.85 L21.20 64.19 L22.00 63.56 L22.80 62.97 L23.60 62.45 L24.40 61.98 L25.20 61.59 L26.00 61.27 L26.80 61.03 L27.60 60.88 L28.40 60.80 L29.20 60.82 L30.00 60.92 L30.80 61.10 L31.60 61.37 L32.40 61.71 L33.20 62.13 L34.00 62.62 L34.80 63.16 L35.60 63.76 L36.40 64.40 L37.20 65.08 L38.00 65.79 L38.80 66.51 L39.60 67.24 L40.40 67.97 L41.20 68.68 L42.00 69.37 L42.80 70.03 L43.60 70.64 L44.40 71.21 L45.20 71.71 L46.00 72.16 L46.80 72.52 L47.60 72.82 L48.40 73.03 L49.20 73.16 L50.00 73.20 L50.80 73.16 L51.60 73.03 L52.40 72.82 L53.20 72.52 L54.00 72.16 L54.80 71.71 L55.60 71.21 L56.40 70.64 L57.20 70.03 L58.00 69.37 L58.80 68.68 L59.60 67.97 L60.40 67.24 L61.20 66.51 L62.00 65.79 L62.80 65.08 L63.60 64.40 L64.40 63.76 L65.20 63.16 L66.00 62.62 L66.80 62.13 L67.60 61.71 L68.40 61.37 L69.20 61.10 L70.00 60.92 L70.80 60.82 L71.60 60.80 L72.40 60.88 L73.20 61.03 L74.00 61.27 L74.80 61.59 L75.60 61.98 L76.40 62.45 L77.20 62.97 L78.00 63.56 L78.80 64.19 L79.60 64.85 L80.40 65.55 L81.20 66.27 L82.00 67.00" fill="none" stroke="var(--cold,#19B5E8)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#w1r67)"/></symbol>
+<symbol id="w2" viewBox="0 0 112 100"><path d="M98.00 50.00 L97.99 61.18 L97.97 64.75 L97.94 67.34 L97.89 69.45 L97.84 71.26 L97.76 72.85 L97.68 74.29 L97.58 75.61 L97.47 76.82 L97.34 77.95 L97.20 79.01 L97.05 80.01 L96.88 80.95 L96.70 81.84 L96.50 82.69 L96.29 83.49 L96.07 84.26 L95.83 85.00 L95.58 85.70 L95.32 86.38 L95.03 87.02 L94.74 87.64 L94.43 88.24 L94.10 88.81 L93.76 89.36 L93.40 89.88 L93.02 90.39 L92.63 90.87 L92.21 91.34 L91.79 91.79 L91.34 92.21 L90.87 92.63 L90.39 93.02 L89.88 93.40 L89.36 93.76 L88.81 94.10 L88.24 94.43 L87.64 94.74 L87.02 95.03 L86.38 95.32 L85.70 95.58 L85.00 95.83 L84.26 96.07 L83.49 96.29 L82.69 96.50 L81.84 96.70 L80.95 96.88 L80.01 97.05 L79.01 97.20 L77.95 97.34 L76.82 97.47 L75.61 97.58 L74.29 97.68 L72.85 97.76 L71.26 97.84 L69.45 97.89 L67.34 97.94 L64.75 97.97 L61.18 97.99 L50.00 98.00 L38.82 97.99 L35.25 97.97 L32.66 97.94 L30.55 97.89 L28.74 97.84 L27.15 97.76 L25.71 97.68 L24.39 97.58 L23.18 97.47 L22.05 97.34 L20.99 97.20 L19.99 97.05 L19.05 96.88 L18.16 96.70 L17.31 96.50 L16.51 96.29 L15.74 96.07 L15.00 95.83 L14.30 95.58 L13.62 95.32 L12.98 95.03 L12.36 94.74 L11.76 94.43 L11.19 94.10 L10.64 93.76 L10.12 93.40 L9.61 93.02 L9.13 92.63 L8.66 92.21 L8.21 91.79 L7.79 91.34 L7.37 90.87 L6.98 90.39 L6.60 89.88 L6.24 89.36 L5.90 88.81 L5.57 88.24 L5.26 87.64 L4.97 87.02 L4.68 86.38 L4.42 85.70 L4.17 85.00 L3.93 84.26 L3.71 83.49 L3.50 82.69 L3.30 81.84 L3.12 80.95 L2.95 80.01 L2.80 79.01 L2.66 77.95 L2.53 76.82 L2.42 75.61 L2.32 74.29 L2.24 72.85 L2.16 71.26 L2.11 69.45 L2.06 67.34 L2.03 64.75 L2.01 61.18 L2.00 50.00 L2.01 38.82 L2.03 35.25 L2.06 32.66 L2.11 30.55 L2.16 28.74 L2.24 27.15 L2.32 25.71 L2.42 24.39 L2.53 23.18 L2.66 22.05 L2.80 20.99 L2.95 19.99 L3.12 19.05 L3.30 18.16 L3.50 17.31 L3.71 16.51 L3.93 15.74 L4.17 15.00 L4.42 14.30 L4.68 13.62 L4.97 12.98 L5.26 12.36 L5.57 11.76 L5.90 11.19 L6.24 10.64 L6.60 10.12 L6.98 9.61 L7.37 9.13 L7.79 8.66 L8.21 8.21 L8.66 7.79 L9.13 7.37 L9.61 6.98 L10.12 6.60 L10.64 6.24 L11.19 5.90 L11.76 5.57 L12.36 5.26 L12.98 4.97 L13.62 4.68 L14.30 4.42 L15.00 4.17 L15.74 3.93 L16.51 3.71 L17.31 3.50 L18.16 3.30 L19.05 3.12 L19.99 2.95 L20.99 2.80 L22.05 2.66 L23.18 2.53 L24.39 2.42 L25.71 2.32 L27.15 2.24 L28.74 2.16 L30.55 2.11 L32.66 2.06 L35.25 2.03 L38.82 2.01 L50.00 2.00 L61.18 2.01 L64.75 2.03 L67.34 2.06 L69.45 2.11 L71.26 2.16 L72.85 2.24 L74.29 2.32 L75.61 2.42 L76.82 2.53 L77.95 2.66 L79.01 2.80 L80.01 2.95 L80.95 3.12 L81.84 3.30 L82.69 3.50 L83.49 3.71 L84.26 3.93 L85.00 4.17 L85.70 4.42 L86.38 4.68 L87.02 4.97 L87.64 5.26 L88.24 5.57 L88.81 5.90 L89.36 6.24 L89.88 6.60 L90.39 6.98 L90.87 7.37 L91.34 7.79 L91.79 8.21 L92.21 8.66 L92.63 9.13 L93.02 9.61 L93.40 10.12 L93.76 10.64 L94.10 11.19 L94.43 11.76 L94.74 12.36 L95.03 12.98 L95.32 13.62 L95.58 14.30 L95.83 15.00 L96.07 15.74 L96.29 16.51 L96.50 17.31 L96.70 18.16 L96.88 19.05 L97.05 19.99 L97.20 20.99 L97.34 22.05 L97.47 23.18 L97.58 24.39 L97.68 25.71 L97.76 27.15 L97.84 28.74 L97.89 30.55 L97.94 32.66 L97.97 35.25 L97.99 38.82Z" fill="var(--tile,#0A1A2F)"/><mask id="w2m" maskUnits="userSpaceOnUse" x="0" y="0" width="116" height="100"><rect width="112" height="100" fill="#fff"/><path d="M7.00 33.00 L8.14 32.35 L9.28 31.72 L10.41 31.10 L11.55 30.50 L12.69 29.94 L13.82 29.43 L14.96 28.96 L16.10 28.55 L17.24 28.20 L18.38 27.92 L19.51 27.71 L20.65 27.57 L21.79 27.50 L22.93 27.52 L24.06 27.61 L25.20 27.77 L26.34 28.01 L27.48 28.31 L28.61 28.68 L29.75 29.11 L30.89 29.59 L32.02 30.13 L33.16 30.70 L34.30 31.30 L35.44 31.93 L36.58 32.57 L37.71 33.22 L38.85 33.86 L39.99 34.49 L41.12 35.10 L42.26 35.69 L43.40 36.23 L44.54 36.73 L45.67 37.18 L46.81 37.57 L47.95 37.90 L49.09 38.16 L50.23 38.35 L51.36 38.46 L52.50 38.50 L53.64 38.46 L54.77 38.35 L55.91 38.16 L57.05 37.90 L58.19 37.57 L59.33 37.18 L60.46 36.73 L61.60 36.23 L62.74 35.69 L63.88 35.10 L65.01 34.49 L66.15 33.86 L67.29 33.22 L68.42 32.57 L69.56 31.93 L70.70 31.30 L71.84 30.70 L72.97 30.13 L74.11 29.59 L75.25 29.11 L76.39 28.68 L77.53 28.31 L78.66 28.01 L79.80 27.77 L80.94 27.61 L82.08 27.52 L83.21 27.50 L84.35 27.57 L85.49 27.71 L86.62 27.92 L87.76 28.20 L88.90 28.55 L90.04 28.96 L91.17 29.43 L92.31 29.94 L93.45 30.50 L94.59 31.10 L95.72 31.72 L96.86 32.35 L98.00 33.00" fill="none" stroke="#000" stroke-width="11"/><path d="M7.00 50.00 L8.14 49.35 L9.28 48.72 L10.41 48.10 L11.55 47.50 L12.69 46.94 L13.82 46.43 L14.96 45.96 L16.10 45.55 L17.24 45.20 L18.38 44.92 L19.51 44.71 L20.65 44.57 L21.79 44.50 L22.93 44.52 L24.06 44.61 L25.20 44.77 L26.34 45.01 L27.48 45.31 L28.61 45.68 L29.75 46.11 L30.89 46.59 L32.02 47.13 L33.16 47.70 L34.30 48.30 L35.44 48.93 L36.58 49.57 L37.71 50.22 L38.85 50.86 L39.99 51.49 L41.12 52.10 L42.26 52.69 L43.40 53.23 L44.54 53.73 L45.67 54.18 L46.81 54.57 L47.95 54.90 L49.09 55.16 L50.23 55.35 L51.36 55.46 L52.50 55.50 L53.64 55.46 L54.77 55.35 L55.91 55.16 L57.05 54.90 L58.19 54.57 L59.33 54.18 L60.46 53.73 L61.60 53.23 L62.74 52.69 L63.88 52.10 L65.01 51.49 L66.15 50.86 L67.29 50.22 L68.42 49.57 L69.56 48.93 L70.70 48.30 L71.84 47.70 L72.97 47.13 L74.11 46.59 L75.25 46.11 L76.39 45.68 L77.53 45.31 L78.66 45.01 L79.80 44.77 L80.94 44.61 L82.08 44.52 L83.21 44.50 L84.35 44.57 L85.49 44.71 L86.62 44.92 L87.76 45.20 L88.90 45.55 L90.04 45.96 L91.17 46.43 L92.31 46.94 L93.45 47.50 L94.59 48.10 L95.72 48.72 L96.86 49.35 L98.00 50.00" fill="none" stroke="#000" stroke-width="11"/><path d="M7.00 67.00 L8.14 66.35 L9.28 65.72 L10.41 65.10 L11.55 64.50 L12.69 63.94 L13.82 63.43 L14.96 62.96 L16.10 62.55 L17.24 62.20 L18.38 61.92 L19.51 61.71 L20.65 61.57 L21.79 61.50 L22.93 61.52 L24.06 61.61 L25.20 61.77 L26.34 62.01 L27.48 62.31 L28.61 62.68 L29.75 63.11 L30.89 63.59 L32.02 64.13 L33.16 64.70 L34.30 65.30 L35.44 65.93 L36.58 66.57 L37.71 67.22 L38.85 67.86 L39.99 68.49 L41.12 69.10 L42.26 69.69 L43.40 70.23 L44.54 70.73 L45.67 71.18 L46.81 71.57 L47.95 71.90 L49.09 72.16 L50.23 72.35 L51.36 72.46 L52.50 72.50 L53.64 72.46 L54.77 72.35 L55.91 72.16 L57.05 71.90 L58.19 71.57 L59.33 71.18 L60.46 70.73 L61.60 70.23 L62.74 69.69 L63.88 69.10 L65.01 68.49 L66.15 67.86 L67.29 67.22 L68.42 66.57 L69.56 65.93 L70.70 65.30 L71.84 64.70 L72.97 64.13 L74.11 63.59 L75.25 63.11 L76.39 62.68 L77.53 62.31 L78.66 62.01 L79.80 61.77 L80.94 61.61 L82.08 61.52 L83.21 61.50 L84.35 61.57 L85.49 61.71 L86.62 61.92 L87.76 62.20 L88.90 62.55 L90.04 62.96 L91.17 63.43 L92.31 63.94 L93.45 64.50 L94.59 65.10 L95.72 65.72 L96.86 66.35 L98.00 67.00" fill="none" stroke="#000" stroke-width="11"/></mask><rect x="14" y="19" width="40" height="62" rx="3" fill="var(--hot,#F26A21)" mask="url(#w2m)"/><path d="M7.00 33.00 L8.14 32.35 L9.28 31.72 L10.41 31.10 L11.55 30.50 L12.69 29.94 L13.82 29.43 L14.96 28.96 L16.10 28.55 L17.24 28.20 L18.38 27.92 L19.51 27.71 L20.65 27.57 L21.79 27.50 L22.93 27.52 L24.06 27.61 L25.20 27.77 L26.34 28.01 L27.48 28.31 L28.61 28.68 L29.75 29.11 L30.89 29.59 L32.02 30.13 L33.16 30.70 L34.30 31.30 L35.44 31.93 L36.58 32.57 L37.71 33.22 L38.85 33.86 L39.99 34.49 L41.12 35.10 L42.26 35.69 L43.40 36.23 L44.54 36.73 L45.67 37.18 L46.81 37.57 L47.95 37.90 L49.09 38.16 L50.23 38.35 L51.36 38.46 L52.50 38.50 L53.64 38.46 L54.77 38.35 L55.91 38.16 L57.05 37.90 L58.19 37.57 L59.33 37.18 L60.46 36.73 L61.60 36.23 L62.74 35.69 L63.88 35.10 L65.01 34.49 L66.15 33.86 L67.29 33.22 L68.42 32.57 L69.56 31.93 L70.70 31.30 L71.84 30.70 L72.97 30.13 L74.11 29.59 L75.25 29.11 L76.39 28.68 L77.53 28.31 L78.66 28.01 L79.80 27.77 L80.94 27.61 L82.08 27.52 L83.21 27.50 L84.35 27.57 L85.49 27.71 L86.62 27.92 L87.76 28.20 L88.90 28.55 L90.04 28.96 L91.17 29.43 L92.31 29.94 L93.45 30.50 L94.59 31.10 L95.72 31.72 L96.86 32.35 L98.00 33.00" fill="none" stroke="var(--cold,#19B5E8)" stroke-width="5.5" stroke-linejoin="round"/><polygon points="97,27.5 109,33 97,38.5" fill="var(--cold,#19B5E8)"/><path d="M7.00 50.00 L8.14 49.35 L9.28 48.72 L10.41 48.10 L11.55 47.50 L12.69 46.94 L13.82 46.43 L14.96 45.96 L16.10 45.55 L17.24 45.20 L18.38 44.92 L19.51 44.71 L20.65 44.57 L21.79 44.50 L22.93 44.52 L24.06 44.61 L25.20 44.77 L26.34 45.01 L27.48 45.31 L28.61 45.68 L29.75 46.11 L30.89 46.59 L32.02 47.13 L33.16 47.70 L34.30 48.30 L35.44 48.93 L36.58 49.57 L37.71 50.22 L38.85 50.86 L39.99 51.49 L41.12 52.10 L42.26 52.69 L43.40 53.23 L44.54 53.73 L45.67 54.18 L46.81 54.57 L47.95 54.90 L49.09 55.16 L50.23 55.35 L51.36 55.46 L52.50 55.50 L53.64 55.46 L54.77 55.35 L55.91 55.16 L57.05 54.90 L58.19 54.57 L59.33 54.18 L60.46 53.73 L61.60 53.23 L62.74 52.69 L63.88 52.10 L65.01 51.49 L66.15 50.86 L67.29 50.22 L68.42 49.57 L69.56 48.93 L70.70 48.30 L71.84 47.70 L72.97 47.13 L74.11 46.59 L75.25 46.11 L76.39 45.68 L77.53 45.31 L78.66 45.01 L79.80 44.77 L80.94 44.61 L82.08 44.52 L83.21 44.50 L84.35 44.57 L85.49 44.71 L86.62 44.92 L87.76 45.20 L88.90 45.55 L90.04 45.96 L91.17 46.43 L92.31 46.94 L93.45 47.50 L94.59 48.10 L95.72 48.72 L96.86 49.35 L98.00 50.00" fill="none" stroke="var(--cold,#19B5E8)" stroke-width="5.5" stroke-linejoin="round"/><polygon points="97,44.5 109,50 97,55.5" fill="var(--cold,#19B5E8)"/><path d="M7.00 67.00 L8.14 66.35 L9.28 65.72 L10.41 65.10 L11.55 64.50 L12.69 63.94 L13.82 63.43 L14.96 62.96 L16.10 62.55 L17.24 62.20 L18.38 61.92 L19.51 61.71 L20.65 61.57 L21.79 61.50 L22.93 61.52 L24.06 61.61 L25.20 61.77 L26.34 62.01 L27.48 62.31 L28.61 62.68 L29.75 63.11 L30.89 63.59 L32.02 64.13 L33.16 64.70 L34.30 65.30 L35.44 65.93 L36.58 66.57 L37.71 67.22 L38.85 67.86 L39.99 68.49 L41.12 69.10 L42.26 69.69 L43.40 70.23 L44.54 70.73 L45.67 71.18 L46.81 71.57 L47.95 71.90 L49.09 72.16 L50.23 72.35 L51.36 72.46 L52.50 72.50 L53.64 72.46 L54.77 72.35 L55.91 72.16 L57.05 71.90 L58.19 71.57 L59.33 71.18 L60.46 70.73 L61.60 70.23 L62.74 69.69 L63.88 69.10 L65.01 68.49 L66.15 67.86 L67.29 67.22 L68.42 66.57 L69.56 65.93 L70.70 65.30 L71.84 64.70 L72.97 64.13 L74.11 63.59 L75.25 63.11 L76.39 62.68 L77.53 62.31 L78.66 62.01 L79.80 61.77 L80.94 61.61 L82.08 61.52 L83.21 61.50 L84.35 61.57 L85.49 61.71 L86.62 61.92 L87.76 62.20 L88.90 62.55 L90.04 62.96 L91.17 63.43 L92.31 63.94 L93.45 64.50 L94.59 65.10 L95.72 65.72 L96.86 66.35 L98.00 67.00" fill="none" stroke="var(--cold,#19B5E8)" stroke-width="5.5" stroke-linejoin="round"/><polygon points="97,61.5 109,67 97,72.5" fill="var(--cold,#19B5E8)"/></symbol>
+<symbol id="w4" viewBox="0 0 100 100"><path d="M98.00 50.00 L97.99 61.18 L97.97 64.75 L97.94 67.34 L97.89 69.45 L97.84 71.26 L97.76 72.85 L97.68 74.29 L97.58 75.61 L97.47 76.82 L97.34 77.95 L97.20 79.01 L97.05 80.01 L96.88 80.95 L96.70 81.84 L96.50 82.69 L96.29 83.49 L96.07 84.26 L95.83 85.00 L95.58 85.70 L95.32 86.38 L95.03 87.02 L94.74 87.64 L94.43 88.24 L94.10 88.81 L93.76 89.36 L93.40 89.88 L93.02 90.39 L92.63 90.87 L92.21 91.34 L91.79 91.79 L91.34 92.21 L90.87 92.63 L90.39 93.02 L89.88 93.40 L89.36 93.76 L88.81 94.10 L88.24 94.43 L87.64 94.74 L87.02 95.03 L86.38 95.32 L85.70 95.58 L85.00 95.83 L84.26 96.07 L83.49 96.29 L82.69 96.50 L81.84 96.70 L80.95 96.88 L80.01 97.05 L79.01 97.20 L77.95 97.34 L76.82 97.47 L75.61 97.58 L74.29 97.68 L72.85 97.76 L71.26 97.84 L69.45 97.89 L67.34 97.94 L64.75 97.97 L61.18 97.99 L50.00 98.00 L38.82 97.99 L35.25 97.97 L32.66 97.94 L30.55 97.89 L28.74 97.84 L27.15 97.76 L25.71 97.68 L24.39 97.58 L23.18 97.47 L22.05 97.34 L20.99 97.20 L19.99 97.05 L19.05 96.88 L18.16 96.70 L17.31 96.50 L16.51 96.29 L15.74 96.07 L15.00 95.83 L14.30 95.58 L13.62 95.32 L12.98 95.03 L12.36 94.74 L11.76 94.43 L11.19 94.10 L10.64 93.76 L10.12 93.40 L9.61 93.02 L9.13 92.63 L8.66 92.21 L8.21 91.79 L7.79 91.34 L7.37 90.87 L6.98 90.39 L6.60 89.88 L6.24 89.36 L5.90 88.81 L5.57 88.24 L5.26 87.64 L4.97 87.02 L4.68 86.38 L4.42 85.70 L4.17 85.00 L3.93 84.26 L3.71 83.49 L3.50 82.69 L3.30 81.84 L3.12 80.95 L2.95 80.01 L2.80 79.01 L2.66 77.95 L2.53 76.82 L2.42 75.61 L2.32 74.29 L2.24 72.85 L2.16 71.26 L2.11 69.45 L2.06 67.34 L2.03 64.75 L2.01 61.18 L2.00 50.00 L2.01 38.82 L2.03 35.25 L2.06 32.66 L2.11 30.55 L2.16 28.74 L2.24 27.15 L2.32 25.71 L2.42 24.39 L2.53 23.18 L2.66 22.05 L2.80 20.99 L2.95 19.99 L3.12 19.05 L3.30 18.16 L3.50 17.31 L3.71 16.51 L3.93 15.74 L4.17 15.00 L4.42 14.30 L4.68 13.62 L4.97 12.98 L5.26 12.36 L5.57 11.76 L5.90 11.19 L6.24 10.64 L6.60 10.12 L6.98 9.61 L7.37 9.13 L7.79 8.66 L8.21 8.21 L8.66 7.79 L9.13 7.37 L9.61 6.98 L10.12 6.60 L10.64 6.24 L11.19 5.90 L11.76 5.57 L12.36 5.26 L12.98 4.97 L13.62 4.68 L14.30 4.42 L15.00 4.17 L15.74 3.93 L16.51 3.71 L17.31 3.50 L18.16 3.30 L19.05 3.12 L19.99 2.95 L20.99 2.80 L22.05 2.66 L23.18 2.53 L24.39 2.42 L25.71 2.32 L27.15 2.24 L28.74 2.16 L30.55 2.11 L32.66 2.06 L35.25 2.03 L38.82 2.01 L50.00 2.00 L61.18 2.01 L64.75 2.03 L67.34 2.06 L69.45 2.11 L71.26 2.16 L72.85 2.24 L74.29 2.32 L75.61 2.42 L76.82 2.53 L77.95 2.66 L79.01 2.80 L80.01 2.95 L80.95 3.12 L81.84 3.30 L82.69 3.50 L83.49 3.71 L84.26 3.93 L85.00 4.17 L85.70 4.42 L86.38 4.68 L87.02 4.97 L87.64 5.26 L88.24 5.57 L88.81 5.90 L89.36 6.24 L89.88 6.60 L90.39 6.98 L90.87 7.37 L91.34 7.79 L91.79 8.21 L92.21 8.66 L92.63 9.13 L93.02 9.61 L93.40 10.12 L93.76 10.64 L94.10 11.19 L94.43 11.76 L94.74 12.36 L95.03 12.98 L95.32 13.62 L95.58 14.30 L95.83 15.00 L96.07 15.74 L96.29 16.51 L96.50 17.31 L96.70 18.16 L96.88 19.05 L97.05 19.99 L97.20 20.99 L97.34 22.05 L97.47 23.18 L97.58 24.39 L97.68 25.71 L97.76 27.15 L97.84 28.74 L97.89 30.55 L97.94 32.66 L97.97 35.25 L97.99 38.82Z" fill="var(--tile,#0A1A2F)"/><clipPath id="w4l"><rect width="50" height="100"/></clipPath><clipPath id="w4r"><rect x="50" width="50" height="100"/></clipPath><path d="M16.00 32.00 L16.49 31.00 L16.97 30.03 L17.46 29.09 L17.94 28.21 L18.43 27.38 L18.91 26.63 L19.40 25.95 L19.89 25.37 L20.37 24.87 L20.86 24.47 L21.34 24.17 L21.83 23.98 L22.31 23.89 L22.80 23.90 L23.29 24.01 L23.77 24.23 L24.26 24.54 L24.74 24.93 L25.23 25.41 L25.71 25.97 L26.20 26.59 L26.69 27.27 L27.17 28.00 L27.66 28.76 L28.14 29.56 L28.63 30.37 L29.11 31.19 L29.60 32.00 L30.09 32.80 L30.57 33.57 L31.06 34.31 L31.54 35.01 L32.03 35.66 L32.51 36.25 L33.00 36.77 L33.49 37.23 L33.97 37.61 L34.46 37.91 L34.94 38.13 L35.43 38.27 L35.91 38.32 L36.40 38.30 L36.89 38.20 L37.37 38.02 L37.86 37.76 L38.34 37.44 L38.83 37.06 L39.31 36.62 L39.80 36.14 L40.29 35.61 L40.77 35.04 L41.26 34.45 L41.74 33.85 L42.23 33.23 L42.71 32.61 L43.20 32.00 L43.69 31.40 L44.17 30.83 L44.66 30.28 L45.14 29.77 L45.63 29.30 L46.11 28.87 L46.60 28.50 L47.09 28.18 L47.57 27.92 L48.06 27.71 L48.54 27.57 L49.03 27.49 L49.51 27.46 L50.00 27.50 L50.49 27.59 L50.97 27.74 L51.46 27.93 L51.94 28.18 L52.43 28.46 L52.91 28.78 L53.40 29.14 L53.89 29.51 L54.37 29.91 L54.86 30.33 L55.34 30.75 L55.83 31.17 L56.31 31.59 L56.80 32.00 L57.29 32.40 L57.77 32.77 L58.26 33.13 L58.74 33.45 L59.23 33.74 L59.71 34.00 L60.20 34.23 L60.69 34.41 L61.17 34.56 L61.66 34.66 L62.14 34.73 L62.63 34.76 L63.11 34.75 L63.60 34.70 L64.09 34.62 L64.57 34.51 L65.06 34.37 L65.54 34.20 L66.03 34.01 L66.51 33.81 L67.00 33.59 L67.49 33.36 L67.97 33.13 L68.46 32.89 L68.94 32.66 L69.43 32.43 L69.91 32.21 L70.40 32.00 L70.89 31.81 L71.37 31.63 L71.86 31.47 L72.34 31.33 L72.83 31.21 L73.31 31.12 L73.80 31.05 L74.29 30.99 L74.77 30.97 L75.26 30.96 L75.74 30.97 L76.23 31.00 L76.71 31.04 L77.20 31.10 L77.69 31.17 L78.17 31.25 L78.66 31.33 L79.14 31.42 L79.63 31.51 L80.11 31.60 L80.60 31.68 L81.09 31.76 L81.57 31.83 L82.06 31.89 L82.54 31.94 L83.03 31.97 L83.51 31.99 L84.00 32.00" fill="none" stroke="var(--hot,#F26A21)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#w4l)"/><path d="M16.00 32.00 L16.49 31.00 L16.97 30.03 L17.46 29.09 L17.94 28.21 L18.43 27.38 L18.91 26.63 L19.40 25.95 L19.89 25.37 L20.37 24.87 L20.86 24.47 L21.34 24.17 L21.83 23.98 L22.31 23.89 L22.80 23.90 L23.29 24.01 L23.77 24.23 L24.26 24.54 L24.74 24.93 L25.23 25.41 L25.71 25.97 L26.20 26.59 L26.69 27.27 L27.17 28.00 L27.66 28.76 L28.14 29.56 L28.63 30.37 L29.11 31.19 L29.60 32.00 L30.09 32.80 L30.57 33.57 L31.06 34.31 L31.54 35.01 L32.03 35.66 L32.51 36.25 L33.00 36.77 L33.49 37.23 L33.97 37.61 L34.46 37.91 L34.94 38.13 L35.43 38.27 L35.91 38.32 L36.40 38.30 L36.89 38.20 L37.37 38.02 L37.86 37.76 L38.34 37.44 L38.83 37.06 L39.31 36.62 L39.80 36.14 L40.29 35.61 L40.77 35.04 L41.26 34.45 L41.74 33.85 L42.23 33.23 L42.71 32.61 L43.20 32.00 L43.69 31.40 L44.17 30.83 L44.66 30.28 L45.14 29.77 L45.63 29.30 L46.11 28.87 L46.60 28.50 L47.09 28.18 L47.57 27.92 L48.06 27.71 L48.54 27.57 L49.03 27.49 L49.51 27.46 L50.00 27.50 L50.49 27.59 L50.97 27.74 L51.46 27.93 L51.94 28.18 L52.43 28.46 L52.91 28.78 L53.40 29.14 L53.89 29.51 L54.37 29.91 L54.86 30.33 L55.34 30.75 L55.83 31.17 L56.31 31.59 L56.80 32.00 L57.29 32.40 L57.77 32.77 L58.26 33.13 L58.74 33.45 L59.23 33.74 L59.71 34.00 L60.20 34.23 L60.69 34.41 L61.17 34.56 L61.66 34.66 L62.14 34.73 L62.63 34.76 L63.11 34.75 L63.60 34.70 L64.09 34.62 L64.57 34.51 L65.06 34.37 L65.54 34.20 L66.03 34.01 L66.51 33.81 L67.00 33.59 L67.49 33.36 L67.97 33.13 L68.46 32.89 L68.94 32.66 L69.43 32.43 L69.91 32.21 L70.40 32.00 L70.89 31.81 L71.37 31.63 L71.86 31.47 L72.34 31.33 L72.83 31.21 L73.31 31.12 L73.80 31.05 L74.29 30.99 L74.77 30.97 L75.26 30.96 L75.74 30.97 L76.23 31.00 L76.71 31.04 L77.20 31.10 L77.69 31.17 L78.17 31.25 L78.66 31.33 L79.14 31.42 L79.63 31.51 L80.11 31.60 L80.60 31.68 L81.09 31.76 L81.57 31.83 L82.06 31.89 L82.54 31.94 L83.03 31.97 L83.51 31.99 L84.00 32.00" fill="none" stroke="var(--cold,#19B5E8)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#w4r)"/><path d="M16.00 50.00 L16.49 49.00 L16.97 48.03 L17.46 47.09 L17.94 46.21 L18.43 45.38 L18.91 44.63 L19.40 43.95 L19.89 43.37 L20.37 42.87 L20.86 42.47 L21.34 42.17 L21.83 41.98 L22.31 41.89 L22.80 41.90 L23.29 42.01 L23.77 42.23 L24.26 42.54 L24.74 42.93 L25.23 43.41 L25.71 43.97 L26.20 44.59 L26.69 45.27 L27.17 46.00 L27.66 46.76 L28.14 47.56 L28.63 48.37 L29.11 49.19 L29.60 50.00 L30.09 50.80 L30.57 51.57 L31.06 52.31 L31.54 53.01 L32.03 53.66 L32.51 54.25 L33.00 54.77 L33.49 55.23 L33.97 55.61 L34.46 55.91 L34.94 56.13 L35.43 56.27 L35.91 56.32 L36.40 56.30 L36.89 56.20 L37.37 56.02 L37.86 55.76 L38.34 55.44 L38.83 55.06 L39.31 54.62 L39.80 54.14 L40.29 53.61 L40.77 53.04 L41.26 52.45 L41.74 51.85 L42.23 51.23 L42.71 50.61 L43.20 50.00 L43.69 49.40 L44.17 48.83 L44.66 48.28 L45.14 47.77 L45.63 47.30 L46.11 46.87 L46.60 46.50 L47.09 46.18 L47.57 45.92 L48.06 45.71 L48.54 45.57 L49.03 45.49 L49.51 45.46 L50.00 45.50 L50.49 45.59 L50.97 45.74 L51.46 45.93 L51.94 46.18 L52.43 46.46 L52.91 46.78 L53.40 47.14 L53.89 47.51 L54.37 47.91 L54.86 48.33 L55.34 48.75 L55.83 49.17 L56.31 49.59 L56.80 50.00 L57.29 50.40 L57.77 50.77 L58.26 51.13 L58.74 51.45 L59.23 51.74 L59.71 52.00 L60.20 52.23 L60.69 52.41 L61.17 52.56 L61.66 52.66 L62.14 52.73 L62.63 52.76 L63.11 52.75 L63.60 52.70 L64.09 52.62 L64.57 52.51 L65.06 52.37 L65.54 52.20 L66.03 52.01 L66.51 51.81 L67.00 51.59 L67.49 51.36 L67.97 51.13 L68.46 50.89 L68.94 50.66 L69.43 50.43 L69.91 50.21 L70.40 50.00 L70.89 49.81 L71.37 49.63 L71.86 49.47 L72.34 49.33 L72.83 49.21 L73.31 49.12 L73.80 49.05 L74.29 48.99 L74.77 48.97 L75.26 48.96 L75.74 48.97 L76.23 49.00 L76.71 49.04 L77.20 49.10 L77.69 49.17 L78.17 49.25 L78.66 49.33 L79.14 49.42 L79.63 49.51 L80.11 49.60 L80.60 49.68 L81.09 49.76 L81.57 49.83 L82.06 49.89 L82.54 49.94 L83.03 49.97 L83.51 49.99 L84.00 50.00" fill="none" stroke="var(--hot,#F26A21)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#w4l)"/><path d="M16.00 50.00 L16.49 49.00 L16.97 48.03 L17.46 47.09 L17.94 46.21 L18.43 45.38 L18.91 44.63 L19.40 43.95 L19.89 43.37 L20.37 42.87 L20.86 42.47 L21.34 42.17 L21.83 41.98 L22.31 41.89 L22.80 41.90 L23.29 42.01 L23.77 42.23 L24.26 42.54 L24.74 42.93 L25.23 43.41 L25.71 43.97 L26.20 44.59 L26.69 45.27 L27.17 46.00 L27.66 46.76 L28.14 47.56 L28.63 48.37 L29.11 49.19 L29.60 50.00 L30.09 50.80 L30.57 51.57 L31.06 52.31 L31.54 53.01 L32.03 53.66 L32.51 54.25 L33.00 54.77 L33.49 55.23 L33.97 55.61 L34.46 55.91 L34.94 56.13 L35.43 56.27 L35.91 56.32 L36.40 56.30 L36.89 56.20 L37.37 56.02 L37.86 55.76 L38.34 55.44 L38.83 55.06 L39.31 54.62 L39.80 54.14 L40.29 53.61 L40.77 53.04 L41.26 52.45 L41.74 51.85 L42.23 51.23 L42.71 50.61 L43.20 50.00 L43.69 49.40 L44.17 48.83 L44.66 48.28 L45.14 47.77 L45.63 47.30 L46.11 46.87 L46.60 46.50 L47.09 46.18 L47.57 45.92 L48.06 45.71 L48.54 45.57 L49.03 45.49 L49.51 45.46 L50.00 45.50 L50.49 45.59 L50.97 45.74 L51.46 45.93 L51.94 46.18 L52.43 46.46 L52.91 46.78 L53.40 47.14 L53.89 47.51 L54.37 47.91 L54.86 48.33 L55.34 48.75 L55.83 49.17 L56.31 49.59 L56.80 50.00 L57.29 50.40 L57.77 50.77 L58.26 51.13 L58.74 51.45 L59.23 51.74 L59.71 52.00 L60.20 52.23 L60.69 52.41 L61.17 52.56 L61.66 52.66 L62.14 52.73 L62.63 52.76 L63.11 52.75 L63.60 52.70 L64.09 52.62 L64.57 52.51 L65.06 52.37 L65.54 52.20 L66.03 52.01 L66.51 51.81 L67.00 51.59 L67.49 51.36 L67.97 51.13 L68.46 50.89 L68.94 50.66 L69.43 50.43 L69.91 50.21 L70.40 50.00 L70.89 49.81 L71.37 49.63 L71.86 49.47 L72.34 49.33 L72.83 49.21 L73.31 49.12 L73.80 49.05 L74.29 48.99 L74.77 48.97 L75.26 48.96 L75.74 48.97 L76.23 49.00 L76.71 49.04 L77.20 49.10 L77.69 49.17 L78.17 49.25 L78.66 49.33 L79.14 49.42 L79.63 49.51 L80.11 49.60 L80.60 49.68 L81.09 49.76 L81.57 49.83 L82.06 49.89 L82.54 49.94 L83.03 49.97 L83.51 49.99 L84.00 50.00" fill="none" stroke="var(--cold,#19B5E8)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#w4r)"/><path d="M16.00 68.00 L16.49 67.00 L16.97 66.03 L17.46 65.09 L17.94 64.21 L18.43 63.38 L18.91 62.63 L19.40 61.95 L19.89 61.37 L20.37 60.87 L20.86 60.47 L21.34 60.17 L21.83 59.98 L22.31 59.89 L22.80 59.90 L23.29 60.01 L23.77 60.23 L24.26 60.54 L24.74 60.93 L25.23 61.41 L25.71 61.97 L26.20 62.59 L26.69 63.27 L27.17 64.00 L27.66 64.76 L28.14 65.56 L28.63 66.37 L29.11 67.19 L29.60 68.00 L30.09 68.80 L30.57 69.57 L31.06 70.31 L31.54 71.01 L32.03 71.66 L32.51 72.25 L33.00 72.77 L33.49 73.23 L33.97 73.61 L34.46 73.91 L34.94 74.13 L35.43 74.27 L35.91 74.32 L36.40 74.30 L36.89 74.20 L37.37 74.02 L37.86 73.76 L38.34 73.44 L38.83 73.06 L39.31 72.62 L39.80 72.14 L40.29 71.61 L40.77 71.04 L41.26 70.45 L41.74 69.85 L42.23 69.23 L42.71 68.61 L43.20 68.00 L43.69 67.40 L44.17 66.83 L44.66 66.28 L45.14 65.77 L45.63 65.30 L46.11 64.87 L46.60 64.50 L47.09 64.18 L47.57 63.92 L48.06 63.71 L48.54 63.57 L49.03 63.49 L49.51 63.46 L50.00 63.50 L50.49 63.59 L50.97 63.74 L51.46 63.93 L51.94 64.18 L52.43 64.46 L52.91 64.78 L53.40 65.14 L53.89 65.51 L54.37 65.91 L54.86 66.33 L55.34 66.75 L55.83 67.17 L56.31 67.59 L56.80 68.00 L57.29 68.40 L57.77 68.77 L58.26 69.13 L58.74 69.45 L59.23 69.74 L59.71 70.00 L60.20 70.23 L60.69 70.41 L61.17 70.56 L61.66 70.66 L62.14 70.73 L62.63 70.76 L63.11 70.75 L63.60 70.70 L64.09 70.62 L64.57 70.51 L65.06 70.37 L65.54 70.20 L66.03 70.01 L66.51 69.81 L67.00 69.59 L67.49 69.36 L67.97 69.13 L68.46 68.89 L68.94 68.66 L69.43 68.43 L69.91 68.21 L70.40 68.00 L70.89 67.81 L71.37 67.63 L71.86 67.47 L72.34 67.33 L72.83 67.21 L73.31 67.12 L73.80 67.05 L74.29 66.99 L74.77 66.97 L75.26 66.96 L75.74 66.97 L76.23 67.00 L76.71 67.04 L77.20 67.10 L77.69 67.17 L78.17 67.25 L78.66 67.33 L79.14 67.42 L79.63 67.51 L80.11 67.60 L80.60 67.68 L81.09 67.76 L81.57 67.83 L82.06 67.89 L82.54 67.94 L83.03 67.97 L83.51 67.99 L84.00 68.00" fill="none" stroke="var(--hot,#F26A21)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#w4l)"/><path d="M16.00 68.00 L16.49 67.00 L16.97 66.03 L17.46 65.09 L17.94 64.21 L18.43 63.38 L18.91 62.63 L19.40 61.95 L19.89 61.37 L20.37 60.87 L20.86 60.47 L21.34 60.17 L21.83 59.98 L22.31 59.89 L22.80 59.90 L23.29 60.01 L23.77 60.23 L24.26 60.54 L24.74 60.93 L25.23 61.41 L25.71 61.97 L26.20 62.59 L26.69 63.27 L27.17 64.00 L27.66 64.76 L28.14 65.56 L28.63 66.37 L29.11 67.19 L29.60 68.00 L30.09 68.80 L30.57 69.57 L31.06 70.31 L31.54 71.01 L32.03 71.66 L32.51 72.25 L33.00 72.77 L33.49 73.23 L33.97 73.61 L34.46 73.91 L34.94 74.13 L35.43 74.27 L35.91 74.32 L36.40 74.30 L36.89 74.20 L37.37 74.02 L37.86 73.76 L38.34 73.44 L38.83 73.06 L39.31 72.62 L39.80 72.14 L40.29 71.61 L40.77 71.04 L41.26 70.45 L41.74 69.85 L42.23 69.23 L42.71 68.61 L43.20 68.00 L43.69 67.40 L44.17 66.83 L44.66 66.28 L45.14 65.77 L45.63 65.30 L46.11 64.87 L46.60 64.50 L47.09 64.18 L47.57 63.92 L48.06 63.71 L48.54 63.57 L49.03 63.49 L49.51 63.46 L50.00 63.50 L50.49 63.59 L50.97 63.74 L51.46 63.93 L51.94 64.18 L52.43 64.46 L52.91 64.78 L53.40 65.14 L53.89 65.51 L54.37 65.91 L54.86 66.33 L55.34 66.75 L55.83 67.17 L56.31 67.59 L56.80 68.00 L57.29 68.40 L57.77 68.77 L58.26 69.13 L58.74 69.45 L59.23 69.74 L59.71 70.00 L60.20 70.23 L60.69 70.41 L61.17 70.56 L61.66 70.66 L62.14 70.73 L62.63 70.76 L63.11 70.75 L63.60 70.70 L64.09 70.62 L64.57 70.51 L65.06 70.37 L65.54 70.20 L66.03 70.01 L66.51 69.81 L67.00 69.59 L67.49 69.36 L67.97 69.13 L68.46 68.89 L68.94 68.66 L69.43 68.43 L69.91 68.21 L70.40 68.00 L70.89 67.81 L71.37 67.63 L71.86 67.47 L72.34 67.33 L72.83 67.21 L73.31 67.12 L73.80 67.05 L74.29 66.99 L74.77 66.97 L75.26 66.96 L75.74 66.97 L76.23 67.00 L76.71 67.04 L77.20 67.10 L77.69 67.17 L78.17 67.25 L78.66 67.33 L79.14 67.42 L79.63 67.51 L80.11 67.60 L80.60 67.68 L81.09 67.76 L81.57 67.83 L82.06 67.89 L82.54 67.94 L83.03 67.97 L83.51 67.99 L84.00 68.00" fill="none" stroke="var(--cold,#19B5E8)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#w4r)"/></symbol>
+</defs></svg>
+
+<header class="bar"><div class="wrap">
+<a class="logo" href="#top" aria-label="CRYOGENX4"><svg aria-hidden="true" style="--tile:#1B3557"><use href="#w1"/></svg><span class="word">CRYOGEN<span class="x4">X4</span></span></a>
+<a class="btn btn-blue" href="sms:+18324937915?&body=Hi%20Dave%2C%20I%20saw%20the%20CRYOGENX4%20brewery%20page.%20I%27d%20like%20to%20talk%20about%20our%20chillers.">Text Dave<span>&nbsp;832-493-7915</span></a>
+</div></header>
+<main id="top">
+
+<!-- 1. the hero: what they want -->
+<section class="hero">
+<svg class="field" viewBox="0 0 1500 600" preserveAspectRatio="none" aria-hidden="true">
+<g class="d1"><path d="M0 140c75-34 150 34 225 0s150-34 225 0 150 34 225 0 150-34 225 0 150 34 225 0 150-34 225 0 150 34 225 0" stroke="#F26A21" opacity=".35"/><path d="M0 470c75-30 150 30 225 0s150-30 225 0 150 30 225 0 150-30 225 0 150 30 225 0 150-30 225 0 150 30 225 0" stroke="#19B5E8" opacity=".35"/></g>
+<g class="d2"><path d="M0 300c100-40 200 40 300 0s200-40 300 0 200 40 300 0 200-40 300 0 200 40 300 0 200-40 300 0" stroke="#19B5E8" opacity=".22"/></g>
+</svg>
+<div class="wrap"><div class="grid">
+<div class="htxt">
+<p class="for">For breweries and beverage makers</p>
+<h1>Recover up to 40% of what you spend on HVAC and refrigeration.<sup>*</sup></h1>
+<p class="lead">Glycol chillers, cold rooms and rooftop units run every hour there's beer in the tanks, and aging equipment builds overspend into every bill. The full program takes it back out. It starts with one CRYOGENX4 treatment on the chillers you already own, installed in about a day while you keep brewing.</p>
+<div class="ctas2"><a class="btn btn-blue" href="#start">Start with one chiller</a><a class="ghost" href="#math">Run your brewery's numbers</a></div>
+<p class="sub2">Step one is CRYOGENX4 alone, typically 12 to 20% on treated equipment. No shutdown, no new equipment.</p>
+</div>
+<figure class="hfig"><svg class="art" viewBox="0 0 680 578" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a brewery cellar: a row of stainless conical fermenters wrapped in glycol cooling jackets, fed by a glycol chiller."><defs><linearGradient id="steel" x1="0" x2="1"><stop offset="0" stop-color="#3E5874"/><stop offset=".45" stop-color="#7F97AF"/><stop offset=".6" stop-color="#5D7690"/><stop offset="1" stop-color="#2C4460"/></linearGradient><linearGradient id="room" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1E37"/><stop offset="1" stop-color="#132D4D"/></linearGradient></defs><rect width="680" height="578" fill="url(#room)"/><rect y="420" width="680" height="158" fill="#0A1A2F"/><path d="M0 420 H680" stroke="#25456B" stroke-width="2"/><path d="M40 34 H600" stroke="#79E0FF" stroke-width="6" stroke-linecap="round" opacity=".9"/><path d="M40 22 H600" stroke="#F26A21" stroke-width="4" stroke-linecap="round" opacity=".5"/><g transform="translate(28 40)"><rect x="-4" y="372" width="128" height="8" rx="3" fill="#0F2440"/><path d="M26 120 L18 372 M94 120 L102 372" stroke="#5E7690" stroke-width="5"/><path d="M20 34 Q20 8 46 8 H74 Q100 8 100 34 V250 L68 320 H52 L20 250 Z" fill="url(#steel)" stroke="#9FB4C8" stroke-width="2"/><rect x="20" y="62" width="80" height="16" fill="#19B5E8" opacity=".75"/><rect x="20" y="134" width="80" height="16" fill="#19B5E8" opacity=".75"/><rect x="20" y="206" width="80" height="16" fill="#19B5E8" opacity=".75"/><rect x="54" y="318" width="12" height="20" rx="2" fill="#5E7690"/><rect x="40" y="22" width="40" height="6" rx="3" fill="#C9D8E6" opacity=".5"/><path d="M60 8 V-6" stroke="#79E0FF" stroke-width="5"/><circle cx="86" cy="100" r="7" fill="#0A1A2F" stroke="#C9D8E6" stroke-width="2"/><text x="86" y="104" text-anchor="middle" font-family="Archivo" font-size="8" fill="#79E0FF" font-weight="700">34°</text></g><g transform="translate(170 40)"><rect x="-4" y="372" width="128" height="8" rx="3" fill="#0F2440"/><path d="M26 120 L18 372 M94 120 L102 372" stroke="#5E7690" stroke-width="5"/><path d="M20 34 Q20 8 46 8 H74 Q100 8 100 34 V250 L68 320 H52 L20 250 Z" fill="url(#steel)" stroke="#9FB4C8" stroke-width="2"/><rect x="20" y="62" width="80" height="16" fill="#19B5E8" opacity=".75"/><rect x="20" y="134" width="80" height="16" fill="#19B5E8" opacity=".75"/><rect x="20" y="206" width="80" height="16" fill="#19B5E8" opacity=".75"/><rect x="54" y="318" width="12" height="20" rx="2" fill="#5E7690"/><rect x="40" y="22" width="40" height="6" rx="3" fill="#C9D8E6" opacity=".5"/><path d="M60 8 V-6" stroke="#79E0FF" stroke-width="5"/><circle cx="86" cy="100" r="7" fill="#0A1A2F" stroke="#C9D8E6" stroke-width="2"/><text x="86" y="104" text-anchor="middle" font-family="Archivo" font-size="8" fill="#79E0FF" font-weight="700">50°</text></g><g transform="translate(312 40)"><rect x="-4" y="372" width="128" height="8" rx="3" fill="#0F2440"/><path d="M26 120 L18 372 M94 120 L102 372" stroke="#5E7690" stroke-width="5"/><path d="M20 34 Q20 8 46 8 H74 Q100 8 100 34 V250 L68 320 H52 L20 250 Z" fill="url(#steel)" stroke="#9FB4C8" stroke-width="2"/><rect x="20" y="62" width="80" height="16" fill="#19B5E8" opacity=".75"/><rect x="20" y="134" width="80" height="16" fill="#19B5E8" opacity=".75"/><rect x="20" y="206" width="80" height="16" fill="#19B5E8" opacity=".75"/><rect x="54" y="318" width="12" height="20" rx="2" fill="#5E7690"/><rect x="40" y="22" width="40" height="6" rx="3" fill="#C9D8E6" opacity=".5"/><path d="M60 8 V-6" stroke="#79E0FF" stroke-width="5"/><circle cx="86" cy="100" r="7" fill="#0A1A2F" stroke="#C9D8E6" stroke-width="2"/><text x="86" y="104" text-anchor="middle" font-family="Archivo" font-size="8" fill="#79E0FF" font-weight="700">66°</text></g><g transform="translate(480 250)"><rect width="170" height="170" rx="10" fill="#13304F" stroke="#3B6A99" stroke-width="2"/><circle cx="85" cy="70" r="44" fill="#0A1B30" stroke="#3B6A99" stroke-width="2"/><g fill="#5A8CC0"><path d="M85 70C79 60 81 44 85 40C89 44 91 60 85 70Z"/><path d="M85 70C95 64 111 66 113 70C111 74 95 76 85 70Z"/><path d="M85 70C91 80 89 96 85 100C81 96 79 80 85 70Z"/><path d="M85 70C75 76 59 74 57 70C59 66 75 64 85 70Z"/></g><rect x="22" y="128" width="126" height="26" rx="5" fill="#0A1B30"/><text x="85" y="146" text-anchor="middle" font-family="Archivo" font-weight="700" font-size="14" fill="#79E0FF">GLYCOL 28°F</text></g><path d="M600 34 V250 M565 250 V22 H600" stroke="#79E0FF" stroke-width="6" fill="none" opacity=".9"/></svg>
+<svg class="hwave" viewBox="0 0 600 60" preserveAspectRatio="none" aria-hidden="true"><path d="M-300 30c50-22 100 22 150 0s100-22 150 0 100 22 150 0 100-22 150 0 100 22 150 0 100-22 150 0" fill="none" stroke="#F26A21" stroke-width="3"/><path d="M-300 40c50-18 100 18 150 0s100-18 150 0 100 18 150 0 100-18 150 0 100 18 150 0 100-18 150 0" fill="none" stroke="#19B5E8" stroke-width="3"/></svg>
+<div class="live" aria-hidden="true">
+<p class="lt">HVAC and refrigeration bill, one brewery</p>
+<div class="lbar"><span class="need"></span><span class="over"></span></div>
+<div class="lkey"><span class="k1">What the equipment needs</span><span class="k2"><i class="o">Overspend</i><i class="r">Recovered</i></span></div>
+</div>
+</figure>
+</div></div>
+<svg class="flow" viewBox="0 0 1200 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 23c50-20 100 20 150 0s100-20 150 0 100 20 150 0 100-20 150 0" fill="none" stroke="#F26A21" stroke-width="4"/><path d="M600 23c50-20 100 20 150 0s100-20 150 0 100 20 150 0 100-20 150 0" fill="none" stroke="#19B5E8" stroke-width="4"/></svg>
+</section>
+
+<section class="fact" aria-label="Refrigeration share of brewery electricity"><div class="wrap">
+<span class="fig n"><span data-count="32">32</span>%</span>
+<p>of a brewery's electricity goes to process cooling and refrigeration, the biggest single use. Add HVAC and it's close to 40%. It's also where the overspend hides.</p>
+<small>Source: Lawrence Berkeley National Laboratory, Energy Efficiency Improvement and Cost Saving Opportunities for Breweries, Table 3</small>
+</div></section>
+
+<!-- 2. the problem: external, internal, philosophical -->
+<section class="s night dark problem">
+<div class="wrap">
+<div class="top">
+<div><h2>The tanks never clock out. Neither does the bill.</h2>
+<p>When the brewhouse goes quiet, the fermenters don't. Glycol holds every tank on temperature through nights and weekends, the cold room keeps finished beer near freezing, and every year a little more of that bill is overspend.</p></div>
+<div><span class="fig hrs" data-count="8760" data-sep="1">8,760</span><span>hours a year the glycol never stops</span></div>
+</div>
+<div class="chart24" data-on>
+<svg viewBox="0 0 900 260" role="img" aria-label="Over one day, brewhouse and packaging load drops after production while glycol cooling stays level.">
+<rect x="615" y="10" width="190" height="200" fill="#19B5E8" opacity=".12"/>
+<text x="710" y="34" text-anchor="middle" fill="#9ED9EF" font-family="Archivo" font-weight="600" font-size="15">production stops</text>
+<line x1="40" y1="210" x2="880" y2="210" stroke="#3A5576"/>
+<g fill="#93A7BB" font-family="Archivo" font-size="14"><text x="40" y="236">6 am</text><text x="250" y="236">noon</text><text x="460" y="236">6 pm</text><text x="610" y="236">10 pm</text><text x="800" y="236">6 am</text></g>
+<path class="ln ln2" d="M40 150 C120 110 200 70 300 66 S460 68 560 80 S600 92 615 120 C640 170 660 186 700 188 S790 186 805 170 C830 130 860 120 880 116" stroke="#8FA3B8"/>
+<path class="ln" d="M40 98 C90 92 140 104 190 98 S290 92 340 100 S440 104 490 96 S590 92 640 100 S740 104 790 97 S860 94 880 98" stroke="#19B5E8"/>
+</svg>
+<div class="legend"><span><i style="background:#19B5E8"></i>Glycol chillers and cold room</span><span><i style="background:#8FA3B8"></i>Brewhouse, packaging and lights</span></div>
+<p class="fignote">One brewery, one day. Illustrative shape, not metered data.</p>
+</div>
+<div class="beats">
+<div><i>On the bill</i><b>The overspend grows every year.</b><p>Same tanks, same batches, same cold, and more of the HVAC and refrigeration bill pays for nothing.</p></div>
+<div><i>For you</i><b>You've heard the savings pitches.</b><p>Most never showed up on the bill, so it's hard to trust the next one.</p></div>
+<div><i>The principle</i><b>You shouldn't replace what can be restored.</b><p>Most of this equipment isn't worn out. It's working against something inside it.</p></div>
+</div>
+</div></section>
+
+<!-- 3. the villain, and the fix: animated cutaway -->
+<section class="s cutaway"><div class="wrap">
+<h2>What's really happening inside your HVAC and refrigeration.</h2>
+<p style="max-width:42em;margin:0">Over time, compressor oil coats the inside wall of the coils and refrigerant lines in your glycol chillers, cold rooms and rooftop units. Heat can't get out as easily, so the compressors run longer to hold the same temperature. Watch what changes.</p>
+<div class="cutwrap">
+<svg id="cut" data-step="1" viewBox="0 0 1180 520" role="img" aria-labelledby="cutt">
+<title id="cutt">Animated cutaway of a brewery: fermenters, a glycol chiller, a rooftop condenser and the electric meter, joined by refrigerant lines shown in cross-section, with a magnified view inside one line.</title>
+<rect width="1180" height="520" fill="#071526"/>
+<!-- sky band + roof -->
+<rect x="0" y="0" width="1180" height="150" fill="#0A1D35"/>
+<rect x="30" y="150" width="940" height="14" fill="#203D61"/>
+<rect x="40" y="164" width="920" height="300" fill="#0D2340"/>
+<rect x="40" y="464" width="920" height="10" fill="#1A3458"/>
+<line x1="600" y1="164" x2="600" y2="464" stroke="#1E3A5E" stroke-width="3"/>
+<text class="t1" x="64" y="194">Cellar</text><text class="t1" x="620" y="194">Chiller room</text><text class="t1" x="640" y="40">Roof</text>
+<!-- fermenters -->
+<g>
+<g transform="translate(70 290)"><path d="M40 150 L34 166 M100 150 L106 166" stroke="#3B6A99" stroke-width="3"/><path d="M36 14 Q36 2 50 2 H90 Q104 2 104 14 V96 L78 140 H62 L36 96 Z" fill="#13304F" stroke="#3B6A99" stroke-width="2"/><rect x="38" y="24" width="64" height="8" fill="#79E0FF" opacity=".6"/><rect x="38" y="50" width="64" height="8" fill="#79E0FF" opacity=".6"/><rect x="38" y="76" width="64" height="8" fill="#79E0FF" opacity=".6"/><rect x="64" y="138" width="12" height="10" rx="2" fill="#3B6A99"/></g>
+<g transform="translate(232 290)"><path d="M40 150 L34 166 M100 150 L106 166" stroke="#3B6A99" stroke-width="3"/><path d="M36 14 Q36 2 50 2 H90 Q104 2 104 14 V96 L78 140 H62 L36 96 Z" fill="#13304F" stroke="#3B6A99" stroke-width="2"/><rect x="38" y="24" width="64" height="8" fill="#79E0FF" opacity=".6"/><rect x="38" y="50" width="64" height="8" fill="#79E0FF" opacity=".6"/><rect x="38" y="76" width="64" height="8" fill="#79E0FF" opacity=".6"/><rect x="64" y="138" width="12" height="10" rx="2" fill="#3B6A99"/></g>
+<g transform="translate(394 290)"><path d="M40 150 L34 166 M100 150 L106 166" stroke="#3B6A99" stroke-width="3"/><path d="M36 14 Q36 2 50 2 H90 Q104 2 104 14 V96 L78 140 H62 L36 96 Z" fill="#13304F" stroke="#3B6A99" stroke-width="2"/><rect x="38" y="24" width="64" height="8" fill="#79E0FF" opacity=".6"/><rect x="38" y="50" width="64" height="8" fill="#79E0FF" opacity=".6"/><rect x="38" y="76" width="64" height="8" fill="#79E0FF" opacity=".6"/><rect x="64" y="138" width="12" height="10" rx="2" fill="#3B6A99"/></g>
+</g>
+<text class="t1" x="200" y="474">Fermenters and brite tanks</text>
+<!-- compressor rack -->
+<g transform="translate(640 330)">
+<rect width="200" height="110" rx="8" fill="#13304F" stroke="#3B6A99" stroke-width="2"/>
+<g class="comp"><rect x="18" y="24" width="44" height="70" rx="10" fill="#2B5482"/><rect x="24" y="16" width="32" height="12" rx="3" fill="#3B6A99"/></g>
+<g class="comp" style="animation-delay:.07s"><rect x="78" y="24" width="44" height="70" rx="10" fill="#2B5482"/><rect x="84" y="16" width="32" height="12" rx="3" fill="#3B6A99"/></g>
+<g class="comp" style="animation-delay:.14s"><rect x="138" y="24" width="44" height="70" rx="10" fill="#2B5482"/><rect x="144" y="16" width="32" height="12" rx="3" fill="#3B6A99"/></g>
+</g>
+<text class="t1" x="690" y="458">Glycol chiller</text>
+<!-- condenser on roof -->
+<g transform="translate(660 62)">
+<rect width="230" height="80" rx="8" fill="#13304F" stroke="#3B6A99" stroke-width="2"/>
+<g transform="translate(62 40)"><circle r="29" fill="#0A1B30" stroke="#3B6A99" stroke-width="2"/><g class="fan" fill="#5A8CC0"><path d="M0 0C-6-10-4-24 0-26C4-24 6-10 0 0Z"/><path d="M0 0C10-6 24-4 26 0C24 4 10 6 0 0Z"/><path d="M0 0C6 10 4 24 0 26C-4 24-6 10 0 0Z"/><path d="M0 0C-10 6-24 4-26 0C-24-4-10-6 0 0Z"/></g><circle r="4" fill="#9FB7CC"/></g>
+<g transform="translate(168 40)"><circle r="29" fill="#0A1B30" stroke="#3B6A99" stroke-width="2"/><g class="fan" fill="#5A8CC0"><path d="M0 0C-6-10-4-24 0-26C4-24 6-10 0 0Z"/><path d="M0 0C10-6 24-4 26 0C24 4 10 6 0 0Z"/><path d="M0 0C6 10 4 24 0 26C-4 24-6 10 0 0Z"/><path d="M0 0C-10 6-24 4-26 0C-24-4-10-6 0 0Z"/></g><circle r="4" fill="#9FB7CC"/></g>
+</g>
+<g class="shimmer"><path d="M700 58c-8-10 8-20 0-30s8-20 0-30"/><path d="M775 58c-8-10 8-20 0-30s8-20 0-30"/><path d="M850 58c-8-10 8-20 0-30s8-20 0-30"/></g>
+<text class="t3" x="900" y="40">heat out</text>
+<!-- refrigerant lines in cross-section: wall, film, channel, flow -->
+<g id="lines">
+<path id="lp" class="wall" d="M140 290 V250 H464 V290 M302 250 V290 M464 250 H560 V385 H640 M840 385 H920 V102 H890 M660 102 H600 V250 H560"/>
+<path class="film" d="M140 290 V250 H464 V290 M302 250 V290 M464 250 H560 V385 H640 M840 385 H920 V102 H890 M660 102 H600 V250 H560"/>
+<path class="chan" d="M140 290 V250 H464 V290 M302 250 V290 M464 250 H560 V385 H640 M840 385 H920 V102 H890 M660 102 H600 V250 H560"/>
+<path class="ref" d="M140 290 V250 H464 V290 M302 250 V290 M464 250 H560 V385 H640 M840 385 H920 V102 H890 M660 102 H600 V250 H560"/>
+<path class="pulse" d="M140 290 V250 H464 V290 M302 250 V290 M464 250 H560 V385 H640 M840 385 H920 V102 H890 M660 102 H600 V250 H560"/>
+</g>
+<g class="tech"><circle cx="560" cy="330" r="17" fill="#19B5E8"/><path d="M553 330h14M560 323v14" stroke="#0A1A2F" stroke-width="3" stroke-linecap="round"/><text class="t3" x="300" y="216">Added here, system running</text><line x1="500" y1="222" x2="552" y2="316" stroke="#79E0FF" stroke-width="1.5" stroke-dasharray="3 4"/></g>
+<!-- magnifier callout on the line -->
+<circle cx="920" cy="250" r="13" fill="none" stroke="#fff" stroke-width="2.5"/>
+<path d="M933 254 L1000 286" stroke="#fff" stroke-width="2" stroke-dasharray="4 4"/>
+<g>
+<circle cx="1080" cy="300" r="78" fill="#0A1B30" stroke="#fff" stroke-width="3"/>
+<g class="iheat"><line x1="1080" y1="206" x2="1080" y2="190"/><line x1="1080" y1="394" x2="1080" y2="410"/><line x1="986" y1="300" x2="970" y2="300"/><line x1="1174" y1="300" x2="1190" y2="300"/><line x1="1014" y1="234" x2="1003" y2="223"/><line x1="1146" y1="234" x2="1157" y2="223"/><line x1="1014" y1="366" x2="1003" y2="377"/><line x1="1146" y1="366" x2="1157" y2="377"/></g>
+<circle cx="1080" cy="300" r="58" fill="#B8734A"/>
+<circle cx="1080" cy="300" r="47" fill="#79E0FF"/>
+<circle class="ifilm" cx="1080" cy="300" r="43"/>
+<g class="idots"><circle cx="1080" cy="276" r="3.5"/><circle cx="1102" cy="304" r="3.5"/><circle cx="1066" cy="320" r="3.5"/><circle cx="1060" cy="290" r="3"/></g>
+</g>
+<text class="t1" x="1080" y="418" text-anchor="middle" style="fill:#fff">inside the line</text>
+<text class="t3" id="insetn" x="1080" y="440" text-anchor="middle">clean inner wall</text>
+<!-- meter + run time -->
+<g transform="translate(64 40)">
+<text class="t1" x="0" y="0">Compressor run time</text>
+<rect x="0" y="14" width="300" height="20" rx="10" fill="#1B3557"/>
+<rect class="gfill" x="0" y="14" width="180" height="20" rx="10" fill="#19B5E8"/>
+<text class="t2" id="cgv" x="314" y="33">60%</text>
+<text class="t3" id="cgn" x="0" y="64">Clean lines: heat leaves easily</text>
+</g>
+<g transform="translate(470 42)">
+<rect x="0" y="0" width="120" height="70" rx="10" fill="#0D2340" stroke="#3B6A99" stroke-width="2"/>
+<circle cx="34" cy="35" r="20" fill="#071526" stroke="#3B6A99"/>
+<g class="meterwheel"><rect x="32" y="18" width="4" height="17" fill="#F26A21"/></g>
+<text class="t1" x="62" y="30">meter</text><text class="t3" id="mtrv" x="62" y="52">steady</text>
+</g>
+</svg>
+<div class="cutsteps" role="group" aria-label="What happens over time">
+<button type="button" data-s="1" aria-pressed="true"><b>1. New equipment</b><span>Clean lines. Heat leaves freely.</span></button>
+<button type="button" data-s="2" aria-pressed="false"><b>2. Years later</b><span>Oil coats the inner walls. Compressors strain.</span></button>
+<button type="button" data-s="3" aria-pressed="false"><b>3. CRYOGENX4 added</b><span>Into the running circuit. No shutdown.</span></button>
+<button type="button" data-s="4" aria-pressed="false"><b>4. Restored</b><span>Heat moves again. Less run time, less power.</span></button>
+</div>
+</div>
+<p class="fignote">Animation is illustrative. Run-time figures show the idea, not a measured result.</p>
+</div></section>
+
+<!-- 4. the guide: empathy + authority -->
+<section class="s guide"><div class="wrap grid">
+<div>
+<h2>We'd be skeptical too. So we prove it on your chiller.</h2>
+<p>You've been pitched before, and the savings stayed in the brochure. We don't ask you to believe a number. We treat one system, usually your glycol chiller, then measure before and after, adjusted for weather and for how much you brewed. Every assumption is written down so your team can check the math.</p>
+<p>And we work on the equipment you already own. No new chillers, no tank work, no shutdown.</p>
+</div>
+<div class="creds" data-on>
+<div><b><span data-count="50000" data-sep="1">50,000</span>+</b><span>units treated</span></div>
+<div><b>1&ndash;1,600</b><span>tons, from walk-in coolers to large chillers and rooftop units</span></div>
+<div><b>~1 day</b><span>typical install, while you keep brewing</span></div>
+<div><b>One time</b><span>treatment, for the remaining life of the equipment</span></div>
+</div>
+</div></section>
+
+<!-- 5. the offer: value equation -->
+<section class="s offer"><div class="wrap">
+<span class="name">The One-Chiller Proof</span>
+<h2>Here's exactly what you get, and what it takes.</h2>
+<p style="max-width:44em;margin:0">More of what you want, more certainty you'll get it, sooner, and with almost nothing asked of your team.</p>
+<div class="vq" data-on>
+<div class="side">
+<div class="card" style="--w:92%"><p class="lbl">What you get</p><b>Typically 12&ndash;20% back on treated equipment, from CRYOGENX4 alone</b><span>Up to 40% of HVAC and refrigeration spend with the full program, plus up to 40% less maintenance and 10&ndash;15 years of added equipment life.</span><div class="meter"><em></em></div></div>
+<div class="card" style="--w:85%"><p class="lbl">How sure you can be</p><b>Measured on your own brewery</b><span>Before and after, adjusted for weather and barrels brewed, every assumption written down. 50,000+ units treated.</span><div class="meter"><em></em></div></div>
+</div>
+<div class="div" aria-hidden="true"><div class="bar"></div><span>divided by</span><div class="bar"></div></div>
+<div class="side">
+<div class="card dn" style="--w:18%"><p class="lbl">How long it takes</p><b>About one day to install</b><span>Typical payback in 12 to 36 months.</span><div class="meter"><em></em></div></div>
+<div class="card dn" style="--w:12%"><p class="lbl">What it takes from you</p><b>A year of bills and a few photos</b><span>Plus your monthly barrel counts. No shutdown, no new equipment.</span><div class="meter"><em></em></div></div>
+</div>
+</div>
+<div class="cost"><p>What it takes to find out how much overspend your brewery is carrying: <b>a year of bills, your barrel counts and a few nameplate photos.</b></p><a class="btn btn-blue" href="#start">Claim your One-Chiller Proof</a></div>
+</div></section>
+
+<!-- 6. the math -->
+<section class="s math" id="math"><div class="wrap grid">
+<div>
+<h2>How much overspend is your brewery carrying?</h2>
+<p>Set the four things that move the number most: your monthly electric bill, how much of it goes to HVAC and refrigeration, how much of that is recovered, and how many barrels you brew a year. It sizes the opportunity. The One-Chiller Proof gives you the real number.</p>
+</div>
+<div class="mcalc">
+<div class="fld"><div class="top"><label for="bill">Monthly electric bill</label><output id="billo" for="bill">$15,000</output></div>
+<input id="bill" type="range" min="2000" max="150000" step="1000" value="15000"></div>
+<div class="fld"><div class="top"><label for="shr">Share going to HVAC and refrigeration</label><output id="shro" for="shr">40%</output></div>
+<input id="shr" type="range" min="25" max="60" step="1" value="40"><p class="why">Process cooling and refrigeration is about a third of a typical brewery's electricity. HVAC adds more.</p></div>
+<div class="fld"><div class="top"><label for="red">Share recovered</label><output id="redo" for="red">20%</output></div>
+<input id="red" type="range" min="12" max="40" step="1" value="20"><p class="why">CRYOGENX4 alone is typically 12 to 20%. The full program reaches up to 40%.</p></div>
+<div class="fld"><div class="top"><label for="sto">Barrels brewed a year</label><output id="stoo" for="sto">15,000</output></div>
+<input id="sto" type="range" min="1000" max="300000" step="1000" value="15000"></div>
+<div class="chain" aria-live="polite">
+<div><span>HVAC and refrigeration spend each month</span><b id="m1">$6,000</b></div>
+<div class="hit"><span>Recovered each month, up to</span><b id="m2">$1,200</b></div>
+<div><span>Each year, up to</span><b id="m3">$14,400</b></div>
+<div class="fleet2"><span id="m5l">Back on every barrel you brew, up to</span><b id="m5">$0.96</b></div>
+<div class="sales"><span>Over five years, up to</span><b id="m4">$72,000</b></div>
+</div>
+<p class="src">CRYOGENX4 on its own is typically 12 to 20% on treated equipment. The full program can reach up to 40% of HVAC and refrigeration spend. Refrigeration share: Lawrence Berkeley National Laboratory. An estimate, not a quote.</p>
+</div>
+</div></section>
+
+<!-- 7. the plan -->
+<section class="s proof"><div class="wrap grid">
+<div>
+<h2>Three steps. The first one is just paperwork.</h2>
+<ol>
+<li><div><b>Send us your brewery's numbers.</b><p>Twelve months of electric bills, your monthly barrel counts and photos of the chiller and cooler nameplates. We show you how much overspend you're carrying, with no obligation.</p></div></li>
+<li><div><b>We treat one chiller and measure it.</b><p>About a day, while you keep brewing. Before and after, adjusted for weather and production, with every assumption written down.</p></div></li>
+<li><div><b>Then add what pays.</b><p>When the numbers hold up, we add the rest of the program, right away or as a second phase, with financing options so the savings can cover the payment.</p></div></li>
+</ol>
+</div>
+<div class="ba" data-on>
+<svg viewBox="0 0 520 300" role="img" aria-label="Daily energy use before treatment, then lower after treatment, with the difference marked.">
+<line x1="20" y1="250" x2="500" y2="250" stroke="#0A1A2F" stroke-width="2"/>
+<line x1="260" y1="30" x2="260" y2="250" stroke="#55657A" stroke-dasharray="5 5"/>
+<text x="260" y="22" text-anchor="middle">treatment</text>
+<path class="ln" d="M30 96 L50 84 L70 102 L90 88 L110 98 L130 82 L150 100 L170 90 L190 104 L210 86 L230 96 L250 90" stroke="#8FA3B8"/>
+<path class="ln after" d="M270 150 L290 140 L310 156 L330 144 L350 152 L370 138 L390 154 L410 146 L430 158 L450 142 L470 150 L490 146" stroke="#1C4DB0"/>
+<g class="gap"><line x1="270" y1="93" x2="490" y2="93" stroke="#8FA3B8" stroke-dasharray="4 5"/><line x1="500" y1="93" x2="500" y2="148" stroke="#1C4DB0" stroke-width="2"/><line x1="494" y1="93" x2="506" y2="93" stroke="#1C4DB0" stroke-width="2"/><line x1="494" y1="148" x2="506" y2="148" stroke="#1C4DB0" stroke-width="2"/><text x="492" y="124" text-anchor="end" style="fill:#1C4DB0;font-weight:700">the savings, measured</text></g>
+<text x="80" y="276">before, weather-adjusted</text><text x="330" y="276">after</text>
+</svg>
+<p class="fignote">Illustrative shape. Your brewery's real before-and-after is what we measure.</p>
+</div>
+</div></section>
+
+<!-- 8. the stakes: failure vs success -->
+<section class="s stakes" style="background:#fff"><div class="wrap">
+<h2>Same brewery. Same chillers. Two ways the next five years go.</h2>
+<div class="cols pays2" data-on>
+<div class="col no"><h3>If nothing changes</h3><ul>
+<li><svg viewBox="0 0 56 40" aria-hidden="true"><path d="M4 34 L18 26 L30 28 L42 16 L52 8" fill="none" stroke="#F26A21" stroke-width="3" stroke-linecap="round"/><path d="M44 8h8v8" fill="none" stroke="#F26A21" stroke-width="3"/></svg><span><b>HVAC and refrigeration overspend keeps climbing,</b> year after year, batch after batch.</span></li>
+<li><svg viewBox="0 0 56 40" aria-hidden="true"><rect x="8" y="10" width="14" height="24" rx="3" fill="#C9D8E6"/><rect x="26" y="10" width="14" height="24" rx="3" fill="#C9D8E6"/><path d="M44 6l4 8M48 4l-2 10" stroke="#F26A21" stroke-width="3" stroke-linecap="round"/></svg><span><b>Chillers strain and wear out early,</b> with the least headroom in the hottest weeks, and replacement lands as an emergency.</span></li>
+<li><svg viewBox="0 0 56 40" aria-hidden="true"><path d="M10 30l14-14m-4-6l10 10M34 8a8 8 0 1 0 10 10" fill="none" stroke="#55657A" stroke-width="3" stroke-linecap="round"/></svg><span><b>Service calls keep coming,</b> and so do the invoices.</span></li>
+</ul></div>
+<div class="col yes"><h3>With CRYOGENX4</h3><ul>
+<li><svg viewBox="0 0 150 84" aria-hidden="true" style="width:56px;height:40px"><path d="M15 70 A45 45 0 0 1 105 70" fill="none" stroke="#C9D8E6" stroke-width="12"/><g class="needle"><line x1="60" y1="70" x2="60" y2="30" stroke="#0A1A2F" stroke-width="6" stroke-linecap="round"/></g><circle cx="60" cy="70" r="8" fill="#0A1A2F"/></svg><span><b>Typically 12 to 20% back from CRYOGENX4 alone,*</b> and up to 40% of HVAC and refrigeration spend with the full program.</span></li>
+<li><svg class="calls" viewBox="0 0 150 84" aria-hidden="true" style="width:56px;height:40px"><g fill="#1C4DB0"><rect x="8" y="30" width="22" height="50"/><rect class="cut" x="38" y="20" width="22" height="60"/><rect class="cut" x="68" y="34" width="22" height="46"/><rect class="cut" x="98" y="16" width="22" height="64"/></g></svg><span><b>Up to 40% less maintenance</b> on treated equipment.</span></li>
+<li><svg class="life" viewBox="0 0 150 84" aria-hidden="true" style="width:56px;height:40px"><rect x="0" y="30" width="80" height="24" fill="#8FA3B8"/><rect class="ext" x="80" y="30" width="66" height="24" fill="#19B5E8"/></svg><span><b>10 to 15 years of added equipment life,</b> so you replace on your schedule.</span></li>
+</ul></div>
+</div>
+<div class="fleet" style="margin-top:56px"><div class="grid">
+<div>
+<h3 style="font-size:clamp(24px,2.8vw,32px);margin-bottom:12px">Know where you stand per barrel.</h3>
+<p>The Brewers Association benchmarks electricity per barrel by brewery size, and the gap between the leanest breweries and the most energy-hungry is wide. If your number sits high for your size, that's usually where the overspend is, and it makes the clearest proof.</p>
+</div>
+<div class="bars" data-on>
+<svg viewBox="0 0 560 300" role="img" aria-label="Twelve breweries of similar size ranked by electricity per barrel. The three highest are well above the median.">
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#FDE7DA"/><line x1="0" y1="0" x2="0" y2="8" stroke="#F26A21" stroke-width="3"/></pattern></defs>
+<line x1="20" y1="250" x2="540" y2="250" stroke="#0A1A2F" stroke-width="2"/>
+<g fill="#C9D8E6" stroke="#0A1A2F" stroke-width="1.5">
+<rect class="b" x="30" y="170" width="30" height="80"/><rect class="b" x="72" y="164" width="30" height="86" style="transition-delay:.05s"/><rect class="b" x="114" y="158" width="30" height="92" style="transition-delay:.1s"/><rect class="b" x="156" y="152" width="30" height="98" style="transition-delay:.15s"/><rect class="b" x="198" y="146" width="30" height="104" style="transition-delay:.2s"/><rect class="b" x="240" y="140" width="30" height="110" style="transition-delay:.25s"/><rect class="b" x="282" y="134" width="30" height="116" style="transition-delay:.3s"/><rect class="b" x="324" y="124" width="30" height="126" style="transition-delay:.35s"/><rect class="b" x="366" y="114" width="30" height="136" style="transition-delay:.4s"/>
+</g>
+<g fill="url(#hatch)" stroke="#0A1A2F" stroke-width="1.5"><rect class="b" x="408" y="92" width="30" height="158" style="transition-delay:.5s"/><rect class="b" x="450" y="74" width="30" height="176" style="transition-delay:.55s"/><rect class="b" x="492" y="56" width="30" height="194" style="transition-delay:.6s"/></g>
+<line x1="20" y1="128" x2="540" y2="128" stroke="#0A1A2F" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text class="lblk" x="24" y="118">Median for breweries your size</text>
+<text class="lblk" x="370" y="40" style="fill:#B4470E">Where overspend hides</text>
+<text class="lbl" x="30" y="274">leanest</text><text class="lbl" x="470" y="274">hungriest</text>
+<text class="lbl" x="120" y="294">12 breweries your size, ranked by kWh per barrel</text>
+</svg>
+<p class="fignote">Illustrative.</p>
+</div>
+</div></div>
+</div></section>
+
+<!-- 9. the full program -->
+<section class="s stack dark"><div class="wrap grid">
+<div>
+<h2>Start with CRYOGENX4. Add what pays.</h2>
+<p>Once your chillers and cold rooms are restored, the same team looks for overspend everywhere else in the brewery and adds only the measures that pay for themselves. Add them right away, or as phase two once the first numbers are in.</p>
+<p class="one">Together, the full program recovers up to 40% of HVAC and refrigeration spend.*</p>
+<p>One diagnosis, one team, one proposal.</p>
+</div>
+<div class="layers" data-on aria-label="The CRYOGENX4 program">
+<div style="transition-delay:.5s">Battery storage <span>trims the monthly peak charge</span></div>
+<div style="transition-delay:.4s">Transformers <span>lower losses before power reaches the brewery</span></div>
+<div style="transition-delay:.3s">High-efficiency motors <span>glycol pumps, fans and compressors</span></div>
+<div style="transition-delay:.2s">Power quality <span>cleaner power, less wasted load</span></div>
+<div style="transition-delay:.1s">Solar thermal <span>boosts restored units</span></div>
+<div class="base">CRYOGENX4 <span>HVAC and refrigeration equipment</span></div>
+</div>
+</div></section>
+
+<section class="s yes" style="background:#fff"><div class="wrap">
+<h2>Written for everyone who has to say yes.</h2>
+<p style="max-width:42em;margin:0 0 24px">A brewer or facilities lead finds it, an owner approves it, finance checks the math. Forward this page to whoever is next.</p>
+<details><summary>If you own the business</summary><p>Overspend you stop paying comes straight off your cost per barrel. You see the result on one chiller before deciding anything about the rest.</p></details>
+<details><summary>If you run facilities</summary><p>About a day, installed while the system runs, with no modifications and no tank work. Treated equipment runs less, needs less service and lasts longer.</p></details>
+<details><summary>If you sign off on the money</summary><p>Typical payback is 12 to 36 months. The proof chiller is measured before and after, adjusted for weather and production, with every assumption written down. Financing can be arranged so the savings cover the payment.</p></details>
+</div></section>
+
+<!-- 10. call to action + success -->
+<section class="start" id="start"><div class="wrap grid">
+<div>
+<h2>Start with one chiller.</h2>
+<p>Picture next year with the same tanks and the same chillers, the overspend gone from the bill every month, and numbers your finance team checked themselves. It starts with one chiller. Tell us about your brewery and Dave will walk you through what we need. It takes about 15 minutes.</p>
+<div class="dave"><b>Dave Peterson, Director</b>
+<a href="sms:+18324937915?&body=Hi%20Dave%2C%20I%27d%20like%20to%20talk%20about%20CRYOGENX4%20for%20our%20brewery.">Text or call 832-493-7915</a><br>
+<a href="mailto:dave@cryogenx4.com?subject=CRYOGENX4%20for%20our%20brewery">dave@cryogenx4.com</a></div>
+</div>
+<form class="intake" id="f">
+<h3>Your One-Chiller Proof</h3>
+<p class="hint">Sending opens an email to Dave with these details filled in.</p>
+<label for="n">Your name</label><input id="n" required autocomplete="name">
+<div class="row"><div><label for="c">Company</label><input id="c" required autocomplete="organization"></div>
+<div><label for="r">Your role</label><select id="r"><option>Owner or executive</option><option>Facilities or maintenance</option><option>Finance</option><option>Energy or sustainability</option><option>Other</option></select></div></div>
+<div class="row"><div><label for="s">Barrels a year</label><select id="s"><option>Under 5,000</option><option>5,000 to 25,000</option><option>25,000 to 100,000</option><option>More than 100,000</option></select></div>
+<div><label for="l">Brewery city</label><input id="l" autocomplete="address-level2"></div></div>
+<label for="p">Best phone</label><input id="p" type="tel" autocomplete="tel">
+<button class="btn btn-blue" type="submit">Send to Dave</button>
+</form>
+</div></section>
+</main>
+<footer><div class="wrap">
+<span class="logo"><svg aria-hidden="true" style="--tile:#132A48"><use href="#w1"/></svg><span class="word">CRYOGEN<span class="x4">X4</span></span></span>
+<p>* Overspend is the part of the HVAC and refrigeration bill the equipment uses only because it no longer moves heat efficiently. CRYOGENX4 on its own typically recovers 12 to 20% on treated equipment. Up to 40% of HVAC and refrigeration spend is the full program, CRYOGENX4 combined with the other measures shown on this page. Every brewery is different. Results depend on the equipment's age and condition, production volume and the weather, which is why we measure on one chiller first. Maintenance, equipment-life, payback and unit-count figures are CRYOGENX4's. Charts, calculator and illustrations are estimates, not quotes.</p>
+<p>Sources: refrigeration and HVAC share of brewery electricity, Galitsky, Martin, Worrell and Lehman, Energy Efficiency Improvement and Cost Saving Opportunities for Breweries (Lawrence Berkeley National Laboratory, ENERGY STAR guide), Table 3. Electricity per barrel benchmarks, Brewers Association Sustainability Benchmarking reports. Illustrations are not photographs of a real site.</p>
+<p>CRYOGENX4 &middot; Tri-S Technologies &middot; Houston, Texas</p>
+</div></footer>
+<script>
+(function(){
+var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var fmt=function(n){return n.toLocaleString('en-US')};
+var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.2}):null;
+document.querySelectorAll('[data-on]').forEach(function(el){if(io&&!reduced)io.observe(el);else el.classList.add('on')});
+var cio='IntersectionObserver' in window&&!reduced?new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;cio.unobserve(e.target);var el=e.target,to=+el.dataset.count,t0=null;function step(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/1400),v=Math.round(to*(1-Math.pow(1-p,4)));el.textContent=el.dataset.sep?fmt(v):v;if(p<1)requestAnimationFrame(step)}requestAnimationFrame(step)})},{threshold:.6}):null;
+if(cio)document.querySelectorAll('[data-count]').forEach(function(el){cio.observe(el)});
+/* store math */
+var ids=['bill','shr','red','sto'],shown={};
+function tween(id,to){var el=document.getElementById(id),from=shown[id]==null?to:shown[id];shown[id]=to;if(reduced||from===to){el.textContent='$'+fmt(to);return}var t0=null;function st(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/450),x=Math.round(from+(to-from)*(1-Math.pow(1-p,3)));el.textContent='$'+fmt(x);if(p<1)requestAnimationFrame(st)}requestAnimationFrame(st)}
+function val(id){return +document.getElementById(id).value}
+function calc(){var b=val('bill'),sh=val('shr'),rd=val('red'),n=val('sto'),r=Math.round(b*sh/100),m=Math.round(r*rd/100);
+document.getElementById('billo').textContent='$'+fmt(b);document.getElementById('shro').textContent=sh+'%';document.getElementById('redo').textContent=rd+'%';document.getElementById('stoo').textContent=fmt(n);
+tween('m1',r);tween('m2',m);tween('m3',m*12);tween('m4',m*60);document.getElementById('m5').textContent='$'+(m*12/n).toFixed(2);}
+ids.forEach(function(i){document.getElementById(i).addEventListener('input',calc)});
+calc();
+/* cutaway */
+var cut=document.getElementById('cut'),bar=document.querySelector('.cutsteps'),btns=[].slice.call(bar.querySelectorAll('button'));
+var G={1:[60,'Clean lines: heat leaves easily','steady','clean inner wall'],2:[88,'Coated walls: heat trapped, compressors strain','fast','oil film on the wall'],3:[74,'Treatment working into the metal surfaces','slowing','film breaking down'],4:[61,'Restored: same cold, less run time','steady','clean wall again']};
+var cur=1,timer=null,auto=true;
+function set(s){cur=s;cut.setAttribute('data-step',s);btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.s==s?'true':'false')});cut.querySelector('.gfill').setAttribute('width',G[s][0]*3);document.getElementById('cgv').textContent=G[s][0]+'%';document.getElementById('cgn').textContent=G[s][1];document.getElementById('mtrv').textContent=G[s][2];document.getElementById('insetn').textContent=G[s][3]}
+btns.forEach(function(b){b.addEventListener('click',function(){auto=false;bar.classList.add('manual');clearInterval(timer);set(+b.dataset.s)})});
+if(!reduced&&'IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){clearInterval(timer);if(e.isIntersecting&&auto){timer=setInterval(function(){set(cur%4+1)},4200)}})},{threshold:.3}).observe(cut)}else{bar.classList.add('manual')}
+set(1);
+document.getElementById('f').addEventListener('submit',function(e){
+ e.preventDefault();
+ var g=function(i){return document.getElementById(i).value.trim()};
+ var body='Hi Dave,\n\nWe would like to start with a One-Chiller Proof.\n\nName: '+g('n')+'\nCompany: '+g('c')+'\nRole: '+g('r')+'\nBarrels a year: '+g('s')+'\nBrewery city: '+g('l')+'\nPhone: '+g('p')+'\n';
+ location.href='mailto:dave@cryogenx4.com?subject='+encodeURIComponent('One-Chiller Proof: '+g('c'))+'&body='+encodeURIComponent(body);
+});
+})();
+</script>
+</body></html>
