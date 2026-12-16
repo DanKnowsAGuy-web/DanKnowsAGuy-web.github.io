@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Data center power | Redstone Energy + Energy Plus</title>
+<meta name="description" content="Redstone Energy and Energy Plus: one team for data center power, from supply and equipment to the engineering that makes it work together.">
+<link rel="stylesheet" href="/assets/fonts/report-fonts.css">
+<link rel="icon" href="/redstone-calculator/favicon-r.png">
+<style>
+  :root{
+    --paper:#f3f5f6; --card:#fff; --ink:#101416; --body:#3b4347; --faint:#6b747a; --rule:#d3d9dd;
+    --petrol:#174e58; --petrol2:#1f5c67; --ochre:#e0a21c; --red:#b3242b;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{background:var(--paper);color:var(--body);font-family:"Archivo",system-ui,sans-serif;font-size:20px;line-height:1.55}
+  a{color:var(--petrol)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  h1,h2,h3{color:var(--ink);font-family:"Archivo",system-ui,sans-serif;font-stretch:112%;font-weight:700;letter-spacing:-.02em;line-height:1.1}
+  h1{font-size:clamp(38px,6vw,64px)}
+  h2{font-size:clamp(30px,4vw,42px);margin-bottom:18px}
+  h3{font-size:24px;margin-bottom:10px}
+  .mono{font-family:"Geist Mono",ui-monospace,monospace}
+
+  header{background:#fff;border-bottom:1px solid var(--rule)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:16px;padding-bottom:16px;flex-wrap:wrap}
+  .brands{display:flex;align-items:center;gap:18px}
+  .brands img{display:block}
+  .brands .rs{height:46px;width:auto}
+  .brands .ep{height:26px;width:auto;filter:brightness(0) saturate(100%);opacity:.88}
+  .brands .x{color:var(--faint);font-size:26px;font-weight:300}
+  .cta{display:inline-block;background:var(--petrol);color:#fff;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:10px;font-size:18px}
+  .cta:hover{background:var(--petrol2)}
+  .cta.ghost{background:transparent;color:var(--petrol);border:2px solid var(--petrol)}
+
+  .hero{padding-top:72px;padding-bottom:64px}
+  .hero p.lead{font-size:24px;max-width:780px;margin:22px 0 32px;color:var(--body)}
+  .hero .actions{display:flex;gap:14px;flex-wrap:wrap}
+
+  section{padding:64px 0;border-top:1px solid var(--rule)}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .card{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:28px}
+  .card p{font-size:19px}
+  .sub{font-size:21px;max-width:780px;margin-bottom:32px}
+
+  .firm{padding:32px}
+  .firm .logo{height:40px;margin-bottom:18px}
+  .firm .logo.ep{height:24px;filter:brightness(0);opacity:.88;margin:8px 0 26px}
+  .firm ul{list-style:none}
+  .firm li{padding:14px 0;border-top:1px solid var(--rule);font-size:19px}
+  .firm li:first-child{border-top:0}
+  .firm li b{color:var(--ink);display:block;font-size:20px}
+
+  .band{background:var(--petrol);color:#e8f0f1;border-top:0}
+  .band h2,.band h3{color:#fff}
+  .band .sub{color:#d5e3e5}
+  .cliff{display:grid;grid-template-columns:220px 1fr;gap:32px;align-items:start}
+  .cliff img{width:220px;height:260px;object-fit:cover;border-radius:12px}
+  .cliff p{margin-bottom:14px;font-size:19px}
+  .figure{color:var(--ochre);font-family:"Geist Mono",ui-monospace,monospace}
+
+  ol.steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  ol.steps li{counter-increment:s;background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:24px;font-size:18px}
+  ol.steps li::before{content:"0" counter(s);font-family:"Geist Mono",ui-monospace,monospace;color:var(--faint);display:block;margin-bottom:10px;font-size:16px}
+  ol.steps li b{display:block;color:var(--ink);font-size:20px;margin-bottom:6px}
+
+  .links a.card{display:block;text-decoration:none;color:var(--body)}
+  .links a.card:hover{border-color:var(--petrol)}
+  .links a.card span{display:block;color:var(--petrol);font-weight:600;margin-top:10px}
+
+  .contact .card h3{margin-bottom:4px}
+  .contact .card .co{color:var(--faint);margin-bottom:14px}
+  .contact .card a{display:block;font-size:20px;margin-top:6px}
+
+  footer{padding:32px 0 48px;color:var(--faint);font-size:16px;border-top:1px solid var(--rule)}
+
+  @media (max-width:900px){
+    .grid3,.grid2{grid-template-columns:1fr}
+    ol.steps{grid-template-columns:1fr 1fr}
+    .cliff{grid-template-columns:1fr}
+  }
+  @media (max-width:560px){
+    body{font-size:19px}
+    ol.steps{grid-template-columns:1fr}
+    .brands .rs{height:36px}.brands .ep{height:20px}
+    header .cta{display:none}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brands">
+      <img class="rs" src="redstone-logo.png" alt="Redstone Energy">
+      <span class="x" aria-hidden="true">+</span>
+      <img class="ep" src="/assets/img/energy-plus-logo.png" alt="Energy Plus">
+    </div>
+    <a class="cta" href="#contact">Talk to us about your site</a>
+  </div>
+</header>
+
+<div class="wrap hero">
+  <h1>Get your data center powered on schedule, and keep it running.</h1>
+  <p class="lead">Redstone Energy and Energy Plus give developers and owners one team for power: the energy supply, the equipment, and the engineering that makes every piece work together.</p>
+  <div class="actions">
+    <a class="cta" href="#contact">Send us your site and the power gap</a>
+    <a class="cta ghost" href="#team">See what each firm brings</a>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>Three things stall a data center.</h2>
+    <div class="grid3">
+      <div class="card">
+        <h3>The grid can't give you enough.</h3>
+        <p>The utility allocates part of what the site needs. The rest has to come from somewhere else, and that decision sets your schedule.</p>
+      </div>
+      <div class="card">
+        <h3>The equipment is backordered.</h3>
+        <p>Transformers are often quoted at 12 to 36 months. Generators and large batteries can be just as slow through the usual channels.</p>
+      </div>
+      <div class="card">
+        <h3>The pieces don't work together.</h3>
+        <p>A generator from one vendor, batteries from another, switchgear from a third. Nobody checks them as a system, so equipment fails early and the site goes down. Every hour of downtime is expensive.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="team">
+  <div class="wrap">
+    <h2>One team, two firms.</h2>
+    <p class="sub">Each firm does what it does best. You get one conversation from site to energized.</p>
+    <div class="grid2">
+      <div class="card firm">
+        <img class="logo" src="redstone-logo.png" alt="Redstone Energy">
+        <ul>
+          <li><b>Data center development team</b>Site, permitting, funding coordination, and build-out partners, led by a consultant with 27 years in data centers.</li>
+          <li><b>Energy supply</b>Power contracts in deregulated markets through a wholesale supplier, priced for the lowest delivered cost.</li>
+          <li><b>Build-out services</b>Fiber, cabling, and acoustic testing partners.</li>
+          <li><b>Capital and buyers</b>Relationships with family offices and buyers active in data center equipment.</li>
+        </ul>
+      </div>
+      <div class="card firm">
+        <img class="logo ep" src="/assets/img/energy-plus-logo.png" alt="Energy Plus">
+        <ul>
+          <li><b>Transformers, fast</b>Many classes from about 3 months, up to 1,250 MVA and 765 kV, factory tested, one point of contact through delivery.</li>
+          <li><b>Generators and batteries</b>Sourced through manufacturing partners in the U.S., Canada, Germany, Turkey, and China. Availability confirmed per order.</li>
+          <li><b>On-site generation</b>NovoTerra waste to energy, plus solar thermal and geothermal options to close the gap the grid leaves.</li>
+          <li><b>Engineering and quality assurance</b>Every component checked to work as one system, before it ships and on site.</li>
+          <li><b>Running costs</b>Clean power and cooling efficiency for operating sites, so equipment lasts longer and the bill comes down.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="cliff">
+      <img src="/assets/img/cliff.jpeg" alt="Cliff Suljak">
+      <div>
+        <h2>Engineering that makes it work together.</h2>
+        <p>Energy Plus engineering is led by Cliff Suljak, Chief Materials Engineer. Sandia National Laboratories awarded him its contract directly, with no bid. He directed a <span class="figure">22</span>-person engineering team across four DOE and DOD facilities.</p>
+        <p>He is often the engineer called in after a site has failed. Our aim is to bring him in first, so the equipment is specified, matched, and checked before it ever runs.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>How we start.</h2>
+    <ol class="steps">
+      <li><b>Tell us the site and the gap.</b>Location, load, what the utility will give you, and your deadline.</li>
+      <li><b>We map the power.</b>Grid supply, on-site generation, and the equipment list to close the gap.</li>
+      <li><b>We source and check it.</b>Lead times confirmed up front. Every component checked as one system.</li>
+      <li><b>Energize, then run lean.</b>Supply contract in place, power quality and cooling set up for the long run.</li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Building a project, or buying equipment?</h2>
+    <p class="sub">If you need transformers, generators, or batteries for a build, or you buy allocations for data center projects, send us the spec. We'll tell you what we can source, how fast, and the price range.</p>
+    <a class="cta" href="#contact">Send us the spec</a>
+  </div>
+</section>
+
+<section class="links">
+  <div class="wrap">
+    <h2>Look closer.</h2>
+    <div class="grid3">
+      <a class="card" href="/transformers/">
+        <h3>Transformer procurement</h3>
+        <p>Power, distribution, specialty units, and reactors, with lead times from about three months for many classes.</p>
+        <span>See transformers</span>
+      </a>
+      <a class="card" href="/novoterra/">
+        <h3>NovoTerra waste to energy</h3>
+        <p>Turns local waste into electricity and process steam on a few acres next to the grid connection.</p>
+        <span>See NovoTerra</span>
+      </a>
+      <a class="card" href="/data-centers/">
+        <h3>Lower running costs</h3>
+        <p>For operating sites: cooling, peak charges, and clean power that protects the servers.</p>
+        <span>See data center savings</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Talk to us about your site.</h2>
+    <div class="grid2">
+      <div class="card">
+        <h3>Kamal Nader</h3>
+        <div class="co">Partner, Redstone Energy</div>
+        <a href="tel:+12818488398">(281) 848-8398</a>
+        <a href="mailto:kamal@redstonenergy.com">kamal@redstonenergy.com</a>
+      </div>
+      <div class="card">
+        <h3>Dan Gutierrez</h3>
+        <div class="co">CEO, Energy Plus</div>
+        <a href="sms:+18647770688">Text (864) 777-0688</a>
+        <a href="mailto:dan@yourenergyplus.com">dan@yourenergyplus.com</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    Lead times, availability, and pricing are confirmed per order and depend on equipment type, specifications, and certifications. Technology results shown on linked pages come from trusted technologies and their own track records; results at your site depend on your site.
+  </div>
+</footer>
+
+</body>
+</html>
