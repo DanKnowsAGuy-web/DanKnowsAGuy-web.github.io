@@ -4,88 +4,95 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="only light">
 <title>Data center power | Redstone Energy + Energy Plus</title>
-<meta name="description" content="Redstone Energy and Energy Plus: one team for data center power, from supply and equipment to the engineering that makes it work together.">
+<meta name="description" content="Redstone Energy and Energy Plus: one team for data center power, from design and sourcing to resilience and running costs.">
 <link rel="stylesheet" href="/assets/fonts/report-fonts.css">
 <link rel="icon" href="/redstone-calculator/favicon-r.png">
 <style>
   :root{
+    color-scheme: only light;
     --paper:#f3f5f6; --card:#fff; --ink:#101416; --body:#3b4347; --faint:#6b747a; --rule:#d3d9dd;
-    --petrol:#174e58; --petrol2:#1f5c67; --ochre:#e0a21c; --red:#b3242b;
+    --petrol:#174e58; --petrol2:#1f5c67; --ochre:#e0a21c;
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  html{-webkit-text-size-adjust:100%}
+  html{-webkit-text-size-adjust:100%;background:var(--paper)}
   body{background:var(--paper);color:var(--body);font-family:"Archivo",system-ui,sans-serif;font-size:20px;line-height:1.55}
   a{color:var(--petrol)}
   .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
   h1,h2,h3{color:var(--ink);font-family:"Archivo",system-ui,sans-serif;font-stretch:112%;font-weight:700;letter-spacing:-.02em;line-height:1.1}
   h1{font-size:clamp(38px,6vw,64px)}
   h2{font-size:clamp(30px,4vw,42px);margin-bottom:18px}
-  h3{font-size:24px;margin-bottom:10px}
-  .mono{font-family:"Geist Mono",ui-monospace,monospace}
+  h3{font-size:23px;margin-bottom:10px}
+  sup{font-size:.6em;color:var(--faint);font-family:"Geist Mono",ui-monospace,monospace}
 
   header{background:#fff;border-bottom:1px solid var(--rule)}
-  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:16px;padding-bottom:16px;flex-wrap:wrap}
-  .brands{display:flex;align-items:center;gap:18px}
-  .brands img{display:block}
-  .brands .rs{height:46px;width:auto}
-  .brands .ep{height:26px;width:auto;filter:brightness(0) saturate(100%);opacity:.88}
-  .brands .x{color:var(--faint);font-size:26px;font-weight:300}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+  header .lockup{display:block;height:54px;width:auto;border-radius:6px}
   .cta{display:inline-block;background:var(--petrol);color:#fff;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:10px;font-size:18px}
   .cta:hover{background:var(--petrol2)}
   .cta.ghost{background:transparent;color:var(--petrol);border:2px solid var(--petrol)}
 
   .hero{padding-top:72px;padding-bottom:64px}
-  .hero p.lead{font-size:24px;max-width:780px;margin:22px 0 32px;color:var(--body)}
-  .hero .actions{display:flex;gap:14px;flex-wrap:wrap}
+  .hero p.lead{font-size:24px;max-width:800px;margin:22px 0 32px}
+  .actions{display:flex;gap:14px;flex-wrap:wrap}
 
   section{padding:64px 0;border-top:1px solid var(--rule)}
   .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
   .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
   .card{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:28px}
   .card p{font-size:19px}
-  .sub{font-size:21px;max-width:780px;margin-bottom:32px}
+  .sub{font-size:21px;max-width:800px;margin-bottom:32px}
 
-  .firm{padding:32px}
-  .firm .logo{height:40px;margin-bottom:18px}
-  .firm .logo.ep{height:24px;filter:brightness(0);opacity:.88;margin:8px 0 26px}
-  .firm ul{list-style:none}
-  .firm li{padding:14px 0;border-top:1px solid var(--rule);font-size:19px}
-  .firm li:first-child{border-top:0}
-  .firm li b{color:var(--ink);display:block;font-size:20px}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-bottom:28px}
+  .stat{background:var(--petrol);color:#d9e6e8;border-radius:14px;padding:28px}
+  .stat .big{font-family:"Geist Mono",ui-monospace,monospace;color:var(--ochre);font-size:clamp(40px,5vw,56px);line-height:1;display:block;margin-bottom:12px}
+  .stat p{font-size:18px}
+  .stat sup{color:#a9c4c8}
+  .callout{background:#fff;border-left:4px solid var(--petrol);border-radius:0 14px 14px 0;padding:24px 28px;font-size:21px;color:var(--ink)}
 
-  .band{background:var(--petrol);color:#e8f0f1;border-top:0}
+  .what{list-style:none}
+  .what li{padding:16px 0;border-top:1px solid var(--rule);font-size:19px}
+  .what li:first-child{border-top:0;padding-top:0}
+  .what li b{display:block;color:var(--ink);font-size:20px}
+  .firm img{display:block;height:40px;width:auto;margin-bottom:20px}
+
+  .phase .tag{font-family:"Geist Mono",ui-monospace,monospace;font-size:15px;color:var(--faint);display:block;margin-bottom:10px;letter-spacing:.04em}
+
+  .band{background:var(--petrol);color:#d9e6e8;border-top:0}
   .band h2,.band h3{color:#fff}
-  .band .sub{color:#d5e3e5}
-  .cliff{display:grid;grid-template-columns:220px 1fr;gap:32px;align-items:start}
-  .cliff img{width:220px;height:260px;object-fit:cover;border-radius:12px}
-  .cliff p{margin-bottom:14px;font-size:19px}
-  .figure{color:var(--ochre);font-family:"Geist Mono",ui-monospace,monospace}
-
-  ol.steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-  ol.steps li{counter-increment:s;background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:24px;font-size:18px}
-  ol.steps li::before{content:"0" counter(s);font-family:"Geist Mono",ui-monospace,monospace;color:var(--faint);display:block;margin-bottom:10px;font-size:16px}
-  ol.steps li b{display:block;color:var(--ink);font-size:20px;margin-bottom:6px}
+  .band .sub{color:#d9e6e8}
+  .band sup{color:#a9c4c8}
+  .cliff-top{display:grid;grid-template-columns:200px 1fr;gap:32px;align-items:start;margin-bottom:36px}
+  .cliff-top img{width:200px;height:240px;object-fit:cover;border-radius:12px}
+  .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}
+  .fact{border-top:2px solid rgba(255,255,255,.25);padding-top:12px;font-size:16px;line-height:1.4}
+  .fact b{display:block;font-family:"Geist Mono",ui-monospace,monospace;color:var(--ochre);font-size:24px;font-weight:400;margin-bottom:4px}
+  .dossier{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .dossier .file{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:24px}
+  .dossier .where{font-family:"Geist Mono",ui-monospace,monospace;font-size:14px;color:#a9c4c8;display:block;margin-bottom:10px}
+  .dossier h3{font-size:21px}
+  .dossier p{font-size:17px;color:#d9e6e8}
 
   .links a.card{display:block;text-decoration:none;color:var(--body)}
   .links a.card:hover{border-color:var(--petrol)}
   .links a.card span{display:block;color:var(--petrol);font-weight:600;margin-top:10px}
 
-  .contact .card h3{margin-bottom:4px}
   .contact .card .co{color:var(--faint);margin-bottom:14px}
   .contact .card a{display:block;font-size:20px;margin-top:6px}
 
-  footer{padding:32px 0 48px;color:var(--faint);font-size:16px;border-top:1px solid var(--rule)}
+  footer{padding:32px 0 48px;color:var(--faint);font-size:15px;border-top:1px solid var(--rule)}
+  footer ol{padding-left:20px;margin-top:10px}
+  footer li{margin-bottom:6px}
 
   @media (max-width:900px){
-    .grid3,.grid2{grid-template-columns:1fr}
-    ol.steps{grid-template-columns:1fr 1fr}
-    .cliff{grid-template-columns:1fr}
+    .grid3,.grid2,.stats,.dossier{grid-template-columns:1fr}
+    .facts{grid-template-columns:1fr 1fr}
+    .cliff-top{grid-template-columns:1fr}
   }
   @media (max-width:560px){
     body{font-size:19px}
-    ol.steps{grid-template-columns:1fr}
-    .brands .rs{height:36px}.brands .ep{height:20px}
+    header .lockup{height:42px}
     header .cta{display:none}
   }
 </style>
@@ -94,39 +101,101 @@
 
 <header>
   <div class="wrap">
-    <div class="brands">
-      <img class="rs" src="redstone-logo.png" alt="Redstone Energy">
-      <span class="x" aria-hidden="true">+</span>
-      <img class="ep" src="/assets/img/energy-plus-logo.png" alt="Energy Plus">
-    </div>
+    <img class="lockup" src="lockup.png" alt="Redstone Energy + Energy Plus" width="525" height="108">
     <a class="cta" href="#contact">Talk to us about your site</a>
   </div>
 </header>
 
 <div class="wrap hero">
-  <h1>Get your data center powered on schedule, and keep it running.</h1>
-  <p class="lead">Redstone Energy and Energy Plus give developers and owners one team for power: the energy supply, the equipment, and the engineering that makes every piece work together.</p>
+  <h1>Build your data center right the first time, and keep it running.</h1>
+  <p class="lead">Redstone Energy and Energy Plus give developers and operators one team for power: from the design table, to sourcing equipment that works together, to a site that stays up. The downtime we help you avoid can be worth more than the energy you save.</p>
   <div class="actions">
     <a class="cta" href="#contact">Send us your site and the power gap</a>
-    <a class="cta ghost" href="#team">See what each firm brings</a>
+    <a class="cta ghost" href="#downtime">See what downtime costs</a>
   </div>
 </div>
 
+<section id="downtime">
+  <div class="wrap">
+    <h2>Downtime is the most expensive line you never see on a bill.</h2>
+    <p class="sub">An outage costs more than lost power. It costs customers, contracts, repairs, and reputation, and the cost keeps climbing.</p>
+    <div class="stats">
+      <div class="stat"><span class="big">57%</span><p>of operators say their most recent major outage cost more than $100,000.<sup>1</sup></p></div>
+      <div class="stat"><span class="big">1 in 5</span><p>say it cost more than $1 million.<sup>1</sup></p></div>
+      <div class="stat"><span class="big">#1</span><p>Power is still the leading cause of impactful outages. UPS systems, transfer switches, and generators dominate the failures.<sup>1</sup></p></div>
+    </div>
+    <div class="callout">The equipment meant to protect you is where most outages start. That makes how it is chosen, matched, and checked the biggest lever you have.</div>
+  </div>
+</section>
+
 <section>
   <div class="wrap">
-    <h2>Three things stall a data center.</h2>
-    <div class="grid3">
+    <h2>Four things stall or sink a data center.</h2>
+    <div class="grid2">
       <div class="card">
         <h3>The grid can't give you enough.</h3>
         <p>The utility allocates part of what the site needs. The rest has to come from somewhere else, and that decision sets your schedule.</p>
       </div>
       <div class="card">
         <h3>The equipment is backordered.</h3>
-        <p>Transformers are often quoted at 12 to 36 months. Generators and large batteries can be just as slow through the usual channels.</p>
+        <p>Transformers are often quoted at 12 to 36 months. Large generators and batteries can be just as slow through the usual channels.</p>
       </div>
       <div class="card">
         <h3>The pieces don't work together.</h3>
-        <p>A generator from one vendor, batteries from another, switchgear from a third. Nobody checks them as a system, so equipment fails early and the site goes down. Every hour of downtime is expensive.</p>
+        <p>Generators, UPS, batteries, and switchgear bought from different vendors are rarely checked as one system. The problems show up on the worst day: during a transfer to backup.</p>
+      </div>
+      <div class="card">
+        <h3>Decisions get locked in at design.</h3>
+        <p>Electrical, cooling, and load choices made in design set your cost and your risk for the life of the facility. Operators who got it wrong would pay to have that chance back.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What goes wrong when backup power isn't engineered as one system.</h2>
+    <p class="sub">These are known, documented failure modes. Each one is avoidable when the equipment is specified and tested together.</p>
+    <div class="grid2">
+      <div class="card">
+        <h3>Generators shut down under the load they were bought for.</h3>
+        <p>Modern IT power supplies and UPS input filters can present a "leading power factor" to the generator. Under heavy load, that can make a generator trip offline when you need it most.<sup>2</sup></p>
+      </div>
+      <div class="card">
+        <h3>The UPS won't accept the generator.</h3>
+        <p>Mismatched voltage regulators and governors cause unstable frequency, so the UPS fails to lock on to generator power or fails to sync its bypass. The site keeps draining batteries instead of running on backup.<sup>3</sup></p>
+      </div>
+      <div class="card">
+        <h3>AI loads swing faster than generators can follow.</h3>
+        <p>AI training clusters can swing power use sharply several times a second. Most on-site generation, turbines especially, can't absorb that without a correctly sized battery layer between the load and the machine.<sup>4</sup></p>
+      </div>
+      <div class="card">
+        <h3>Dirty power quietly cuts equipment life.</h3>
+        <p>Distorted current heats transformers, motors, and cooling equipment from the inside. One peer-reviewed study put transformer service life at about 21 years under normal load and under 12 under high harmonic load.<sup>5</sup></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>From the design table to day-to-day operation.</h2>
+    <p class="sub">We can come in at any stage. The earlier we come in, the more problems never get built.</p>
+    <div class="grid3">
+      <div class="card phase">
+        <span class="tag">01 · DESIGN</span>
+        <h3>Plan power and cooling as one system.</h3>
+        <p>Before anything is ordered: the supply mix, on-site generation, backup, and cooling, specified to work together. It costs less to do it right on paper than to fix it later.</p>
+      </div>
+      <div class="card phase">
+        <span class="tag">02 · SOURCE AND BUILD</span>
+        <h3>Get the right equipment, on time.</h3>
+        <p>Transformers, generators, batteries, and generation sourced with lead times confirmed up front, and every component checked against the others before it ships and again on site.</p>
+      </div>
+      <div class="card phase">
+        <span class="tag">03 · OPERATE</span>
+        <h3>Fix problems and harden the site.</h3>
+        <p>For running sites: find what is wearing equipment out, clean up power quality, cut cooling waste, and add resilience, so the site stays up and costs less to run.</p>
       </div>
     </div>
   </div>
@@ -135,11 +204,11 @@
 <section id="team">
   <div class="wrap">
     <h2>One team, two firms.</h2>
-    <p class="sub">Each firm does what it does best. You get one conversation from site to energized.</p>
+    <p class="sub">Each firm does what it does best. You get one conversation from site to energized, and beyond.</p>
     <div class="grid2">
       <div class="card firm">
-        <img class="logo" src="redstone-logo.png" alt="Redstone Energy">
-        <ul>
+        <img src="rs-card.png" alt="Redstone Energy">
+        <ul class="what">
           <li><b>Data center development team</b>Site, permitting, funding coordination, and build-out partners, led by a consultant with 27 years in data centers.</li>
           <li><b>Energy supply</b>Power contracts in deregulated markets through a wholesale supplier, priced for the lowest delivered cost.</li>
           <li><b>Build-out services</b>Fiber, cabling, and acoustic testing partners.</li>
@@ -147,13 +216,13 @@
         </ul>
       </div>
       <div class="card firm">
-        <img class="logo ep" src="/assets/img/energy-plus-logo.png" alt="Energy Plus">
-        <ul>
-          <li><b>Transformers, fast</b>Many classes from about 3 months, up to 1,250 MVA and 765 kV, factory tested, one point of contact through delivery.</li>
-          <li><b>Generators and batteries</b>Sourced through manufacturing partners in the U.S., Canada, Germany, Turkey, and China. Availability confirmed per order.</li>
-          <li><b>On-site generation</b>NovoTerra waste to energy, plus solar thermal and geothermal options to close the gap the grid leaves.</li>
-          <li><b>Engineering and quality assurance</b>Every component checked to work as one system, before it ships and on site.</li>
-          <li><b>Running costs</b>Clean power and cooling efficiency for operating sites, so equipment lasts longer and the bill comes down.</li>
+        <img src="ep-card.png" alt="Energy Plus">
+        <ul class="what">
+          <li><b>Transformers, fast</b>Many classes from about 3 months instead of 12 to 36, up to 1,250 MVA and 765 kV, factory tested, one point of contact through delivery.</li>
+          <li><b>Generators and batteries, sourced to work together</b>Proper sourcing, plus the engineering that makes generators, UPS, batteries, and switchgear behave as one system. Proprietary treatments can also help batteries and motors perform better and last longer.</li>
+          <li><b>On-site generation of any kind</b>Whatever closes the gap the grid leaves, including industry-leading waste to energy, advanced solar thermal, and geothermal.</li>
+          <li><b>Engineering and quality assurance</b>Led by Cliff Suljak, below. Every component checked as a system: in design, before shipping, and on site.</li>
+          <li><b>Running costs and resilience</b>Clean power, cooling efficiency, and monitoring for operating sites, so equipment lasts longer and the bill comes down.</li>
         </ul>
       </div>
     </div>
@@ -162,26 +231,51 @@
 
 <section class="band">
   <div class="wrap">
-    <div class="cliff">
+    <div class="cliff-top">
       <img src="/assets/img/cliff.jpeg" alt="Cliff Suljak">
       <div>
-        <h2>Engineering that makes it work together.</h2>
-        <p>Energy Plus engineering is led by Cliff Suljak, Chief Materials Engineer. Sandia National Laboratories awarded him its contract directly, with no bid. He directed a <span class="figure">22</span>-person engineering team across four DOE and DOD facilities.</p>
-        <p>He is often the engineer called in after a site has failed. Our aim is to bring him in first, so the equipment is specified, matched, and checked before it ever runs.</p>
+        <h2>The engineer they call when it has to be right.</h2>
+        <p class="sub" style="margin-bottom:0">When the Department of Energy and the Department of Defense needed it right the first time, Sandia National Laboratories didn't put the contract out to bid. They handed it to Cliff Suljak, Energy Plus Chief Materials Engineer. He leads the engineering on your site.<sup>6</sup></p>
+        <div class="facts">
+          <div class="fact"><b>Sole source</b>Sandia: 22 engineers across four DOE and DOD facilities</div>
+          <div class="fact"><b>$600M</b>Salt River Project quality program he built from scratch</div>
+          <div class="fact"><b>3 emirates</b>Called in to assess the UAE national grid</div>
+          <div class="fact"><b>8 years</b>On the ASTM committee writing the standards others are tested against</div>
+        </div>
       </div>
     </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <h2>How we start.</h2>
-    <ol class="steps">
-      <li><b>Tell us the site and the gap.</b>Location, load, what the utility will give you, and your deadline.</li>
-      <li><b>We map the power.</b>Grid supply, on-site generation, and the equipment list to close the gap.</li>
-      <li><b>We source and check it.</b>Lead times confirmed up front. Every component checked as one system.</li>
-      <li><b>Energize, then run lean.</b>Supply contract in place, power quality and cooling set up for the long run.</li>
-    </ol>
+    <div class="dossier">
+      <div class="file">
+        <span class="where">SANDIA NATIONAL LABORATORIES · DOE / DOD</span>
+        <h3>Sole source. Five years. Four national facilities.</h3>
+        <p>Awarded directly, with no bid. He assembled and directed a 22-person engineering team across Albuquerque, Livermore, Tonopah, and Kauai, completing hundreds of task orders under Star Wars Program infrastructure.</p>
+      </div>
+      <div class="file">
+        <span class="where">SALT RIVER PROJECT · ARIZONA</span>
+        <h3>He built the quality system. The industry copied it.</h3>
+        <p>As Manager of Materials and Quality Services, he created a full quality infrastructure for a $600M program: metallurgical lab, nondestructive testing, failure analysis, and predictive vibration monitoring. Utilities across the country adopted it.</p>
+      </div>
+      <div class="file">
+        <span class="where">UAE NATIONAL POWER GRID</span>
+        <h3>Three emirates. One grid.</h3>
+        <p>What began as a reactive power loss engagement in Dubai, Abu Dhabi, and Sharjah grew into a full operational assessment of the UAE grid, consulting directly to utility authorities on reliability.</p>
+      </div>
+      <div class="file">
+        <span class="where">YORK INTERNATIONAL · LA COUNTY COURTS</span>
+        <h3>Northridge earthquake. He won.</h3>
+        <p>Hired sole source to save the world's largest thermal storage system after the Northridge earthquake. He did the seismic analysis, testified against the county's engineers and prevailed, then designed and installed the restraint system.</p>
+      </div>
+      <div class="file">
+        <span class="where">ASTM STANDARDS COMMITTEE</span>
+        <h3>Writing the standards others are tested against.</h3>
+        <p>Eight years developing test methods for advanced composites and ultra-high-strength metals in extreme temperatures. The methods became national acceptance criteria for utility procurement.</p>
+      </div>
+      <div class="file">
+        <span class="where">IN THE FIELD TODAY</span>
+        <h3>Called in after the failure. Better brought in before it.</h3>
+        <p>Cliff is often flown in to fix sites where equipment was bought piece by piece and failed together. Our aim is to put him on your project first, so those failures never get built.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -238,7 +332,15 @@
 
 <footer>
   <div class="wrap">
-    Lead times, availability, and pricing are confirmed per order and depend on equipment type, specifications, and certifications. Technology results shown on linked pages come from trusted technologies and their own track records; results at your site depend on your site.
+    Lead times, availability, and pricing are confirmed per order and depend on equipment type, specifications, and certifications. Results at your site depend on your site. Industry figures describe the industry, not your facility.
+    <ol>
+      <li>Uptime Institute, Annual Outage Analysis 2026.</li>
+      <li>Schneider Electric white paper, "Impact of Leading Power Factor on Data Center Generator Systems"; Cummins Power Generation, Power Topic 6001.</li>
+      <li>Cummins Power Generation, Power Topic 6014, "Generator set and UPS compatibility."</li>
+      <li>Industry reporting from battery storage integrators on AI data center load swings (Energy-Storage.news, 2025 to 2026).</li>
+      <li>Peer-reviewed transformer life study: 20.55 years under normal operation versus 11.72 years under high harmonic load.</li>
+      <li>Biographical statements reflect documented professional history; supporting documentation is available on request.</li>
+    </ol>
   </div>
 </footer>
 
