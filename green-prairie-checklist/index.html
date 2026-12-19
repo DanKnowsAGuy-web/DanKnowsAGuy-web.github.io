@@ -88,7 +88,7 @@ main{padding:8px 0 70px}
   <div class="brand"><img src="logo.svg" alt="Energy Plus"><span>Prepared for<br>Green Prairie International</span></div>
   <h1>What we need to get started</h1>
   <p id="lead">Send each item right here. Drop files on a box or type your answer. Every box you finish checks itself off, and Dan is notified. Come back anytime to add more.</p>
-  <div class="prog" id="prog"><div class="t"><span>Progress</span><span id="progt">0 of 10 done</span></div><div class="bar"><i id="progbar"></i></div></div>
+  <div class="prog" id="prog"><div class="t"><span>Progress</span><span id="progt">0 of 11 done</span></div><div class="bar"><i id="progbar"></i></div></div>
   <div class="who"><label for="by">Your name</label><input id="by" placeholder="So we know who sent what" autocomplete="name"></div>
 </div></header>
 
@@ -143,6 +143,7 @@ var ITEMS=[
  {s:"info",id:"gens",t:"Generator details",d:"Make and size, run logs, and the rules for when they run today.",up:"gens",note:"gens_note",ph:"Or describe it here: make and size, when they run and why..."},
  {s:"info",id:"draw",t:"Drawings, equipment lists and past reports",d:"Electrical drawings, any list of large motors and drives, and earlier power quality reports (including Schneider). Files too big? Paste a Dropbox or Drive link under Anything else.",up:"draw"},
  {s:"info",id:"maint",t:"Maintenance records, last 12 to 24 months",d:"Motor repairs and replacements, drive and controller faults, downtime.",up:"maint"},
+ {s:"info",id:"mcost",t:"Annual maintenance expenses",d:"What you spent each year on maintenance, repairs and replacement parts (last 2 years). A summary from your accounting is fine.",up:"mcost",note:"mcost_note",ph:"Or type the yearly totals here, for example: 2025: $___, 2026: $___"},
  {s:"access",id:"contact",t:"One on-site contact",d:"Someone who can answer questions and make decisions during the work.",note:"contact",input:1,ph:"Name, role and phone"},
  {s:"access",id:"dates",t:"Site dates for the mapping crew",d:"When the crew can get into electrical rooms, panels and drives.",note:"dates",input:1,ph:"For example: any weekday from Jan 5, 7 am to 4 pm"},
  {s:"access",id:"monitor",t:"OK to install temporary monitoring",d:"Sensors stay in place for about a week.",note:"monitor",kind:"approve"},
