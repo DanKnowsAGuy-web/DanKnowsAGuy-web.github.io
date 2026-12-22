@@ -81,6 +81,22 @@ main{padding:8px 0 70px}
 .small{font-size:14px;color:var(--faint);text-align:center;margin-top:26px}
 .lock{background:#fff;border:1px solid var(--rule);border-radius:14px;padding:16px 18px;margin-top:22px;font-size:16px}
 [hidden]{display:none!important}
+
+.rec{margin-top:10px;display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.rec button{font:600 16px inherit;font-family:inherit;border-radius:999px;padding:10px 18px;border:2px solid var(--petrol);background:#fff;color:var(--petrol);cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.rec button.go{background:var(--petrol);color:#fff}
+.rec button.stop{background:#b3261e;border-color:#b3261e;color:#fff}
+.rec .dot{width:10px;height:10px;border-radius:50%;background:currentColor}
+.rec .stop .dot{border-radius:2px;animation:pl 1s infinite}
+@keyframes pl{50%{opacity:.35}}
+.rec .tm{font:600 15px var(--mono);color:var(--ink)}
+.rec audio{height:40px;max-width:100%}
+.rec .s{font-size:15px}
+.talk{background:#fff;border:2px solid var(--petrol);border-radius:16px;padding:20px 22px;margin-top:22px}
+.talk h2{margin:0 0 4px;font-size:22px;color:var(--ink)}
+.talk p{margin:0;font-size:16px;color:var(--body)}
+.talk .rec button.go{font-size:18px;padding:13px 24px}
+.recs{list-style:none;padding:0;margin:8px 0 0;font-size:15px}
 </style>
 </head>
 <body>
@@ -103,6 +119,12 @@ main{padding:8px 0 70px}
       <li><b>3. Follow-up call</b>Once the drawings are in, we price the monitoring and set up the call.</li>
       <li><b>4. Measure, then fix</b>Monitoring shows which equipment drives the peaks and the electrical noise. The fix plan is built on that data.</li>
     </ul>
+  </section>
+  <section class="talk">
+    <h2>Prefer to talk it through?</h2>
+    <p>Record a voice note instead of typing. Tell us about the generators, motor failures, maintenance costs, or anything else. It comes straight to us.</p>
+    <div class="rec" data-cat="other" data-label="General"></div>
+    <ul class="recs" id="r-other-top"></ul>
   </section>
   <section class="why fee">
     <h2>If you'd like us to do the drawings</h2>
@@ -154,6 +176,7 @@ function render(){
  ITEMS.forEach(function(i){
   var h='<div class="item" id="i-'+i.id+'"><div class="ih">'+CK+'<div><h3>'+esc(i.t)+(i.opt?' <span class="st">optional</span>':'')+'</h3><p class="d">'+esc(i.d)+'</p><span class="have" hidden></span></div></div><div class="body">';
   if(i.up)h+='<label class="drop" data-cat="'+i.up+'"><input type="file" multiple accept="'+DOCS+'"><b>Drop files here or tap to choose</b><span>PDF, Excel, Word, photos or zip, up to '+MAX_MB+' MB each</span></label><ul class="files" id="f-'+i.up+'"></ul>';
+  if(i.up&&i.id!=="draw")h+='<div class="rec" data-cat="'+i.up+'" data-label="'+esc(i.t)+'" data-small="1"></div>';
   if(i.note){
    if(i.up)h+='<p class="or">or type it</p>';
    h+='<div class="note" data-key="'+i.note+'">';
@@ -166,7 +189,7 @@ function render(){
   h+='</div></div>';
   $("#"+i.s).insertAdjacentHTML("beforeend",h);
  });
- $$(".drop").forEach(wireDrop);$$(".note").forEach(wireNote);fill();progress();
+ $$(".drop").forEach(wireDrop);$$(".rec").forEach(wireRec);$$(".note").forEach(wireNote);fill();progress();
 }
 function fill(){
  $$(".note").forEach(function(n){var k=n.dataset.key,v=P.notes[k]&&P.notes[k].v;if(v==null)return;
@@ -229,6 +252,45 @@ function prep(f){
   img.onload=function(){var k=Math.min(1,2400/Math.max(img.width,img.height)),c=document.createElement("canvas");c.width=Math.round(img.width*k);c.height=Math.round(img.height*k);c.getContext("2d").drawImage(img,0,0,c.width,c.height);URL.revokeObjectURL(url);
    c.toBlob(function(b){if(!b)return res(plain());readB64(b).then(function(d){res({name:f.name.replace(/\.(png|webp)$/i,".jpg"),type:"image/jpeg",data:d})})},"image/jpeg",.86)};
   img.onerror=function(){URL.revokeObjectURL(url);res(plain())};img.src=url});
+}
+
+/* voice notes: record in the browser, send the audio file to the same folder as that item */
+var REC_OK=!!(window.MediaRecorder&&navigator.mediaDevices&&navigator.mediaDevices.getUserMedia);
+function recType(){var t=["audio/webm;codecs=opus","audio/mp4","audio/webm","audio/ogg;codecs=opus"];for(var k=0;k<t.length;k++){try{if(MediaRecorder.isTypeSupported(t[k]))return t[k]}catch(_){}}return ""}
+function fmt(sec){var m=Math.floor(sec/60),x=sec%60;return m+":"+(x<10?"0":"")+x}
+function wireRec(box){
+ if(!REC_OK){box.hidden=true;return}
+ var cat=box.dataset.cat,label=box.dataset.label,small=box.dataset.small,mr=null,chunks=[],t0=0,tick=null,blob=null,stream=null;
+ function idle(){box.innerHTML='<button type="button" class="'+(small?'':'go')+' b-rec"><span class="dot"></span>'+(small?'Or record a voice note':'Record a voice note')+'</button>';$(".b-rec",box).onclick=start}
+ function start(){
+  navigator.mediaDevices.getUserMedia({audio:true}).then(function(st){stream=st;chunks=[];var ty=recType();
+   try{mr=new MediaRecorder(st,ty?{mimeType:ty,audioBitsPerSecond:32000}:{audioBitsPerSecond:32000})}catch(_){mr=new MediaRecorder(st)}
+   mr.ondataavailable=function(e){if(e.data&&e.data.size)chunks.push(e.data)};
+   mr.onstop=function(){stream.getTracks().forEach(function(t){t.stop()});clearInterval(tick);blob=new Blob(chunks,{type:mr.mimeType||ty||"audio/webm"});review()};
+   mr.start(1000);t0=Date.now();
+   box.innerHTML='<button type="button" class="stop b-stop"><span class="dot"></span>Stop</button><span class="tm">0:00</span><span class="s">Recording</span>';
+   $(".b-stop",box).onclick=function(){mr.stop()};
+   tick=setInterval(function(){var sec=Math.floor((Date.now()-t0)/1000);$(".tm",box).textContent=fmt(sec);if(sec>=3600)mr.stop()},500);
+  }).catch(function(){box.innerHTML='<span class="s bad">Microphone blocked. Allow it in your browser settings, then try again.</span>';setTimeout(idle,6000)});
+ }
+ function review(){
+  var url=URL.createObjectURL(blob);
+  box.innerHTML='<audio controls src="'+url+'"></audio><button type="button" class="go b-send">Send</button><button type="button" class="b-again">Record again</button><span class="s"></span>';
+  $(".b-again",box).onclick=function(){URL.revokeObjectURL(url);idle()};
+  $(".b-send",box).onclick=function(){
+   var st=$(".s",box);if(!need(st))return;
+   if(blob.size>MAX_MB*1048576){st.className="s bad";st.textContent="Too long to send. Try a shorter note";return}
+   st.className="s wait";st.textContent="Sending";this.disabled=true;
+   var ext=/mp4/.test(blob.type)?"m4a":/ogg/.test(blob.type)?"ogg":"webm",d=new Date(),
+       name="Voice note - "+label+" - "+d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2)+" "+("0"+d.getHours()).slice(-2)+("0"+d.getMinutes()).slice(-2)+"."+ext;
+   readB64(blob).then(function(data){return post({action:"project_upload",id:ID,cat:cat,file:{name:name,type:blob.type.split(";")[0],data:data},by:who()})})
+   .then(function(r){if(!r||!r.ok)throw 0;P.counts=r.counts||P.counts;progress();URL.revokeObjectURL(url);
+     var list=small?$("#f-"+cat):$("#r-other-top");if(list){var li=document.createElement("li");li.innerHTML="<span>"+esc(name)+'</span><span class="s ok">Sent ✓</span>';list.appendChild(li)}
+     idle()})
+   .catch(function(){st.className="s bad";st.textContent="Didn't send. Try again";$(".b-send",box).disabled=false});
+  };
+ }
+ idle();
 }
 render();
 if(!ID){$("#lock").hidden=false;return}
