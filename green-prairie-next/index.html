@@ -105,7 +105,7 @@ main{padding:8px 0 70px}
   <div class="brand"><img src="logo.svg" alt="Energy Plus"><span>Prepared for<br>Green Prairie International</span></div>
   <h1>Next steps</h1>
   <p id="lead">Here is the order things happen in. Send each item right here: drop files on a box or type your answer. Each box checks itself off, and Dan is notified.</p>
-  <div class="prog" id="prog"><div class="t"><span>Progress</span><span id="progt">0 of 5 done</span></div><div class="bar"><i id="progbar"></i></div></div>
+  <div class="prog" id="prog"><div class="t"><span>Progress</span><span id="progt">0 of 6 done</span></div><div class="bar"><i id="progbar"></i></div></div>
   <div class="who"><label for="by">Your name</label><input id="by" placeholder="So we know who sent what" autocomplete="name"></div>
 </div></header>
 
@@ -117,7 +117,7 @@ main{padding:8px 0 70px}
     <p class="frame">Before we can price the work, put a proposal together with estimated savings, or set out any contingencies, we need a few things in a set order. Each step gives us what the next one needs.</p>
     <ul>
       <li><b>1. Single-line drawings</b>Everything else depends on them. The drive list provided covers under 4% of the plant's motor load (66 drives, about 203 HP of roughly 5,400 HP on the drawings). And with electricians changing the plant regularly, the drawings need to show it as it runs today. Your team can produce them, or we can.</li>
-      <li><b>2. Gas bills, generator details and maintenance costs</b>These let us weigh the generators and the cost of repairs alongside the power bill.</li>
+      <li><b>2. Gas bills, generator details, rate and maintenance costs</b>These let us weigh the generators and the cost of repairs alongside the power bill.</li>
       <li><b>3. Follow-up call</b>Once the drawings and information are in, we price the monitoring and set up the call.</li>
       <li><b>4. Measure, then propose</b>Monitoring shows which equipment drives the peaks and the electrical noise. That lets us put together a proposal with estimated savings and any contingencies.</li>
     </ul>
@@ -132,11 +132,11 @@ main{padding:8px 0 70px}
     <h2>What gets things started</h2>
     <ul>
       <li><b>$50,000 to $75,000 up front</b>The final figure depends on what the line drawings show. It covers the drawings and monitoring, and it can roll into the full program.</li>
-      <li class="end">We're flexible on how we get there. If your team supplies the drawings, we price monitoring from them.</li>
+      <li class="end">We're flexible on how we get there. If your team supplies the drawings, we price monitoring from them. Any savings-sharing plan also starts with a payment at the outset.</li>
     </ul>
   </section>
 
-  <h2 class="sec"><i>1</i>Single-line drawings</h2>
+  <h2 class="sec"><i>1</i>Single-line drawings and site plan</h2>
   <div id="draw1"></div>
   <h2 class="sec"><i>2</i>Information</h2>
   <div id="info"></div>
@@ -164,9 +164,10 @@ var DOCS=".pdf,.xlsx,.xls,.csv,.doc,.docx,.zip,.txt,.xml,image/*,.heic,.heif,.dw
 
 /* items: up = upload category, note = typed answer key; done when any part has something */
 var ITEMS=[
- {s:"draw1",id:"draw",t:"Single-line electrical drawings",d:"They need to show every motor and drive, as the plant runs today. Upload them here when ready, and tell us who is producing them. Files too big? Paste a Dropbox or Drive link under Anything else.",up:"draw",note:"track",kind:"track"},
- {s:"info",id:"gas",t:"Gas bills, last 12 months",d:"The actual bills from your gas supplier, for every meter, including the one shared by the dryers and generators.",up:"gas"},
- {s:"info",id:"gens",t:"Generator details",d:"Make, model and rating, run hours, and when they are derated in warm weather.",up:"gens",note:"gens_note",ph:"Or describe it here: make and size, when they run, when they're derated..."},
+ {s:"draw1",id:"draw",t:"Single-line drawings and site plan",d:"The drawings need to show every motor and drive, as the plant runs today. Please include a site plan with dimensions showing where the two generators sit relative to the two utility transformers. Upload them here when ready, and tell us who is producing them. Files too big? Paste a Dropbox or Drive link under Anything else.",up:"draw",note:"track",kind:"track"},
+ {s:"info",id:"gas",t:"Gas bills, last 12 months",d:"The actual bills from your gas supplier, for every gas meter on site.",up:"gas"},
+ {s:"info",id:"gens",t:"Generator (CHP) details",d:"For each unit: the manufacturer's derating chart (output against outdoor temperature), operating hours, how its gas is metered (its own meter or one meter for the facility), and how it is grounded. If the system behind your co-gen reports can export past operating data, please send that too.",up:"gens",note:"gens_note",ph:"Or describe it here: derating, run hours per unit, gas metering, grounding..."},
+ {s:"info",id:"elec",t:"Utility rate for the two main meters",d:"The Fortis rate class for the Pellet Mill and the P-72 / Dehy / P-35 sites. It's on your Fortis service agreement, or Fortis can tell you. A photo or a typed answer is fine.",up:"elec",note:"sched_note",ph:"For example: Pellet Mill on rate ___, P-72 on rate ___"},
  {s:"info",id:"maint",t:"Motor failures and replacements",d:"Which motors failed or were replaced in the last 2 years, and what it cost.",up:"maint"},
  {s:"info",id:"mcost",t:"Annual maintenance expenses",d:"What you spent each year on maintenance, repairs and replacement parts (last 2 years). A summary from your accounting is fine.",up:"mcost",note:"mcost_note",ph:"Or type the yearly totals here, for example: 2025: $___, 2026: $___"},
  {s:"more",id:"other",t:"Anything else we should know",d:"Notes, links to large files, or other documents.",up:"other",note:"other_note",ph:"Type anything here",opt:1}
