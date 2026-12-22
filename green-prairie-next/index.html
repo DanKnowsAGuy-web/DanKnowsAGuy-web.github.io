@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Green Prairie: What we need to get started</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#174e58">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Geist+Mono:wght@400;500;600&display=swap">
+<style>
+:root{--paper:#f3f5f6;--card:#fff;--ink:#101416;--body:#3b4347;--faint:#6b747a;--rule:#d3d9dd;--petrol:#174e58;--petrol-2:#1f5c67;--dim:#b9d0d4;--ochre:#e0a21c;--ok:#1d7a4f;--warn:#9a5b00;--mono:"Geist Mono",ui-monospace,Menlo,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--body);font:400 18px/1.55 "Archivo","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:0 18px}
+button,input,textarea,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--petrol-2);outline-offset:3px}
+header{background:var(--petrol);color:#fff;padding:26px 0 30px;position:relative;overflow:hidden}
+header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:linear-gradient(90deg,var(--petrol-2) 68%,var(--ochre) 68%)}
+.brand{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:24px}
+.brand img{height:24px;filter:brightness(0) invert(1)}
+.brand span{font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--dim);text-align:right}
+h1{font-size:clamp(30px,6vw,44px);line-height:1.06;margin:0 0 10px;font-stretch:110%;color:#fff;letter-spacing:-.02em}
+header p{margin:0;color:var(--dim);max-width:36em}
+.prog{margin-top:22px}
+.prog .t{display:flex;justify-content:space-between;font:500 13px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
+.prog .bar{height:10px;background:rgba(255,255,255,.18);border-radius:99px;overflow:hidden;margin-top:6px}
+.prog .bar i{display:block;height:100%;width:3%;background:var(--ochre);border-radius:99px;transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.who{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px;font-size:16px;color:var(--dim)}
+.who input{flex:1;min-width:200px;max-width:320px;padding:9px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff}
+.who input::placeholder{color:rgba(255,255,255,.55)}
+main{padding:8px 0 70px}
+.why{background:#fbf6ea;border-left:4px solid var(--ochre);border-radius:0 14px 14px 0;padding:18px 20px;margin-top:22px}
+.why h2{font:600 13px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink);margin:0 0 10px}
+.why ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 22px}
+.why li{font-size:15.5px;line-height:1.4}.why li b{display:block;color:var(--ink);font-size:16px}
+.why .end{grid-column:1/-1;font-weight:650;color:var(--petrol);font-size:16.5px}
+@media (max-width:640px){.why ul{grid-template-columns:1fr}}
+.sec{display:flex;align-items:center;gap:10px;font:600 13px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--petrol);margin:38px 0 0}
+.sec i{font-style:normal;display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--petrol);color:#fff;font-size:12px;letter-spacing:0}
+.item{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:18px 18px 16px;margin-top:12px;transition:border-color .3s}
+.item.done{border-color:#b8d8c7}
+.ih{display:flex;gap:12px;align-items:flex-start}
+.ck{flex:none;width:26px;height:26px;border-radius:7px;border:2px solid var(--petrol);display:grid;place-items:center;margin-top:2px;transition:background .3s,border-color .3s}
+.ck svg{width:16px;height:16px;stroke:#fff;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round;opacity:0;transform:scale(.4);transition:all .3s cubic-bezier(.3,1.6,.5,1)}
+.done .ck{background:var(--ok);border-color:var(--ok)}.done .ck svg{opacity:1;transform:none}
+.item h3{margin:0;font-size:20px;line-height:1.25;color:var(--ink);font-stretch:104%}
+.item .d{margin:3px 0 0;font-size:16px;color:var(--faint)}
+.have{display:inline-flex;margin-top:8px;background:#e8f4ee;color:var(--ok);font-weight:600;border-radius:999px;padding:4px 12px;font-size:14.5px}
+.body{margin-left:38px}
+.drop{display:block;position:relative;border:2px dashed var(--rule);border-radius:12px;padding:14px 16px;text-align:center;cursor:pointer;margin-top:12px;background:#fafbfb;transition:all .2s}
+.drop:hover,.drop.over{border-color:var(--petrol-2);background:#eef4f5}
+.drop b{color:var(--ink);font-size:16.5px}.drop span{display:block;font-size:14px;color:var(--faint)}
+.drop input{position:absolute;width:1px;height:1px;opacity:0}
+.files{list-style:none;padding:0;margin:8px 0 0;font-size:15px}
+.files li{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-bottom:1px solid #eef1f2;word-break:break-all}
+.files .s{font:500 13px var(--mono);white-space:nowrap}.s.ok{color:var(--ok)}.s.bad{color:#b3261e}.s.wait{color:var(--faint)}
+.or{font:500 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--faint);margin:12px 0 0;display:flex;align-items:center;gap:10px}
+.or::before,.or::after{content:"";flex:1;height:1px;background:var(--rule)}
+.note{margin-top:10px}
+.note textarea,.note input[type=text]{width:100%;padding:11px 13px;border:1.5px solid var(--rule);border-radius:11px;background:#fff;color:var(--ink);font-size:16.5px;resize:vertical}
+.note textarea{min-height:76px}
+.note .row{display:flex;align-items:center;gap:12px;margin-top:8px;flex-wrap:wrap}
+.save{background:var(--ink);color:#fff;border:0;border-radius:999px;padding:9px 20px;font-weight:600;font-size:15.5px;cursor:pointer}
+.save:hover{background:var(--petrol-2)}.save:disabled{opacity:.45;cursor:default}
+.st{font:500 13px var(--mono);color:var(--faint)}.st.ok{color:var(--ok)}.st.bad{color:#b3261e}
+.choice{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.choice label{display:flex;align-items:center;gap:8px;border:1.5px solid var(--rule);border-radius:11px;padding:10px 14px;cursor:pointer;font-size:16px;background:#fff}
+.choice label:has(input:checked){border-color:var(--petrol);background:#eef4f5;color:var(--ink);font-weight:600}
+.agree{display:flex;gap:10px;align-items:flex-start;margin-top:10px;font-size:16px;color:var(--ink);cursor:pointer}
+.agree input{width:20px;height:20px;margin-top:3px;accent-color:var(--petrol)}
+.info{margin-top:12px;font-size:15.5px;color:var(--faint);padding:10px 14px;background:var(--paper);border-radius:10px}
+.foot{margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.foot>div{border-radius:14px;padding:18px 20px;font-size:16px;background:#fff;border:1px solid var(--rule)}
+.foot b{display:block;font:600 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--petrol);margin-bottom:6px}
+.foot .nx{background:var(--petrol);color:#fff;border:0}.foot .nx b{color:var(--ochre)}
+.foot a{color:inherit}
+@media (max-width:640px){.foot{grid-template-columns:1fr}.body{margin-left:0}}
+.small{font-size:14px;color:var(--faint);text-align:center;margin-top:26px}
+.lock{background:#fff;border:1px solid var(--rule);border-radius:14px;padding:16px 18px;margin-top:22px;font-size:16px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="brand"><img src="logo.svg" alt="Energy Plus"><span>Prepared for<br>Green Prairie International</span></div>
+  <h1>Next steps</h1>
+  <p id="lead">Here is the order things happen in. Send each item right here: drop files on a box or type your answer. Each box checks itself off, and Dan is notified.</p>
+  <div class="prog" id="prog"><div class="t"><span>Progress</span><span id="progt">0 of 5 done</span></div><div class="bar"><i id="progbar"></i></div></div>
+  <div class="who"><label for="by">Your name</label><input id="by" placeholder="So we know who sent what" autocomplete="name"></div>
+</div></header>
+
+<main class="wrap">
+  <div class="lock" id="lock" hidden>This is a preview. To send files, open the private link we emailed you. Need it again? Text Dan at <a href="sms:+18647770688">864-777-0688</a>.</div>
+
+  <section class="why">
+    <h2>How this moves forward</h2>
+    <ul>
+      <li><b>1. Single-line drawings</b>Everything else depends on them. Without them we can't decide where monitoring goes or what it costs. Your team can produce them, or we can.</li>
+      <li><b>2. Gas bills, generator details and maintenance costs</b>These let us weigh the generators and the cost of repairs alongside the power bill.</li>
+      <li><b>3. Follow-up call</b>Once the drawings are in, we price the monitoring and set up the call.</li>
+      <li><b>4. Measure, then fix</b>Monitoring shows which equipment drives the peaks and the electrical noise. The fix plan is built on that data.</li>
+    </ul>
+  </section>
+  <section class="why fee">
+    <h2>If you'd like us to do the drawings</h2>
+    <ul>
+      <li><b>Drawings and monitoring by Energy Plus: $50,000 to $75,000 up front</b>The final figure depends on the size of the electrical system, which we confirm on site.</li>
+      <li class="end">If your team supplies the drawings, we price monitoring from them.</li>
+    </ul>
+  </section>
+
+  <h2 class="sec"><i>1</i>Single-line drawings</h2>
+  <div id="draw1"></div>
+  <h2 class="sec"><i>2</i>Information</h2>
+  <div id="info"></div>
+  <h2 class="sec"><i>+</i>Anything else</h2>
+  <div id="more"></div>
+
+  <div class="foot">
+    <div><b>Questions</b>Daniel Gutierrez, Energy Plus<br>Text <a href="sms:+18647770688">864-777-0688</a> &middot; <a href="https://yourenergyplus.com" target="_blank" rel="noopener">YourEnergyPlus.com</a></div>
+    <div class="nx"><b>What happens next</b>Once the drawings are in, we price monitoring and set up a follow-up call.</div>
+  </div>
+  <p class="small">This page is private to Green Prairie. Anyone with the link can add files, so share it only with your team. Files go to a private Energy Plus folder.</p>
+</main>
+
+<script>
+(function(){
+var INTAKE_URL="https://script.google.com/macros/s/AKfycby0oCtF2DdFc4a8CI9OGv42wnNedcGFvEWuIj0FE-bZjA21tcx_AJ29wdpoSavDZTpm/exec";
+var MAX_MB=20;
+var $=function(s,r){return(r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function get(p){return fetch(INTAKE_URL+"?"+new URLSearchParams(p).toString()).then(function(r){return r.json()})}
+function post(b){return fetch(INTAKE_URL,{method:"POST",body:JSON.stringify(b)}).then(function(r){return r.json()})}
+var m=(location.hash||"").match(/p=([a-f0-9]{24})/),ID=m?m[1]:null,P={counts:{},notes:{}};
+var CK='<span class="ck"><svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3L13 4.5"/></svg></span>';
+var DOCS=".pdf,.xlsx,.xls,.csv,.doc,.docx,.zip,.txt,.xml,image/*,.heic,.heif,.dwg,.dxf";
+
+/* items: up = upload category, note = typed answer key; done when any part has something */
+var ITEMS=[
+ {s:"draw1",id:"draw",t:"Single-line electrical drawings",d:"Upload them here when ready, and tell us who is producing them. Files too big? Paste a Dropbox or Drive link under Anything else.",up:"draw",note:"track",kind:"track"},
+ {s:"info",id:"gas",t:"Gas bills, last 12 months",d:"The actual bills from your gas supplier, for every meter, including the one shared by the dryers and generators.",up:"gas"},
+ {s:"info",id:"gens",t:"Generator details",d:"Make, model and rating, run hours, and when they are derated in warm weather.",up:"gens",note:"gens_note",ph:"Or describe it here: make and size, when they run, when they're derated..."},
+ {s:"info",id:"maint",t:"Motor failures and replacements",d:"Which motors failed or were replaced in the last 2 years, and what it cost.",up:"maint"},
+ {s:"info",id:"mcost",t:"Annual maintenance expenses",d:"What you spent each year on maintenance, repairs and replacement parts (last 2 years). A summary from your accounting is fine.",up:"mcost",note:"mcost_note",ph:"Or type the yearly totals here, for example: 2025: $___, 2026: $___"},
+ {s:"more",id:"other",t:"Anything else we should know",d:"Notes, links to large files, or other documents.",up:"other",note:"other_note",ph:"Type anything here",opt:1}
+];
+var REQ=ITEMS.filter(function(i){return !i.opt});
+
+function isDone(i){if(i.id==="draw")return (P.counts.draw||0)>0;return !!((i.up&&(P.counts[i.up]||0)>0)||(i.note&&P.notes[i.note]&&String(P.notes[i.note].v||"").trim()!==""))}
+function render(){
+ ITEMS.forEach(function(i){
+  var h='<div class="item" id="i-'+i.id+'"><div class="ih">'+CK+'<div><h3>'+esc(i.t)+(i.opt?' <span class="st">optional</span>':'')+'</h3><p class="d">'+esc(i.d)+'</p><span class="have" hidden></span></div></div><div class="body">';
+  if(i.up)h+='<label class="drop" data-cat="'+i.up+'"><input type="file" multiple accept="'+DOCS+'"><b>Drop files here or tap to choose</b><span>PDF, Excel, Word, photos or zip, up to '+MAX_MB+' MB each</span></label><ul class="files" id="f-'+i.up+'"></ul>';
+  if(i.note){
+   if(i.up)h+='<p class="or">or type it</p>';
+   h+='<div class="note" data-key="'+i.note+'">';
+   if(i.kind==="approve")h+='<label class="agree"><input type="checkbox" class="v-ok"> We approve installing temporary monitoring equipment for about a week.</label><input type="text" class="v-txt" placeholder="Approved by (name and title)" style="margin-top:8px">';
+   else if(i.kind==="track")h+='<div class="choice"><label><input type="radio" name="track" value="Line drawings: our team will provide them"> Our team will provide them</label><label><input type="radio" name="track" value="Line drawings: we want Energy Plus to do them"> We want Energy Plus to do them</label><label><input type="radio" name="track" value="Line drawings: not decided yet"> Not decided yet</label></div>';
+   else if(i.input)h+='<input type="text" class="v-txt" placeholder="'+esc(i.ph)+'">';
+   else h+='<textarea class="v-txt" placeholder="'+esc(i.ph)+'"></textarea>';
+   h+='<div class="row"><button class="save" type="button">Save</button><span class="st"></span></div></div>';
+  }
+  h+='</div></div>';
+  $("#"+i.s).insertAdjacentHTML("beforeend",h);
+ });
+ $$(".drop").forEach(wireDrop);$$(".note").forEach(wireNote);fill();progress();
+}
+function fill(){
+ $$(".note").forEach(function(n){var k=n.dataset.key,v=P.notes[k]&&P.notes[k].v;if(v==null)return;
+  if(k==="track"){$$("input[name=track]",n).forEach(function(r){r.checked=r.value===v})}
+  else if(k==="monitor"){$(".v-ok",n).checked=/^Approved/.test(v);$(".v-txt",n).value=v.replace(/^Approved(, by )?/,"").replace(/^Not approved yet(, by )?/,"")}
+  else $(".v-txt",n).value=v;});
+}
+function progress(){
+ var n=REQ.filter(isDone).length;
+ $("#progt").textContent=n===REQ.length?"All "+n+" done":n+" of "+REQ.length+" done";
+ $("#progbar").style.width=Math.max(3,n/REQ.length*100)+"%";
+ ITEMS.forEach(function(i){var el=$("#i-"+i.id),d=isDone(i),c=i.up?(P.counts[i.up]||0):0,hv=$(".have",el);
+  el.classList.toggle("done",d);hv.hidden=!d;
+  var t=[];if(c)t.push(c+(c===1?" file received":" files received"));if(i.note&&P.notes[i.note]&&P.notes[i.note].v)t.push("answer saved"+(P.notes[i.note].by?" by "+P.notes[i.note].by:""));
+  hv.textContent=t.join(", ")||"Received";});
+ if(n===REQ.length)$("#lead").textContent="Everything is in. Thank you. Dan will set up the follow-up call. You can still add more anytime.";
+}
+function who(){var v=$("#by").value.trim();try{localStorage.setItem("gp_by",v)}catch(_){}return v}
+try{$("#by").value=localStorage.getItem("gp_by")||""}catch(_){}
+function need(st){if(ID)return true;st.className="s bad st";st.textContent="Open the private link to send";return false}
+
+function wireNote(n){
+ var k=n.dataset.key,btn=$(".save",n),st=$(".st",n);
+ function val(){
+  if(k==="track"){var r=$("input[name=track]:checked",n);return r?r.value:""}
+  if(k==="monitor"){var ok=$(".v-ok",n).checked,t=$(".v-txt",n).value.trim();return ok?"Approved"+(t?", by "+t:""):(t?"Not approved yet, by "+t:"")}
+  return $(".v-txt",n).value.trim();
+ }
+ if(k==="track")$$("input",n).forEach(function(r){r.addEventListener("change",function(){btn.click()})});
+ btn.addEventListener("click",function(){
+  if(!need(st))return;var v=val();btn.disabled=true;st.className="st";st.textContent="Saving";
+  post({action:"project_note",id:ID,key:k,value:v,by:who()}).then(function(d){
+   if(!d||!d.ok)throw 0;P.notes=d.notes||P.notes;st.className="st ok";st.textContent="Saved ✓";progress();
+  }).catch(function(){st.className="st bad";st.textContent="Didn't save. Try again"}).then(function(){btn.disabled=false});
+ });
+}
+function wireDrop(z){
+ var cat=z.dataset.cat,input=$("input",z),list=$("#f-"+cat),queue=Promise.resolve();
+ function add(files){Array.prototype.forEach.call(files,function(f){
+  var li=document.createElement("li");li.innerHTML="<span>"+esc(f.name)+'</span><span class="s wait">Waiting</span>';list.appendChild(li);var st=li.lastChild;
+  if(!ID){st.className="s bad";st.textContent="Open the private link to send";return}
+  queue=queue.then(function(){
+   if(f.size>MAX_MB*1048576&&!/^image\//.test(f.type)){st.className="s bad";st.textContent="Over "+MAX_MB+" MB. Paste a link instead";return}
+   st.textContent="Uploading";
+   return prep(f).then(function(x){if(x.data.length>MAX_MB*1.37*1048576)throw 0;return post({action:"project_upload",id:ID,cat:cat,file:x,by:who()})})
+   .then(function(d){if(!d||!d.ok)throw 0;P.counts=d.counts||P.counts;st.className="s ok";st.textContent="Sent ✓";progress()})
+   .catch(function(){st.className="s bad";st.textContent="Didn't send. Try again"});
+  });
+ })}
+ input.addEventListener("change",function(){add(input.files);input.value=""});
+ ["dragenter","dragover"].forEach(function(ev){z.addEventListener(ev,function(e){e.preventDefault();z.classList.add("over")})});
+ ["dragleave","drop"].forEach(function(ev){z.addEventListener(ev,function(e){e.preventDefault();z.classList.remove("over")})});
+ z.addEventListener("drop",function(e){if(e.dataTransfer&&e.dataTransfer.files)add(e.dataTransfer.files)});
+}
+function readB64(b){return new Promise(function(res,rej){var r=new FileReader();r.onload=function(){res(String(r.result).split(",")[1]||"")};r.onerror=rej;r.readAsDataURL(b)})}
+function prep(f){
+ var plain=function(){return readB64(f).then(function(d){return{name:f.name,type:f.type,data:d}})};
+ if(!/^image\/(jpeg|png|webp)$/.test(f.type)||f.size<1.5*1048576)return plain();
+ return new Promise(function(res){var img=new Image(),url=URL.createObjectURL(f);
+  img.onload=function(){var k=Math.min(1,2400/Math.max(img.width,img.height)),c=document.createElement("canvas");c.width=Math.round(img.width*k);c.height=Math.round(img.height*k);c.getContext("2d").drawImage(img,0,0,c.width,c.height);URL.revokeObjectURL(url);
+   c.toBlob(function(b){if(!b)return res(plain());readB64(b).then(function(d){res({name:f.name.replace(/\.(png|webp)$/i,".jpg"),type:"image/jpeg",data:d})})},"image/jpeg",.86)};
+  img.onerror=function(){URL.revokeObjectURL(url);res(plain())};img.src=url});
+}
+render();
+if(!ID){$("#lock").hidden=false;return}
+get({action:"project",id:ID}).then(function(d){if(!d||!d.ok)throw 0;P.counts=d.counts||{};P.notes=d.notes||{};fill();progress()})
+.catch(function(){$("#lock").hidden=false;$("#lock").innerHTML='We couldn\'t load your progress. Check your connection and refresh. Still stuck? Text Dan at <a href="sms:+18647770688">864-777-0688</a>.'});
+})();
+</script>
+</body>
+</html>
